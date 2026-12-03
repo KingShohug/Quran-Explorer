@@ -8207,6 +8207,9 @@ html[data-theme="dark"] #keepFmtBar button.on{background:#e8eaed;color:#111}
     var nameRow=mode==='bal'?'':"<div class='xhField'><label>\u0993\u09AF\u09BC\u09BE\u09B2\u09C7\u099F \u09A8\u09BE\u09AE</label><input id='w6Name' type='text' value='"+esc(w.name)+"'></div>";
     pop.innerHTML="<b>"+title+" — "+esc(w.name)+"</b>"+nameRow+"<div class='xhField'><label>\u09AC\u09CD\u09AF\u09BE\u09B2\u09C7\u09A8\u09CD\u09B8 (\u09F3)</label><input id='w6Bal' type='number' value='"+w.bal+"'></div><div style='display:flex;gap:8px'><button class='xhBtn xhGhost' style='flex:1' data-wm6='cancel'>\u09AC\u09BE\u09A4\u09BF\u09B2</button><button class='xhBtn xhGold' style='flex:1' id='w6Save'>\u0986\u09AA\u09A1\u09C7\u099F \u0995\u09B0\u09C1\u09A8</button></div>";
     pop.classList.add('open'); positionPop();
+    /* edit form opens at the top, so the keyboard can never cover it —
+       no jump on focus, so typing/focus never breaks */
+    pop.style.top='10px';
     var saveBtn=document.getElementById('w6Save');
     if(saveBtn) saveBtn.onclick=function(){
       var nm=mode==='bal'?w.name:(document.getElementById('w6Name')?document.getElementById('w6Name').value.trim():'');
