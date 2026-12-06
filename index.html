@@ -4915,13 +4915,38 @@ xpg('🧮 ক্যালকুলেটর', `<div id='xcalcRoot'><style>
 </style><button class='xcalc-back' data-back>← ফিরে যান</button><h3>🎂 বয়স ক্যালকুলেটর</h3><div class='xcAge-tabs'><button class='xcAge-tab on' id='xcAgeTabBtnCalc'>🧮 হিসাব</button><button class='xcAge-tab' id='xcAgeTabBtnSaved'>👥 সেভ করা নাম</button></div><div id='xcAgeTabCalc'><div class='xcalc-field'><label>ধরন</label><select id='xcAgeType' class='xcAge-search'><option value='bday'>🎂 জন্মদিন</option><option value='anni'>💍 বিবাহবার্ষিকী</option></select></div><div class='xcalc-field'><label>নাম</label><input id='xcAgeName' type='text' placeholder='যেমন: রাহাত'></div><div class='xcalc-field'><label>তারিখ</label><input id='xcAgeD' type='date'></div><button class='xcalc-go' id='xcAgeGo'>হিসাব করুন</button><button class='xcalc-go' id='xcAgeSave' style='background:#14532D;margin-top:8px'>💾 নাম লিখে সেভ করুন</button><div class='xcalc-out' id='xcAgeOut' style='display:none'></div></div><div id='xcAgeTabSaved' style='display:none'><div id='xcAgeSavedWrap'><h4 style='margin:8px 0 4px'>👨‍👩‍👧 Family and Friends</h4><div class='xcAge-tabs' id='xcAgeTypeTabs'><button class='xcAge-tab on' data-ttab='all'>📋 সব</button><button class='xcAge-tab' data-ttab='bday'>🎂 জন্মদিন</button><button class='xcAge-tab' data-ttab='anni'>💍 বিবাহবার্ষিকী</button></div><div style='margin:10px 0 8px'><input class='xcAge-search' id='xcAgeSearch' type='text' placeholder='🔍 নাম খুঁজুন...'></div><div style='margin:0 0 10px'><select class='xcAge-search' id='xcAgeFilterAll'><option value='next'>🎂 পরের জন্মদিন</option><option value='ageAsc'>⬆️ বয়স কম → বেশি</option><option value='ageDesc'>⬇️ বয়স বেশি → কম</option><option value='name'>🔤 নাম A–Z</option></select><select class='xcAge-search' id='xcAgeFilterBday' style='display:none'><option value='next'>🎂 পরের জন্মদিন</option><option value='ageAsc'>⬆️ বয়স কম → বেশি</option><option value='ageDesc'>⬇️ বয়স বেশি → কম</option><option value='name'>🔤 নাম A–Z</option></select><select class='xcAge-search' id='xcAgeFilterAnni' style='display:none'><option value='next'>🎂 পরের জন্মদিন</option><option value='ageAsc'>⬆️ বয়স কম → বেশি</option><option value='ageDesc'>⬇️ বয়স বেশি → কম</option><option value='name'>🔤 নাম A–Z</option></select></div><div id='xcAgeSaved'></div></div></div></div>
 <div class='xcalc-panel' id='xcToolCur'><style>#xcToolCur{padding:6px 2px 2px!important}#xcToolCur .xcalc-field{margin:0 4px 8px!important}#xcToolCur .xcalc-field input,#xcToolCur .xcalc-field select{padding:10px 12px!important;font-size:16px!important}#xcToolCur .xcalc-back{margin-bottom:8px!important;padding:7px 14px!important}#xcToolCur .xcalc-out{margin:8px 4px 6px!important;padding:13px 14px!important}#xcToolCur.open{max-height:none!important;overflow:visible!important}#xcLiveBadge{cursor:pointer}</style><button class='xcalc-back' data-back>← ফিরে যান</button><div class='xcalc-field'><label>পরিমাণ</label><input id='xcCurAmt' type='number' inputmode='decimal' placeholder='যেমন: 1000'></div><div class='xcalc-cur-row'><div class='xcalc-field'><label>থেকে</label><select id='xcCurFrom'></select></div><button class='xcalc-swap' id='xcCurSwap'>⇄</button><div class='xcalc-field'><label>এতে</label><select id='xcCurTo'></select></div></div><div class='xcalc-out' id='xcCurOut' style='display:block;min-height:58px'>পরিমাণ লিখুন</div><div style='text-align:center;margin:6px 4px 2px'><span class='xcalc-live' id='xcLiveBadge'>● লাইভ লোড হচ্ছে…</span><div class='xcalc-note' id='xcRateNote' style='margin:5px 0 0'>লাইভ রেট লোড হচ্ছে…</div></div></div><div class='xcalc-panel' id='xcToolDisc'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>🏷️ ডিসকাউন্ট ক্যালকুলেটর</h3><div class='xcalc-field'><label>কী হিসাব করবেন?</label><select id='xcDiscMode'><option value='pct'>ছাড় % দিয়ে → ছাড়ের পর দাম</option><option value='findpct'>আসল দাম + ছাড়ের পর দাম → কত % ছাড় পেলাম</option><option value='orig'>ছাড়ের পর দাম + ছাড় % → আসল দাম কত ছিল</option></select></div><div class='xcalc-field' id='xcDiscPWrap'><label id='xcDiscPLabel'>আসল দাম (৳)</label><input id='xcDiscP' type='number' inputmode='decimal' placeholder='যেমন: 2000'></div><div class='xcalc-field' id='xcDiscPctWrap'><label>ছাড় (%)</label><input id='xcDiscPct' type='number' inputmode='decimal' placeholder='যেমন: 25'></div><div class='xcalc-field' id='xcDiscFinalWrap' style='display:none'><label>ছাড়ের পর দাম (৳)</label><input id='xcDiscFinal' type='number' inputmode='decimal' placeholder='যেমন: 220'></div><button class='xcalc-go' id='xcDiscGo'>হিসাব করুন</button><div class='xcalc-out' id='xcDiscOut' style='display:none'></div><div class='xcalc-note'>উদাহরণ: ৩০০৳-এর বই ছাড়ের পর ২২০৳ হলে — ২য় অপশন বেছে আসল দামে ৩০০, ছাড়ের পর দামে ২২০ লিখুন।</div></div><div class='xcalc-panel' id='xcToolVat'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>🧾 ভ্যাট ক্যালকুলেটর</h3><div class='xcalc-field'><label>টাকার পরিমাণ (৳)</label><input id='xcVatAmt' type='number' inputmode='decimal' placeholder='যেমন: 20000'></div><div class='xcalc-field'><label>ভ্যাট (%)</label><select id='xcVatPct'><option value='15'>১৫%</option><option value='10'>১০%</option><option value='7.5'>৭.৫%</option><option value='5'>৫%</option><option value='custom'>নিজে লিখুন…</option></select></div><div class='xcalc-field' id='xcVatCustomWrap' style='display:none'><label>নিজের ভ্যাট % লিখুন</label><input id='xcVatCustom' type='number' inputmode='decimal' placeholder='যেমন: 12'></div><div class='xcalc-field'><label>হিসাবের ধরন</label><select id='xcVatMode'><option value='add'>ভ্যাট ছাড়া দাম → ভ্যাট যোগ করে মোট</option><option value='incl'>ভ্যাটসহ দাম → ভ্যাট কত, আসল দাম কত</option></select></div><button class='xcalc-go' id='xcVatGo'>হিসাব করুন</button><div class='xcalc-out' id='xcVatOut' style='display:none'></div><div class='xcalc-note'>উদাহরণ: ২০,০০০৳-তে ১৫% ভ্যাট দিলে মোট হবে ২৩,০০০৳ (ভ্যাট ৩,০০০৳)।</div></div>
 <div class='xcalc-panel' id='xcToolInh'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>⚖️ উত্তরাধিকার (ফারায়েজ) ক্যালকুলেটর</h3><div class='xcalc-note' style='margin:0 4px 10px'>সূরা নিসা (৪:১১-১২, ১৭৬) অনুযায়ী হানাফি মাযহাবের মূল নিয়মে হিসাব। ঋণ, কাফন-দাফন ও ওসিয়ত আগে বাদ দিয়ে বাকি সম্পত্তি ভাগ হয়।</div><div class='xcalc-field'><label>মৃত ব্যক্তি</label><select id='xcInhSex'><option value='male'>পুরুষ</option><option value='female'>নারী</option></select></div><div class='xcalc-field'><label>মোট সম্পত্তি (৳)</label><input id='xcInhTotal' type='number' inputmode='decimal' placeholder='যেমন: 1000000'></div><div class='xcalc-field'><label>কাফন-দাফন + ঋণ (৳)</label><input id='xcInhDebt' type='number' inputmode='decimal' placeholder='যেমন: 50000'></div><div class='xcalc-field'><label>ওসিয়ত (৳) — সর্বোচ্চ বণ্টনযোগ্য সম্পত্তির ১/৩ পর্যন্ত, ওয়ারিশের পক্ষে নয়</label><input id='xcInhWill' type='number' inputmode='decimal' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>জীবিত ওয়ারিশ কারা? (সংখ্যা লিখুন, না থাকলে ০/ফাঁকা)</label></div><div class='xcalc-field' id='xcInhWivesWrap'><label>স্ত্রী — কতজন (সর্বোচ্চ ৪)</label><input id='xcInhWives' type='number' inputmode='numeric' placeholder='যেমন: 1'></div><div class='xcalc-field' id='xcInhHusbWrap' style='display:none'><label>স্বামী জীবিত?</label><select id='xcInhHusb'><option value='0'>না</option><option value='1'>হ্যাঁ</option></select></div><div class='xcalc-field'><label>বাবা জীবিত?</label><select id='xcInhFather'><option value='0'>না</option><option value='1'>হ্যাঁ</option></select></div><div class='xcalc-field'><label>মা জীবিত?</label><select id='xcInhMother'><option value='0'>না</option><option value='1'>হ্যাঁ</option></select></div><div class='xcalc-field'><label>দাদা (বাবার বাবা) জীবিত? — বাবা জীবিত থাকলে দাদা পাবেন না</label><select id='xcInhGFather'><option value='0'>না</option><option value='1'>হ্যাঁ</option></select></div><div class='xcalc-field'><label>দাদি / নানি জীবিত? — মা জীবিত থাকলে পাবেন না (দুজন থাকলে ১/৬ ভাগ করে)</label><select id='xcInhGMother'><option value='0'>কেউ নেই</option><option value='1'>দাদি</option><option value='2'>নানি</option><option value='3'>দাদি + নানি দুজনই</option></select></div><div class='xcalc-field'><label>ছেলে — কতজন</label><input id='xcInhSons' type='number' inputmode='numeric' placeholder='যেমন: 2'></div><div class='xcalc-field'><label>মেয়ে — কতজন</label><input id='xcInhDaughters' type='number' inputmode='numeric' placeholder='যেমন: 1'></div><div class='xcalc-field'><label>আপন (সহোদর) ভাই — কতজন</label><input id='xcInhFBro' type='number' inputmode='numeric' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>আপন (সহোদর) বোন — কতজন</label><input id='xcInhFSis' type='number' inputmode='numeric' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>বৈমাত্রেয় (বাবার দিকের) ভাই — কতজন</label><input id='xcInhPBro' type='number' inputmode='numeric' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>বৈমাত্রেয় (বাবার দিকের) বোন — কতজন</label><input id='xcInhPSis' type='number' inputmode='numeric' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>বৈপিত্রেয় (মায়ের দিকের) ভাই — কতজন</label><input id='xcInhMBro' type='number' inputmode='numeric' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>বৈপিত্রেয় (মায়ের দিকের) বোন — কতজন</label><input id='xcInhMSis' type='number' inputmode='numeric' placeholder='যেমন: 0'></div><button class='xcalc-go' id='xcInhGo'>হিসাব করুন</button><div class='xcalc-out' id='xcInhOut' style='display:none'></div><div class='xcalc-note'>নিয়মের সারাংশ: স্বামী — সন্তান থাকলে ১/৪, না থাকলে ১/২। স্ত্রী — সন্তান থাকলে ১/৮, না থাকলে ১/৪ (সব স্ত্রী মিলে)। বাবা — ছেলে থাকলে ১/৬, শুধু মেয়ে থাকলে ১/৬ + বাকি, সন্তান না থাকলে বাকি সব। মা — সন্তান বা ২+ ভাই-বোন থাকলে ১/৬, না থাকলে ১/৩। ছেলে-মেয়ে — ছেলে না থাকলে মেয়ে ১ জন হলে ১/২, ২+ হলে ২/৩; ছেলে থাকলে ছেলে:মেয়ে = ২:১। ভাই-বোনের ভাগ বাবা/ছেলে থাকলে বাতিল। জটিল ক্ষেত্রে (সৎ ভাই-বোন, দাদা-নাতি, নিখোঁজ ওয়ারিশ) যোগ্য আলেমের কাছে যাচাই করুন।</div></div>
-<div class='xcalc-panel' id='xcToolDays'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>📅 দিন গণনা ক্যালকুলেটর</h3><div class='xcalc-field'><label>কী হিসাব করবেন?</label><select id='xcDaysMode'><option value='until'>কোনো বিশেষ দিন আসতে আর কত দিন বাকি</option><option value='between'>দুই তারিখের মাঝে কত দিন</option></select></div><div class='xcalc-field' id='xcDaysFromWrap'><label>শুরুর তারিখ</label><input id='xcDaysFrom' type='date'></div><div class='xcalc-field'><label id='xcDaysToLabel'>লক্ষ্য তারিখ</label><input id='xcDaysTo' type='date'></div><button class='xcalc-go' id='xcDaysGo'>হিসাব করুন</button><div class='xcalc-out' id='xcDaysOut' style='display:none'></div><div class='xcalc-note'>উদাহরণ: ঈদ বা জন্মদিনের তারিখ বেছে নিলে বাকি দিন, সপ্তাহ ও মাসসহ দেখাবে।</div></div>
+<div class='xcalc-panel' id='xcToolDays'><style>
+.xcD2Hero{margin:12px 4px 0;border-radius:18px;padding:16px;text-align:center;background:linear-gradient(135deg,#1B2A5E,#2A4396);border:1px solid #FFD977;color:#fff}
+.xcD2Hero .xcD2Big{font-size:40px;font-weight:900;line-height:1.1}
+.xcD2Hero .xcD2Lbl{opacity:.85;font-size:14px;margin-top:4px}
+.xcD2Grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:11px 4px 0}
+.xcD2Stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.11);border-radius:14px;padding:11px 12px}
+.xcD2Stat b{display:block;font-size:17px}.xcD2Stat span{font-size:12px;opacity:.75}
+.xcD2Row{display:flex;justify-content:space-between;gap:10px;padding:9px 4px;border-bottom:1px dashed rgba(255,255,255,.16);font-size:14px}
+.xcD2Chips{display:flex;flex-wrap:wrap;gap:7px;margin:9px 4px 0}
+.xcD2Chips button{border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;border-radius:999px;padding:7px 11px;font:inherit;font-size:12.5px;cursor:pointer;font-weight:700}
+#xcToolDays input[type=date],#xcToolWork input[type=date]{color-scheme:dark}
+html[data-theme=light] #xcToolDays input[type=date],html[data-theme=light] #xcToolWork input[type=date]{color-scheme:light}
+.xcD2Ok{color:#3ECF8E}.xcD2Warn{color:#FF5A5A}
+</style><button class='xcalc-back' data-back>← ফিরে যান</button><h3>📅 দিন গণনা ক্যালকুলেটর</h3><div class='xcalc-field'><label>কী হিসাব করবেন?</label><select id='xcDaysMode'><option value='until'>কোনো বিশেষ দিন আসতে আর কত দিন বাকি</option><option value='between'>দুই তারিখের মাঝে কত দিন</option><option value='age'>বয়স / কত দিন হলো (জন্মতারিখ থেকে আজ)</option></select></div><div class='xcalc-field' id='xcDaysFromWrap'><label>শুরুর তারিখ</label><input id='xcDaysFrom' type='date'></div><div class='xcalc-field'><label id='xcDaysToLabel'>লক্ষ্য তারিখ</label><input id='xcDaysTo' type='date'></div><div class='xcD2Chips'><button type='button' data-dchip='1'>আগামীকাল</button><button type='button' data-dchip='7'>+৭ দিন</button><button type='button' data-dchip='30'>+৩০ দিন</button><button type='button' data-dchip='90'>+৯০ দিন</button></div><button class='xcalc-go' id='xcDaysGo'>হিসাব করুন</button><div class='xcalc-out' id='xcDaysOut' style='display:none'></div><div class='xcalc-note'>তারিখ বাছলেই হিসাব সঙ্গে সঙ্গে চলে আসবে — বাটন চাপতে হবে না। হিসাব স্থানীয় (ঢাকা) তারিখ ধরে করা হয়, তাই ১ দিন কম/বেশি দেখাবে না।</div></div>
 <div class='xcalc-panel' id='xcToolElec'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>💡 বিদ্যুৎ বিল ক্যালকুলেটর — হুবহু বিলের মতো</h3><div class='xcalc-field'><label>গ্রাহকের নাম (ঐচ্ছিক)</label><input id='xcElecName' type='text' placeholder='যেমন: মোঃ ফয়সাল আহমেদ'></div><div class='xcalc-field'><label>বিলের মাস (ঐচ্ছিক)</label><input id='xcElecMonth' type='text' placeholder='যেমন: জানুয়ারি-২৬'></div><div style='display:flex;gap:10px'><div class='xcalc-field' style='flex:1'><label>পূর্ববর্তী রিডিং</label><input id='xcElecPrev' type='number' inputmode='decimal' placeholder='যেমন: 4105'></div><div class='xcalc-field' style='flex:1'><label>বর্তমান রিডিং</label><input id='xcElecCurr' type='number' inputmode='decimal' placeholder='যেমন: 4200'></div></div><div class='xcalc-field'><label>ব্যবহৃত ইউনিট (kWh) — রিডিং দিলে অটো বের হবে, না দিলে এখানে লিখুন</label><input id='xcElecUnit' type='number' inputmode='decimal' placeholder='যেমন: 95'></div><div style='display:flex;gap:10px'><div class='xcalc-field' style='flex:1'><label>অনুমোদিত লোড (kW)</label><input id='xcElecLoad' type='number' inputmode='decimal' value='2'></div><div class='xcalc-field' style='flex:1'><label>ডিমান্ড চার্জ প্রতি kW (৳)</label><input id='xcElecDemandRate' type='number' inputmode='decimal' value='42'></div></div><div style='display:flex;gap:10px'><div class='xcalc-field' style='flex:1'><label>মিটার ভাড়া (৳)</label><input id='xcElecOther' type='number' inputmode='decimal' value='10'></div><div class='xcalc-field' style='flex:1'><label>বকেয়া / সমন্বয় (৳) — না থাকলে ০</label><input id='xcElecArrear' type='number' inputmode='decimal' placeholder='0'></div></div><button class='xcalc-go' id='xcElecGo'>হিসাব করুন — বিল দেখুন</button><div class='xcalc-out' id='xcElecOut' style='display:none'></div><div class='xcalc-note'>আবাসিক স্ল্যাব: ০–৭৫ ইউনিট ৫.২৬৳, ৭৬–২০০ ইউনিট ৭.২০৳, ২০১–৩০০ ইউনিট ৭.২৪৳, ৩০১–৪০০ ইউনিট ৭.৫৯৳, ৪০১–৬০০ ইউনিট ৮.০২৳, ৬০০+ ইউনিট ৯.১৫৳। ভ্যাট ৫% ধরা হয় (এনার্জি + ডিমান্ড + মিটার ভাড়া)-এর ওপর, বিলের মতো রাউন্ড করে। ডিমান্ড চার্জ = লোড × প্রতি kW রেট। রেট সময়ে সময়ে বদলায়, তাই বিলের সাথে মিলিয়ে দেখুন।</div></div>
 <div class='xcalc-panel' id='xcToolGpa'><style>.xgTabs{display:flex;gap:8px;margin:0 4px 12px}.xgTabs button{flex:1;border:1.5px solid rgba(255,255,255,.2);background:transparent;color:var(--cfg);border-radius:999px;padding:10px 6px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}.xgTabs button.on{background:#F5A623;color:#111;border-color:#F5A623}.xgDel{border:0;background:#3a3a3c;color:#fff;border-radius:10px;padding:11px 12px;cursor:pointer;flex:0 0 auto}.xgRes{background:#fff;color:#111;border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 2px 12px rgba(0,0,0,.25)}.xgResHead{background:linear-gradient(135deg,#0B6E4F,#10B981);color:#fff;padding:14px 14px;text-align:center}.xgResHead.uni{background:linear-gradient(135deg,#1D4ED8,#3B82F6)}.xgResHead h4{margin:0;font-size:16px}.xgResHead p{margin:3px 0 0;font-size:12px;opacity:.9}.xgResBody{padding:12px 14px}.xgResName{font-size:21px;font-weight:900;text-align:center;margin:2px 0}.xgResSub{text-align:center;font-size:12px;opacity:.6;margin-bottom:10px}.xgResBig{text-align:center;font-size:38px;font-weight:900;color:#0B6E4F;line-height:1}.xgResBig.uni{color:#1D4ED8}.xgResGrade{text-align:center;font-weight:800;margin:4px 0 10px}.xgTbl{width:100%;border-collapse:collapse;font-size:13px}.xgTbl th,.xgTbl td{border-bottom:1px solid #eee;padding:6px 4px;text-align:left}.xgTbl th{font-size:11px;color:#666}.xgResFoot{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#555;margin-top:8px;flex-wrap:wrap}.xgCard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px 12px;margin-bottom:8px}.xgScBadge{min-width:82px;text-align:center;background:#555;color:#fff;border-radius:999px;padding:10px 4px;font-weight:800;font-size:12px;align-self:flex-end;white-space:nowrap}#xgSchool.xgModeGrade .xgScMarkWrap{display:none}#xgSchool:not(.xgModeGrade) .xgScGradeWrap{display:none}.xgUnRow select,.xgScRow select{width:100%}.xgTabs button.on{background:linear-gradient(135deg,#F5A623,#FF7A18);color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(245,166,35,.45)}#xcToolGpa .xcalc-go{transition:transform .15s ease,box-shadow .15s ease}#xcToolGpa .xcalc-go:active{transform:scale(.98)}.xgBar{height:12px;background:#EDEFF3;border-radius:999px;overflow:hidden;margin:10px 0 4px}.xgBarFill{height:100%;border-radius:999px;background:linear-gradient(90deg,#F5A623,#10B981);transition:width .5s ease}.xgChip{display:inline-block;padding:3px 11px;border-radius:999px;color:#fff;font-weight:800;font-size:12px;min-width:34px;text-align:center}.xgStatRow{display:flex;gap:8px;margin:12px 0 2px}.xgStat{flex:1;background:#F6F7FB;border-radius:12px;padding:10px 4px;text-align:center}.xgStat b{display:block;font-size:18px;color:#111}.xgStat span{font-size:11px;color:#666}.xgLegend{display:flex;flex-wrap:wrap;gap:6px;margin:0 4px 12px}.xgLegend span{font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;color:#fff}.xgDemoRow{display:flex;gap:8px;margin-bottom:10px}.xgMiniBtn{flex:1;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:var(--cfg);border-radius:999px;padding:10px 6px;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap}.xgMiniBtn:active{transform:scale(.97)}/* GPA: 1-line compact row */#xcToolGpa .xgScRow,#xcToolGpa .xgUnRow{display:flex!important;gap:6px!important;align-items:center!important;flex-wrap:nowrap!important;padding:6px 7px!important;margin:0 4px 6px!important;border-radius:12px!important}#xcToolGpa .xgScRow label,#xcToolGpa .xgUnRow label{display:none!important}#xcToolGpa .xgScRow input,#xcToolGpa .xgScRow select,#xcToolGpa .xgUnRow input,#xcToolGpa .xgUnRow select{padding:7px 8px!important;font-size:14px!important;border-radius:10px!important}#xcToolGpa .xgScSub{flex:1 1 0!important;min-width:0!important}#xcToolGpa .xgScMarkWrap,#xcToolGpa .xgScGradeWrap{flex:1 1 0!important;min-width:0!important;margin:0!important}#xcToolGpa .xgUnCourse{flex:1.4 1 0!important;min-width:0!important}#xcToolGpa .xgUnCredit{flex:.7 1 0!important;min-width:0!important}#xcToolGpa .xgUnGrade{flex:1 1 0!important;min-width:0!important}#xcToolGpa .xgScBadge{min-width:0!important;padding:6px 9px!important;font-size:12px!important;align-self:center!important;white-space:nowrap!important}#xcToolGpa .xgScFourthWrap{display:flex!important;align-items:center!important;gap:3px!important;font-size:12px!important;white-space:nowrap!important;margin:0!important;padding:0!important}#xcToolGpa .xgScFourthWrap input{width:15px!important;height:15px!important;padding:0!important;margin:0!important;accent-color:#F5A623}#xcToolGpa .xgScRow .xgDel,#xcToolGpa .xgUnRow .xgDel{padding:7px 9px!important;font-size:13px!important;border-radius:9px!important;flex:0 0 auto!important}</style><button class='xcalc-back' data-back>← ফিরে যান</button><h3>🎓 GPA / CGPA ক্যালকুলেটর</h3><div class='xcalc-note' style='margin:0 4px 10px'>দুটো আলাদা হিসাব — স্কুল/কলেজের জন্য GPA ৫.০০ (বোর্ডের নিয়মে), ভার্সিটির জন্য CGPA ৪.০০। নাম লিখুন, নম্বর/গ্রেড টাইপ করলেই ফলাফলটা অফিসিয়াল রেজাল্টের মতো দেখাবে।</div><div class='xgTabs'><button type='button' id='xgTabSchool' class='on'>🏫 স্কুল / কলেজ — GPA ৫.০০</button><button type='button' id='xgTabUni'>🎓 ভার্সিটি — CGPA ৪.০০</button></div><div id='xgSchool'><div class='xcalc-field'><label>নাম</label><input id='xgScName' type='text' placeholder='যেমন: ফয়সাল' autocomplete='off'></div><div style='display:flex;gap:8px'><div class='xcalc-field' style='flex:1'><label>পরীক্ষা</label><select id='xgScExam'><option>SSC / দাখিল</option><option>HSC / আলিম</option></select></div><div class='xcalc-field' style='flex:1'><label>বোর্ড / প্রতিষ্ঠান (ঐচ্ছিক)</label><input id='xgScBoard' type='text' placeholder='যেমন: ঢাকা বোর্ড'></div></div><div class='xcalc-field'><label>বিষয় সেট</label><select id='xgScSet'><option value='ssc'>SSC — সাধারণ বিষয়গুলো</option><option value='hscSci'>HSC — বিজ্ঞান</option><option value='hscCom'>HSC — ব্যবসায় শিক্ষা</option><option value='hscHum'>HSC — মানবিক</option><option value='blank'>খালি — নিজে লিখব</option></select></div><div class='xgTabs'><button type='button' id='xgScModeMarks' class='on'>🔢 নম্বর দিয়ে</button><button type='button' id='xgScModeGrade'>🏅 গ্রেড দিয়ে</button></div><div class='xgLegend'><span style='background:#10B981'>A+ ৫.০০</span><span style='background:#0EA5E9'>A ৪.০০</span><span style='background:#6366F1'>A− ৩.৫০</span><span style='background:#F59E0B'>B ৩.০০</span><span style='background:#F97316'>C ২.০০</span><span style='background:#EF4444'>D ১.০০</span><span style='background:#7F1D1D'>F ০.০০</span></div><div id='xgScRows'></div><button class='xcalc-go' id='xgScAdd' style='background:var(--cbtn);color:var(--cfg)'>+ বিষয় যোগ করুন</button><button class='xcalc-go' id='xgScGo'>GPA হিসাব করুন</button><div class='xgDemoRow'><button type='button' class='xgMiniBtn' id='xgScDemo'>✨ ফয়সালের উদাহরণ দেখুন</button><button type='button' class='xgMiniBtn' id='xgScClear'>🗑️ সব মুছুন</button></div><div class='xcalc-out' id='xgScOut' style='display:none'></div><div class='xcalc-note'>বোর্ডের নিয়ম: ৮০+ A+ (৫.০০), ৭০–৭৯ A (৪.০০), ৬০–৬৯ A− (৩.৫০), ৫০–৫৯ B (৩.০০), ৪০–৪৯ C (২.০০), ৩৩–৩৯ D (১.০০), ৩২-এর নিচে F। ৪র্থ বিষয়ে ২-এর বেশি পয়েন্ট থাকলে বাড়তি অংশ যোগ হয়। কোনো মূল বিষয়ে F থাকলে ফেল। নম্বর না জানলে উপরে 'গ্রেড দিয়ে' বাছুন — সরাসরি গ্রেড বসিয়েই GPA বের হবে।</div></div><div id='xgUni' style='display:none'><div class='xcalc-field'><label>নাম</label><input id='xgUnName' type='text' placeholder='যেমন: সোহাগ' autocomplete='off'></div><div style='display:flex;gap:8px'><div class='xcalc-field' style='flex:1'><label>বিশ্ববিদ্যালয় (ঐচ্ছিক)</label><input id='xgUnUni' type='text' placeholder='যেমন: ঢাকা বিশ্ববিদ্যালয়'></div><div class='xcalc-field' style='flex:1'><label>সেমিস্টার (ঐচ্ছিক)</label><input id='xgUnSem' type='text' placeholder='যেমন: ৩য় সেমিস্টার'></div></div><div class='xgLegend'><span style='background:#10B981'>A+ ৪.০০</span><span style='background:#0EA5E9'>A ৩.৭৫</span><span style='background:#6366F1'>A− ৩.৫০</span><span style='background:#F59E0B'>B+ ৩.২৫</span><span style='background:#F97316'>B ৩.০০</span><span style='background:#F43F5E'>C+ ২.৫০</span><span style='background:#EF4444'>C ২.২৫</span><span style='background:#B91C1C'>D ২.০০</span><span style='background:#7F1D1D'>F ০.০০</span></div><div id='xgUnRows'></div><button class='xcalc-go' id='xgUnAdd' style='background:var(--cbtn);color:var(--cfg)'>+ কোর্স যোগ করুন</button><div class='xcalc-field' style='margin-top:12px'><label>আগের CGPA (যদি থাকে — নতুন CGPA দেখতে)</label><input id='xgUnPrev' type='number' inputmode='decimal' placeholder='যেমন: 3.50'></div><div class='xcalc-field'><label>আগে সম্পন্ন মোট ক্রেডিট</label><input id='xgUnPrevCr' type='number' inputmode='decimal' placeholder='যেমন: 60'></div><button class='xcalc-go' id='xgUnGo'>CGPA হিসাব করুন</button><div class='xgDemoRow'><button type='button' class='xgMiniBtn' id='xgUnDemo'>✨ সোহাগের উদাহরণ দেখুন</button><button type='button' class='xgMiniBtn' id='xgUnClear'>🗑️ সব মুছুন</button></div><div class='xcalc-out' id='xgUnOut' style='display:none'></div><div class='xcalc-note'>ভার্সিটির স্কেল: A+ ৪.০০, A ৩.৭৫, A− ৩.৫০, B+ ৩.২৫, B ৩.০০, B− ২.৭৫, C+ ২.৫০, C ২.২৫, D ২.০০, F ০.০০। সেমিস্টার GPA = মোট পয়েন্ট ÷ মোট ক্রেডিট।</div></div></div><div class='xcalc-panel' id='xcToolPl'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>📈 লাভ-ক্ষতি ক্যালকুলেটর</h3><div class='xcalc-field'><label>ক্রয়মূল্য / খরচ (প্রতি পিস, ৳)</label><input id='xcPlCost' type='number' inputmode='decimal' placeholder='যেমন: 500'></div><div class='xcalc-field'><label>বিক্রয়মূল্য (প্রতি পিস, ৳)</label><input id='xcPlSell' type='number' inputmode='decimal' placeholder='যেমন: 650'></div><div class='xcalc-field'><label>পরিমাণ (পিস)</label><input id='xcPlQty' type='number' inputmode='decimal' placeholder='যেমন: 10'></div><div class='xcalc-field'><label>অন্যান্য খরচ — যাতায়াত/প্যাকেজিং ইত্যাদি (মোট, ৳)</label><input id='xcPlExtra' type='number' inputmode='decimal' placeholder='যেমন: 0'></div><div class='xcalc-field'><label>লক্ষ্য লাভ (%) — ঐচ্ছিক</label><input id='xcPlTarget' type='number' inputmode='decimal' placeholder='যেমন: 20 — খালি রাখলে শুধু ব্রেক-ইভেন দেখাবে'></div><button class='xcalc-go' id='xcPlGo'>হিসাব করুন</button><div class='xcalc-out' id='xcPlOut' style='display:none'></div><div class='xcalc-note'>উদাহরণ: ৫০০৳-তে কিনে ৬৫০৳-তে বেচলে প্রতি পিসে লাভ ১৫০৳, লাভের হার ৩০%।</div></div>
 <div class='xcalc-panel' id='xcToolPct'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>🔢 শতকরা ক্যালকুলেটর</h3><div class='xcalc-field'><label>কী হিসাব করবেন?</label><select id='xcPctMode'><option value='of'>কোনো সংখ্যার এত % কত</option><option value='what'>একটি সংখ্যা আরেকটির কত %</option><option value='inc'>বৃদ্ধির পর কত হবে</option><option value='dec'>হ্রাসের পর কত হবে</option><option value='change'>দুই সংখ্যার মাঝে কত % বৃদ্ধি/হ্রাস</option></select></div><div class='xcalc-field'><label id='xcPctALabel'>সংখ্যা</label><input id='xcPctA' type='number' inputmode='decimal' placeholder='যেমন: 200'></div><div class='xcalc-field'><label id='xcPctBLabel'>শতকরা হার (%)</label><input id='xcPctB' type='number' inputmode='decimal' placeholder='যেমন: 15'></div><button class='xcalc-go' id='xcPctGo'>হিসাব করুন</button><div class='xcalc-out' id='xcPctOut' style='display:none'></div><div class='xcalc-note'>উদাহরণ: ২০০-এর ১৫% = ৩০। ২০০ থেকে ২৩০ হলে বৃদ্ধি ১৫%।</div></div>
 
 <div class='xcalc-panel' id='xcToolTz'><style>.xcTzRow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:20px 4px;border-bottom:1px solid rgba(255,255,255,.14);position:relative}.xcTzRow:last-child{border-bottom:0}.xcTzLeft{min-width:0}.xcTzCity{font-size:22px;font-weight:500;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xcTzSub{font-size:14px;opacity:.6;margin-top:4px;white-space:nowrap}.xcTzRight{display:flex;align-items:baseline;gap:6px;flex:0 0 auto}.xcTzBig{font-size:44px;font-weight:300;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}.xcTzAp{font-size:18px;opacity:.85}.xcTzDel{position:absolute;top:4px;right:0;border:0;background:transparent;color:var(--cfg);opacity:.35;width:22px;height:22px;cursor:pointer;font-size:12px}</style><button class='xcalc-back' data-back>← ফিরে যান</button><h3>🌍 সময় অঞ্চল কনভার্টার</h3><div class='xcalc-field'><label>দেশের নাম লিখুন</label><input id='xcTzInput' type='text' placeholder='যেমন: সৌদি আরব / Saudi Arabia' autocomplete='off'></div><div id='xcTzSuggest' style='display:flex;flex-wrap:wrap;gap:6px;margin:0 4px 10px'></div><button class='xcalc-go' id='xcTzGo'>সময় দেখুন ও সেভ করুন</button><div class='xcalc-out' id='xcTzOut' style='display:none'></div><div id='xcTzSaved' style='margin:6px 4px 0'></div></div>
-<div class='xcalc-panel' id='xcToolWork'><button class='xcalc-back' data-back>← ফিরে যান</button><h3>💼 কাজের দিন গণনা</h3><div class='xcalc-field'><label>শুরুর তারিখ</label><input id='xcWorkFrom' type='date'></div><div class='xcalc-field'><label>শেষ তারিখ</label><input id='xcWorkTo' type='date'></div><div class='xcalc-field'><label>সাপ্তাহিক ছুটি</label><select id='xcWorkWeekend'><option value='56'>শুক্রবার + শনিবার (বাংলাদেশ)</option><option value='60'>শনিবার + রবিবার</option><option value='5'>শুধু শুক্রবার</option><option value='6'>শুধু শনিবার</option><option value='0'>শুধু রবিবার</option></select></div><button class='xcalc-go' id='xcWorkGo'>হিসাব করুন</button><div class='xcalc-out' id='xcWorkOut' style='display:none'></div></div>
+<div class='xcalc-panel' id='xcToolWork'><style>
+.xcW2Hero{margin:12px 4px 0;border-radius:18px;padding:16px;text-align:center;background:linear-gradient(135deg,#1B2A5E,#2A4396);border:1px solid #FFD977;color:#fff}
+.xcW2Hero .xcW2Big{font-size:40px;font-weight:900;line-height:1.1}
+.xcW2Bar{height:10px;border-radius:99px;background:rgba(255,255,255,.15);overflow:hidden;margin:11px 4px 4px}.xcW2Bar i{display:block;height:100%;background:#F59E0B;border-radius:99px}
+.xcW2Grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:11px 4px 0}
+.xcW2Stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.11);border-radius:14px;padding:11px 12px}
+.xcW2Stat b{display:block;font-size:17px}.xcW2Stat span{font-size:12px;opacity:.75}
+.xcW2Row{display:flex;justify-content:space-between;gap:10px;padding:9px 4px;border-bottom:1px dashed rgba(255,255,255,.16);font-size:14px}
+.xcW2Chips{display:flex;flex-wrap:wrap;gap:7px;margin:9px 4px 0}
+.xcW2Chips button{border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;border-radius:999px;padding:7px 11px;font:inherit;font-size:12.5px;cursor:pointer;font-weight:700}
+.xcW2Tag{display:inline-block;background:rgba(255,255,255,.12);border-radius:999px;padding:4px 9px;margin:4px 4px 0 0;font-size:12px}
+.xcW2Tag i{cursor:pointer;font-style:normal;margin-left:5px;color:#FF5A5A}
+</style><button class='xcalc-back' data-back>← ফিরে যান</button><h3>💼 কাজের দিন গণনা</h3><div class='xcalc-field'><label>শুরুর তারিখ</label><input id='xcWorkFrom' type='date'></div><div class='xcalc-field'><label>শেষ তারিখ</label><input id='xcWorkTo' type='date'></div><div class='xcalc-field'><label>সাপ্তাহিক ছুটি</label><select id='xcWorkWeekend'><option value='56'>শুক্রবার + শনিবার (বাংলাদেশ)</option><option value='60'>শনিবার + রবিবার</option><option value='5'>শুধু শুক্রবার</option><option value='6'>শুধু শনিবার</option><option value='0'>শুধু রবিবার</option><option value=''>কোনো সাপ্তাহিক ছুটি নেই</option></select></div><div class='xcalc-field'><label style='display:flex;gap:8px;align-items:center'><input id='xcWorkIncl' type='checkbox' checked style='width:auto'> শেষ তারিখটাও ধরবো (উভয় দিনসহ)</label></div><div class='xcalc-field'><label style='display:flex;gap:8px;align-items:center'><input id='xcWorkAutoGov' type='checkbox' checked style='width:auto'> 🇧🇩 বাংলাদেশের সরকারি ছুটি অটো ধরবো</label><div id='xcWorkAutoList' style='margin-top:8px;font-size:13px;line-height:1.7;opacity:.9'></div></div><div class='xcalc-field'><label>নিজের অতিরিক্ত ছুটি যোগ করুন (ঐচ্ছিক)</label><div style='display:flex;gap:8px'><input id='xcWorkHol' type='date' style='flex:1'><button class='xcalc-go' id='xcWorkHolAdd' type='button' style='flex:0 0 auto;padding:0 16px'>+ যোগ</button></div><div id='xcWorkHolList' style='margin-top:8px'></div></div><div class='xcW2Chips'><button type='button' data-wchip='7'>আগামী ৭ দিন</button><button type='button' data-wchip='30'>আগামী ৩০ দিন</button><button type='button' data-wchip='90'>আগামী ৯০ দিন</button><button type='button' data-wchip='month'>এই মাস</button></div><button class='xcalc-go' id='xcWorkGo'>হিসাব করুন</button><div class='xcalc-out' id='xcWorkOut' style='display:none'></div><div class='xcalc-note'>হিসাব: মোট দিন − সাপ্তাহিক ছুটি − আপনার যোগ করা ছুটি = কাজের দিন। একই দিন দুইবার বাদ যাবে না।</div></div>
 <div class='xcalc-panel' id='xcToolHisab'><style>.xhTab{display:flex;gap:6px;overflow-x:auto;padding:2px 4px 10px;scrollbar-width:none}.xhTab button{flex:0 0 auto;border:1.5px solid #D8C98F;background:transparent;color:var(--cfg);border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}.xhTab button.on{background:#D8C98F;color:#111}.xhCard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px;margin:0 4px 10px}.xhRow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid rgba(255,255,255,.08)}.xhRow:last-child{border-bottom:0}.xhIn{color:#3ECF8E}.xhOut{color:#FF5A5A}.xhField{margin:0 4px 10px}.xhField label{display:block;font-size:13px;opacity:.75;margin:0 0 6px}.xhField input,.xhField select,.xhField textarea{width:100%;box-sizing:border-box;background:var(--cbg);color:var(--cfg);border:1.5px solid rgba(255,255,255,.15);border-radius:12px;padding:11px 12px;font-size:15px}.xhBtn{border:0;border-radius:12px;padding:12px 14px;font-weight:800;cursor:pointer;font-size:14px}.xhGreen{background:#2E9E6B;color:#fff}.xhRed{background:#D64545;color:#fff}.xhGold{background:#D8C98F;color:#111}.xhGhost{background:rgba(255,255,255,.1);color:var(--cfg)}.xhMini{padding:8px 10px;font-size:12px;border-radius:999px}.xhDel{border:0;background:transparent;color:var(--cfg);opacity:.45;cursor:pointer;font-size:16px;padding:4px 8px}.xhSheet{display:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px;margin:0 4px 10px}.xhSheet.open{display:block}
 html:has(#xcToolHisab.open),body:has(#xcToolHisab.open){background:#121212!important}
 #app:has(#xcToolHisab.open),#xcalcRoot:has(#xcToolHisab.open),.xcalc:has(#xcToolHisab.open){background:#121212!important}
@@ -5135,8 +5160,70 @@ xq$('xcVatGo').onclick=function(){var amt=parseFloat(xq$('xcVatAmt').value),sel=
 
 /* — উত্তরাধিকার (ফারায়েজ) — */
 if(xq$('xcInhSex')){xq$('xcInhSex').onchange=function(){var f=this.value==='female';xq$('xcInhHusbWrap').style.display=f?'':'none';xq$('xcInhWivesWrap').style.display=f?'none':'';};}
-/* — দিন গণনা — */ (function(){var mode=xq$('xcDaysMode');if(mode){mode.onchange=function(){var until=mode.value==='until';xq$('xcDaysFromWrap').style.display=until?'none':'';xq$('xcDaysToLabel').textContent=until?'লক্ষ্য তারিখ':'শেষ তারিখ';};mode.onchange();} xq$('xcDaysGo').onclick=function(){var out=xq$('xcDaysOut');out.style.display='block';var d1,d2;if(xq$('xcDaysMode').value==='until'){d1=new Date();d1.setHours(0,0,0,0);d2=new Date(xq$('xcDaysTo').value);}else{d1=new Date(xq$('xcDaysFrom').value);d2=new Date(xq$('xcDaysTo').value);}if(isNaN(d1)||isNaN(d2)){out.innerHTML='সঠিক তারিখ বেছে নিন।';return;}var diff=Math.round((d2-d1)/86400000);var abs=Math.abs(diff);var weeks=Math.floor(abs/7),rem=abs%7;var wd=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'][d2.getDay()];if(diff===0){out.innerHTML='<b>আজই সেই দিন! 🎉</b><br>তারিখ: '+d2.toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'})+' ('+wd+')';return;}var dir=diff>0?'বাকি':'আগে';out.innerHTML='<b>'+abs.toLocaleString('en-US')+' দিন '+dir+'</b><br>≈ '+weeks+' সপ্তাহ'+(rem?' '+rem+' দিন':'')+' · ≈ '+(abs/30.44).toFixed(1)+' মাস<br>তারিখ: '+d2.toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'})+' ('+wd+')';};})();
- /* — বিদ্যুৎ বিল — হুবহু বিলের মতো বিস্তারিত — */ xq$('xcElecGo').onclick=function(){var out=xq$('xcElecOut');out.style.display='block';var prev=parseFloat(xq$('xcElecPrev').value),curr=parseFloat(xq$('xcElecCurr').value),uIn=parseFloat(xq$('xcElecUnit').value);var u=!isNaN(curr)&&!isNaN(prev)?curr-prev:uIn;if(!u||u<0||( !isNaN(curr)&&!isNaN(prev)&&curr<prev)){out.innerHTML='সঠিক রিডিং / ইউনিট দিন। বর্তমান রিডিং পূর্ববর্তী থেকে কম হতে পারবে না।';return;}var slabs=[[75,5.26,'০–৭৫'],[125,7.20,'৭৬–২০০'],[100,7.24,'২০১–৩০০'],[100,7.59,'৩০১–৪০০'],[200,8.02,'৪০১–৬০০'],[Infinity,9.15,'৬০০+']],left=u,sub=0,slabRows='';slabs.forEach(function(s){if(left<=0)return;var take=Math.min(left,s[0]);var amt=take*s[1];sub+=amt;slabRows+='<tr><td>'+s[2]+'</td><td>'+s[1].toFixed(2)+'</td><td>'+take+'</td><td style="text-align:right">'+amt.toFixed(2)+'</td></tr>';left-=take;});var load=parseFloat(xq$('xcElecLoad').value)||0,rate=parseFloat(xq$('xcElecDemandRate').value)||0,dem=load*rate,meter=parseFloat(xq$('xcElecOther').value)||0,arr=parseFloat(xq$('xcElecArrear').value)||0;var vat=Math.round((sub+dem+meter)*0.05);var total=sub+dem+meter+vat+arr;var lps=Math.round(total*0.05);var afterDue=total+lps;var name=(xq$('xcElecName').value||'').trim()||'—';var month=(xq$('xcElecMonth').value||'').trim()||'—';var fm=function(n){return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};var fm0=function(n){return Math.round(n).toLocaleString('en-US')};out.innerHTML='<div style="background:#fff;border:2px solid #1B2A5E;border-radius:10px;overflow:hidden;color:#1f2a24;text-align:left">'
+/* — দিন গণনা — উন্নত: UTC-নির্ভুল হিসাব + বাংলা তারিখ নিশ্চিতকরণ + সমৃদ্ধ রেজাল্ট — */
+(function(){
+ var parseD=function(v){if(!v)return null;var p=String(v).split('-');if(p.length!==3)return null;var d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));return isNaN(d)?null:d;};
+ var ymd=function(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
+ var todayUTC=function(){var n=new Date();return new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()));};
+ var fmtD=function(d){try{return new Date(d.getTime()+d.getTimezoneOffset()*60000).toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'});}catch(e){return ymd(new Date(d.getTime()+d.getTimezoneOffset()*60000));}};
+ var wdName=function(d){return ['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'][new Date(d.getTime()+d.getTimezoneOffset()*60000).getDay()];};
+ var bn2=function(n){try{return Number(n).toLocaleString('bn-BD');}catch(e){return String(n);}};
+ var calBreak=function(a,b){var A=new Date(a.getTime()+a.getTimezoneOffset()*60000),B=new Date(b.getTime()+b.getTimezoneOffset()*60000);var y=B.getFullYear()-A.getFullYear(),m=B.getMonth()-A.getMonth(),d=B.getDate()-A.getDate();if(d<0){m--;var pm=new Date(B.getFullYear(),B.getMonth(),0);d+=pm.getDate();}if(m<0){y--;m+=12;}return{y:y,m:m,d:d};};
+ function preview(){
+   try{
+     var toEl=xq$('xcDaysTo'),fromEl=xq$('xcDaysFrom');
+     if(toEl){var pv=document.getElementById('xcDaysToPrev');if(!pv){pv=document.createElement('div');pv.id='xcDaysToPrev';pv.className='xcD2Prev';toEl.parentNode.insertBefore(pv,toEl.nextSibling);}var tv=parseD(toEl.value);pv.textContent=tv?('✓ বেছেছেন: '+fmtD(tv)+' · '+wdName(tv)):'';pv.style.display=tv?'block':'none';}
+     if(fromEl){var pf=document.getElementById('xcDaysFromPrev');if(!pf){pf=document.createElement('div');pf.id='xcDaysFromPrev';pf.className='xcD2Prev';fromEl.parentNode.insertBefore(pf,fromEl.nextSibling);}var fv=parseD(fromEl.value);var showF=xq$('xcDaysMode')&&xq$('xcDaysMode').value==='between';pf.textContent=fv?('✓ বেছেছেন: '+fmtD(fv)+' · '+wdName(fv)):'';
+       pf.style.display=(fv&&showF)?'block':'none';}
+   }catch(e){}
+ }
+ function calc(){
+  var out=xq$('xcDaysOut');if(!out)return;out.style.display='block';preview();
+  var mode=xq$('xcDaysMode')?xq$('xcDaysMode').value:'until';
+  if(xq$('xcDaysFromWrap'))xq$('xcDaysFromWrap').style.display=(mode==='between')?'':'none';
+  if(xq$('xcDaysToLabel'))xq$('xcDaysToLabel').textContent=mode==='until'?'লক্ষ্য তারিখ':mode==='between'?'শেষ তারিখ':'জন্মতারিখ';
+  var to=parseD(xq$('xcDaysTo')?xq$('xcDaysTo').value:'');var from;
+  if(mode==='between')from=parseD(xq$('xcDaysFrom')?xq$('xcDaysFrom').value:'');
+  else if(mode==='age'){from=to;to=todayUTC();}
+  else{from=todayUTC();}
+  if(!from||!to){out.innerHTML='👆 উপরে তারিখ বেছে নিন — হিসাব এখানে চলে আসবে।';return;}
+  var diff=Math.round((to-from)/86400000);var abs=Math.abs(diff);
+  var weeks=Math.floor(abs/7),rem=abs%7;
+  var lo=from<to?from:to,hi=from<to?to:from;var br=calBreak(lo,hi);
+  // কর্মদিবস (শুক্রবার বাদ) ও ছুটির দিন গণনা — শুধু দুই তারিখের মাঝে
+  var work=0,weekend=0;for(var i=0;i<abs;i++){var dd=new Date(lo.getTime()+i*86400000);var dow=new Date(dd.getTime()+dd.getTimezoneOffset()*60000).getDay();if(dow===5)weekend++;else work++;}
+  var dir=mode==='age'?'হয়েছে':diff>0?'বাকি':diff<0?'আগে':'';
+  var heroTitle=diff===0?'আজই সেই দিন! 🎉':(bn2(abs)+' দিন '+dir);
+  var heroSub=diff===0?('লক্ষ্য তারিখ: '+fmtD(to)+' · '+wdName(to)):(fmtD(to)+' · '+wdName(to)+' — '+fmtD(from)+' থেকে');
+  var status=diff===0?'আজই':diff>0?'এখনো '+bn2(diff)+' দিন বাকি':bn2(abs)+' দিন আগে পেরিয়ে গেছে';
+  // অগ্রগতি বার — শুধু between মোডে, আজ কতটা পেরিয়েছে
+  var prog='';
+  if(mode==='between'){var total=abs;var today=todayUTC();var done=0;if(today>lo&&today<hi)done=Math.round((today-lo)/86400000);else if(today>=hi)done=total;var pct=total?Math.round(done/total*100):100;prog='<div class="xcD2ProgWrap"><div class="xcD2ProgTop"><span>⏳ অগ্রগতি</span><b>'+bn2(pct)+'%</b></div><div class="xcD2Prog"><div class="xcD2ProgFill" style="width:'+pct+'%"></div></div><div class="xcD2ProgLbl">'+bn2(done)+' দিন পেরিয়েছে · '+bn2(total-done)+' দিন বাকি</div></div>';}
+  var copyTxt='দিন গণনা: '+fmtD(from)+' থেকে '+fmtD(to)+' = '+abs+' দিন ('+weeks+' সপ্তাহ '+rem+' দিন, '+br.y+' বছর '+br.m+' মাস '+br.d+' দিন) — '+status;
+  out.innerHTML='<div class="xcD2Hero"><div class="xcD2Big">'+heroTitle+'</div><div class="xcD2Lbl">'+heroSub+'</div></div>'
+   +'<div class="xcD2Grid">'
+   +'<div class="xcD2Stat"><b>'+bn2(abs)+'</b><span>মোট দিন</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(weeks)+' সপ্তাহ '+bn2(rem)+' দিন</b><span>সপ্তাহে ভাঙলে</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(br.y)+' বছর '+bn2(br.m)+' মাস '+bn2(br.d)+' দিন</b><span>ক্যালেন্ডার হিসাব</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(Math.round(abs/7*10)/10)+' সপ্তাহ</b><span>দশমিকে</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(work)+'</b><span>কর্মদিবস (শুক্রবার বাদে)</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(weekend)+'</b><span>শুক্রবার (ছুটি)</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(abs*24)+'</b><span>মোট ঘণ্টা</span></div>'
+   +'<div class="xcD2Stat"><b>'+bn2(abs*1440)+'</b><span>মোট মিনিট</span></div>'
+   +'</div>'+prog
+   +'<div style="margin-top:12px"><div class="xcD2Row"><span>📅 লক্ষ্য তারিখ</span><b>'+fmtD(to)+' ('+wdName(to)+')</b></div><div class="xcD2Row"><span>📅 শুরুর তারিখ</span><b>'+fmtD(from)+' ('+wdName(from)+')</b></div><div class="xcD2Row"><span>⏳ অবস্থা</span><b class="'+(diff>=0?'xcD2Ok':'xcD2Warn')+'">'+status+'</b></div></div>'
+   +'<button type="button" class="xcD2Copy" id="xcDaysCopy">📋 ফলাফল কপি করুন</button><div class="xcD2Note">তারিখ বদলালেই হিসাব সঙ্গে সঙ্গে বদলে যাবে। উপরে বাংলায় লেখা তারিখটাই হিসাবের তারিখ — ইংরেজি 12/06 আর 06/12 গুলিয়ে যাবে না।</div>';
+  var cb=document.getElementById('xcDaysCopy');if(cb)cb.onclick=function(){var done2=function(){cb.textContent='কপি হয়ে গেছে ✓';setTimeout(function(){cb.textContent='📋 ফলাফল কপি করুন';},1800);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(copyTxt).then(done2).catch(function(){done2();});}else{done2();}};
+ }
+ window.__xcDaysCalc=calc;
+ if(xq$('xcDaysMode'))xq$('xcDaysMode').onchange=calc;
+ if(xq$('xcDaysFrom')){xq$('xcDaysFrom').onchange=calc;xq$('xcDaysFrom').oninput=calc;}
+ if(xq$('xcDaysTo')){xq$('xcDaysTo').onchange=calc;xq$('xcDaysTo').oninput=calc;}
+ if(xq$('xcDaysGo'))xq$('xcDaysGo').onclick=calc;
+ document.addEventListener('click',function(e){var b=e.target&&e.target.closest?e.target.closest('[data-dchip]'):null;if(!b||!b.closest('#xcToolDays'))return;var n=+b.getAttribute('data-dchip');var d=todayUTC();d.setUTCDate(d.getUTCDate()+n);if(xq$('xcDaysTo'))xq$('xcDaysTo').value=ymd(new Date(d.getTime()+d.getTimezoneOffset()*60000));calc();});
+ try{if(xq$('xcDaysTo')&&!xq$('xcDaysTo').value){var t=new Date();xq$('xcDaysTo').value=ymd(t);}calc();}catch(e){}
+})();
+/* — বিদ্যুৎ বিল — হুবহু বিলের মতো বিস্তারিত — */ xq$('xcElecGo').onclick=function(){var out=xq$('xcElecOut');out.style.display='block';var prev=parseFloat(xq$('xcElecPrev').value),curr=parseFloat(xq$('xcElecCurr').value),uIn=parseFloat(xq$('xcElecUnit').value);var u=!isNaN(curr)&&!isNaN(prev)?curr-prev:uIn;if(!u||u<0||( !isNaN(curr)&&!isNaN(prev)&&curr<prev)){out.innerHTML='সঠিক রিডিং / ইউনিট দিন। বর্তমান রিডিং পূর্ববর্তী থেকে কম হতে পারবে না।';return;}var slabs=[[75,5.26,'০–৭৫'],[125,7.20,'৭৬–২০০'],[100,7.24,'২০১–৩০০'],[100,7.59,'৩০১–৪০০'],[200,8.02,'৪০১–৬০০'],[Infinity,9.15,'৬০০+']],left=u,sub=0,slabRows='';slabs.forEach(function(s){if(left<=0)return;var take=Math.min(left,s[0]);var amt=take*s[1];sub+=amt;slabRows+='<tr><td>'+s[2]+'</td><td>'+s[1].toFixed(2)+'</td><td>'+take+'</td><td style="text-align:right">'+amt.toFixed(2)+'</td></tr>';left-=take;});var load=parseFloat(xq$('xcElecLoad').value)||0,rate=parseFloat(xq$('xcElecDemandRate').value)||0,dem=load*rate,meter=parseFloat(xq$('xcElecOther').value)||0,arr=parseFloat(xq$('xcElecArrear').value)||0;var vat=Math.round((sub+dem+meter)*0.05);var total=sub+dem+meter+vat+arr;var lps=Math.round(total*0.05);var afterDue=total+lps;var name=(xq$('xcElecName').value||'').trim()||'—';var month=(xq$('xcElecMonth').value||'').trim()||'—';var fm=function(n){return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};var fm0=function(n){return Math.round(n).toLocaleString('en-US')};out.innerHTML='<div style="background:#fff;border:2px solid #1B2A5E;border-radius:10px;overflow:hidden;color:#1f2a24;text-align:left">'
 +'<div style="background:#EAF0FF;padding:12px;text-align:center;border-bottom:2px solid #1B2A5E"><b style="font-size:1.05rem;color:#1B2A5E">বিদ্যুৎ বিল — পল্লী বিদ্যুৎ সমিতি (আনুমানিক)</b><br><small>'+name+' • বিলের মাস: '+month+'</small></div>'
 +'<div style="padding:12px"><b>🔌 মিটার রিডিং</b><table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:.92rem"><tr style="background:#F2E8D5"><th style="border:1px solid #ddd;padding:6px;text-align:left">বিবরণ</th><th style="border:1px solid #ddd;padding:6px;text-align:right">রিডিং</th></tr><tr><td style="border:1px solid #ddd;padding:6px">পূর্ববর্তী রিডিং</td><td style="border:1px solid #ddd;padding:6px;text-align:right">'+(isNaN(prev)?'—':prev)+'</td></tr><tr><td style="border:1px solid #ddd;padding:6px">বর্তমান রিডিং</td><td style="border:1px solid #ddd;padding:6px;text-align:right">'+(isNaN(curr)?'—':curr)+'</td></tr><tr><td style="border:1px solid #ddd;padding:6px"><b>ব্যবহৃত ইউনিট</b></td><td style="border:1px solid #ddd;padding:6px;text-align:right"><b>'+u+'</b></td></tr><tr><td style="border:1px solid #ddd;padding:6px">অনুমোদিত লোড</td><td style="border:1px solid #ddd;padding:6px;text-align:right">'+load+' kW</td></tr></table>'
 +'<b>⚡ স্ল্যাব অনুযায়ী এনার্জি চার্জ</b><table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:.92rem"><tr style="background:#F2E8D5"><th style="border:1px solid #ddd;padding:6px;text-align:left">ধাপ (ইউনিট)</th><th style="border:1px solid #ddd;padding:6px">হার (৳)</th><th style="border:1px solid #ddd;padding:6px">ইউনিট</th><th style="border:1px solid #ddd;padding:6px;text-align:right">টাকা</th></tr>'+slabRows+'<tr><td colspan="3" style="border:1px solid #ddd;padding:6px"><b>মোট এনার্জি চার্জ (১)</b></td><td style="border:1px solid #ddd;padding:6px;text-align:right"><b>'+fm(sub)+'</b></td></tr></table>'
@@ -5157,7 +5244,72 @@ if(xq$('xcInhSex')){xq$('xcInhSex').onchange=function(){var f=this.value==='fema
 /* — ভার্সিটি: CGPA ৪.০০ — */var uniGrades=[['A+',4],['A',3.75],['A-',3.5],['B+',3.25],['B',3],['B-',2.75],['C+',2.5],['C',2.25],['D',2],['F',0]];function unRowHtml(course,cr,gr){var o=uniGrades.map(function(g){return "<option value='"+g[1]+"'"+(g[1]===gr?" selected":"")+">"+g[0]+" ("+g[1].toFixed(2)+")</option>";}).join('');return "<div class='xcalc-field xgUnRow xgCard'><input class='xgUnCourse' type='text' value='"+esc(course)+"' placeholder='কোর্স' aria-label='কোর্স'><input class='xgUnCredit' type='number' inputmode='decimal' placeholder='ক্রেডিট' aria-label='ক্রেডিট' value='"+(cr==null?'':cr)+"'><select class='xgUnGrade' aria-label='গ্রেড'>"+o+"</select><button type='button' class='xgDel'>✕</button></div>";}function bindUn(){document.querySelectorAll('#xgUnRows .xgDel').forEach(function(b){b.onclick=function(){b.closest('.xgUnRow').remove();calcUni();};});document.querySelectorAll('#xgUnRows input, #xgUnRows select').forEach(function(inp){inp.addEventListener('input',calcUni);inp.addEventListener('change',calcUni);});}xq$('xgUnAdd').onclick=function(){xq$('xgUnRows').insertAdjacentHTML('beforeend',unRowHtml('',3,4));bindUn();};['xgUnName','xgUnUni','xgUnSem','xgUnPrev','xgUnPrevCr'].forEach(function(id){xq$(id).addEventListener('input',calcUni);});xq$('xgUnGo').onclick=calcUni;function calcUni(){var out=xq$('xgUnOut');out.style.display='block';var rows=[];document.querySelectorAll('#xgUnRows .xgUnRow').forEach(function(r){var c=r.querySelector('.xgUnCourse').value.trim()||'কোর্স';var cr=parseFloat(r.querySelector('.xgUnCredit').value);var gp=parseFloat(r.querySelector('.xgUnGrade').value);if(!isNaN(cr)&&cr>0&&!isNaN(gp))rows.push({c:c,cr:cr,gp:gp});});if(!rows.length){out.innerHTML='অন্তত একটি কোর্সের ক্রেডিট দিন — টাইপ করলেই ফলাফল বের হবে।';return;}var totP=0,totC=0,fail=false;rows.forEach(function(r){totP+=r.gp*r.cr;totC+=r.cr;if(r.gp===0)fail=true;});var sem=totC?totP/totC:0;var name=xq$('xgUnName').value.trim()||'—';var uni=xq$('xgUnUni').value.trim();var semTxt=xq$('xgUnSem').value.trim();var pv=parseFloat(xq$('xgUnPrev').value),pc=parseFloat(xq$('xgUnPrevCr').value);var hasPrev=!isNaN(pv)&&!isNaN(pc)&&pc>0;var cgpa=hasPrev?(pv*pc+sem*totC)/(pc+totC):sem;var totalCr=hasPrev?pc+totC:totC;var cls=cgpa>=3?'First Class':cgpa>=2.25?'Second Class':cgpa>=2?'Third Class':'—';var rowsHtml=rows.map(function(r){var gl=uniGrades.filter(function(g){return g[1]===r.gp;})[0][0];return "<tr><td>"+esc(r.c)+"</td><td>"+r.cr+"</td><td><span class='xgChip' style='background:"+gradeColor(gl)+"'>"+gl+"</span></td><td>"+r.gp.toFixed(2)+"</td><td>"+(r.gp*r.cr).toFixed(2)+"</td></tr>";}).join('');out.innerHTML="<div class='xgRes'><div class='xgResHead uni'><h4>📋 সেমিস্টার ফলাফল</h4><p>"+(uni?esc(uni)+" · ":"")+(semTxt?esc(semTxt)+" · ":"")+"CGPA ৪.০০ স্কেল</p></div><div class='xgResBody'><div class='xgResName'>"+esc(name)+"</div><div class='xgResSub'>"+(uni?esc(uni):'বিশ্ববিদ্যালয়')+(semTxt?" · "+esc(semTxt):"")+"</div><div class='xgResBig uni'>"+cgpa.toFixed(2)+"</div><div class='xgResGrade'>"+(hasPrev?"নতুন CGPA":"এই সেমিস্টারের CGPA")+" · "+cls+(fail?" · ⚠️ কোনো কোর্সে F আছে":"")+"</div><div class='xgBar'><div class='xgBarFill' style='width:"+(cgpa/4*100)+"%'></div></div><div style='text-align:center;font-size:11px;color:#666'>৪.০০ স্কেলের মধ্যে "+Math.round(cgpa/4*100)+"%</div><table class='xgTbl'><tr><th>কোর্স</th><th>ক্রেডিট</th><th>গ্রেড</th><th>পয়েন্ট</th><th>মোট</th></tr>"+rowsHtml+"</table><div class='xgStatRow'><div class='xgStat'><b>"+sem.toFixed(2)+"</b><span>এই সেমিস্টার GPA</span></div><div class='xgStat'><b>"+totalCr+"</b><span>মোট ক্রেডিট</span></div><div class='xgStat'><b>"+rows.length+"</b><span>কোর্স</span></div></div></div></div><button class='xcalc-go xgCopyBtn' style='margin-top:8px'>📋 ফলাফল কপি করুন</button>";bindCopy(out);}function demoSchool(){setScMode('marks');loadScSet();var marks=[85,78,92,88,75,90,82,70];document.querySelectorAll('#xgScRows .xgScMark').forEach(function(inp,i){if(marks[i]!=null)inp.value=marks[i];});if(!xq$('xgScName').value.trim())xq$('xgScName').value='ফয়সাল';if(!xq$('xgScBoard').value.trim())xq$('xgScBoard').value='ঢাকা বোর্ড';calcSchool();}function clearSchool(){loadScSet();calcSchool();}function demoUni(){var uw=xq$('xgUnRows');uw.innerHTML='';[['CSE 101',3,4],['MAT 101',3,3.75],['ENG 101',3,3.25],['PHY 101',3,3.5]].forEach(function(cd){uw.insertAdjacentHTML('beforeend',unRowHtml(cd[0],cd[1],cd[2]));});bindUn();if(!xq$('xgUnName').value.trim())xq$('xgUnName').value='সোহাগ';xq$('xgUnPrev').value='3.50';xq$('xgUnPrevCr').value='60';calcUni();}function clearUni(){var uw=xq$('xgUnRows');uw.innerHTML='';[0,1,2].forEach(function(){uw.insertAdjacentHTML('beforeend',unRowHtml('',3,4));});bindUn();xq$('xgUnPrev').value='';xq$('xgUnPrevCr').value='';calcUni();}xq$('xgScDemo').onclick=demoSchool;xq$('xgScClear').onclick=clearSchool;xq$('xgUnDemo').onclick=demoUni;xq$('xgUnClear').onclick=clearUni;loadScSet();var uw=xq$('xgUnRows');['CSE 101','MAT 101','ENG 101'].forEach(function(cn){uw.insertAdjacentHTML('beforeend',unRowHtml(cn,3,4));});bindUn();calcUni();})();
 /* — লাভ-ক্ষতি — উন্নত — */ (function(){var calcPl=function(){var out=xq$('xcPlOut');out.style.display='block';var cost=parseFloat(xq$('xcPlCost').value),sell=parseFloat(xq$('xcPlSell').value),qty=parseFloat(xq$('xcPlQty').value)||1,extra=parseFloat(xq$('xcPlExtra').value)||0,target=parseFloat(xq$('xcPlTarget')?xq$('xcPlTarget').value:'');if(isNaN(cost)||isNaN(sell)||qty<=0){out.innerHTML='ক্রয়মূল্য, বিক্রয়মূল্য ও পরিমাণ সঠিকভাবে দিন।';return;}var per=sell-cost,buyTotal=cost*qty,totalCost=buyTotal+extra,totalSell=sell*qty,net=totalSell-totalCost;var perTrueCost=totalCost/qty,perTrueProfit=sell-perTrueCost;var lossRateCost=totalCost?Math.abs(net)/totalCost*100:0,marginSell=totalSell?Math.abs(net)/totalSell*100:0;var breakEven=perTrueCost;var fm=function(n){return '৳'+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:2})};var fmn=function(n){return '৳'+n.toLocaleString('en-US',{maximumFractionDigits:2})};var label=net>0?'✅ লাভ':(net<0?'❌ ক্ষতি':'➖ লাভ-ক্ষতি নেই');var rateLabel,marginLabel;if(net>0){rateLabel='লাভের হার (খরচের ওপর)';marginLabel='লাভের মার্জিন (বিক্রির ওপর)';}else if(net<0){rateLabel='ক্ষতির হার (খরচের ওপর)';marginLabel='ক্ষতির মার্জিন (বিক্রির ওপর)';}else{rateLabel='লাভ/ক্ষতির হার (খরচের ওপর)';marginLabel='মার্জিন (বিক্রির ওপর)';}var html='';html+='<b>'+label+': '+fm(net)+' ('+lossRateCost.toFixed(1)+'% খরচের ওপর)</b>';html+='<br>— প্রতি পিস হিসাব —';html+='<br>প্রতি পিস কেনা: '+fmn(cost)+' · প্রতি পিস বেচা: '+fmn(sell);html+='<br>প্রতি পিস আসল খরচ (অন্যান্য খরচসহ): '+fmn(totalCost)+' ÷ '+qty+' = <b>'+fmn(perTrueCost)+'</b>';html+='<br>প্রতি পিস লাভ/ক্ষতি (আসল খরচ ধরে): '+fmn(sell)+' − '+fmn(perTrueCost)+' = <b>'+(perTrueProfit>=0?'লাভ ':'ক্ষতি ')+fm(perTrueProfit)+'</b>';html+='<br>— মোট হিসাব —';html+='<br>ক্রয় মোট: '+fm(cost)+' × '+qty+' = '+fm(buyTotal);html+='<br>অন্যান্য খরচ: '+fm(extra);html+='<br>মোট খরচ: '+fm(buyTotal)+' + '+fm(extra)+' = '+fm(totalCost)+' · মোট বিক্রি: '+fm(sell)+' × '+qty+' = '+fm(totalSell);html+='<br>মোট লাভ/ক্ষতি: '+fm(totalSell)+' − '+fm(totalCost)+' = <b>'+fm(net)+'</b>';html+='<br>— হার —';html+='<br>'+rateLabel+': '+lossRateCost.toFixed(1)+'% &nbsp;·&nbsp; '+marginLabel+': '+marginSell.toFixed(1)+'%';html+='<br><span style="opacity:.85">বুঝে নিন: খরচের ওপর হার = ক্ষতি ÷ মোট খরচ = '+fm(net)+' ÷ '+fm(totalCost)+' = '+lossRateCost.toFixed(1)+'%. বিক্রির ওপর মার্জিন = ক্ষতি ÷ মোট বিক্রি = '+fm(net)+' ÷ '+fm(totalSell)+' = '+marginSell.toFixed(1)+'%. দুইটা দুই হিসাব, দুইটাই ঠিক — লস হলে এখন আর “লাভের মার্জিন” লেখা থাকবে না।</span>';html+='<br>— লস পুষিয়ে নিতে কী করতে হবে —';html+='<br>লস না করতে হলে প্রতি পিস বেচতে হবে কমপক্ষে (ব্রেক-ইভেন): <b>'+fmn(breakEven)+'</b>';if(sell<breakEven){html+='<br>এখন বেচছেন '+fmn(sell)+', তাই প্রতি পিসে আরও <b>'+fm(breakEven-sell)+'</b> বাড়াতে হবে।';}else if(sell===breakEven){html+='<br>এখন ঠিক ব্রেক-ইভেন দামে বেচছেন — লাভও নেই, লসও নেই।';}else{html+='<br>এখন ব্রেক-ইভেনের চেয়ে প্রতি পিসে <b>'+fm(sell-breakEven)+'</b> বেশি দামে বেচছেন।';}if(!isNaN(target)&&target!==0){var needPrice=perTrueCost*(1+target/100);var needTotal=needPrice*qty;html+='<br>'+target+'% লাভ করতে হলে প্রতি পিস বেচতে হবে: '+fmn(perTrueCost)+' × '+(1+target/100).toFixed(2)+' = <b>'+fmn(needPrice)+'</b> (মোট বিক্রি হতে হবে '+fm(needTotal)+')';}else{var need10=perTrueCost*1.10,need20=perTrueCost*1.20;html+='<br>১০% লাভ করতে হলে প্রতি পিস: <b>'+fmn(need10)+'</b> · ২০% লাভ করতে হলে প্রতি পিস: <b>'+fmn(need20)+'</b>';}out.innerHTML=html;};xq$('xcPlGo').onclick=calcPl;['xcPlCost','xcPlSell','xcPlQty','xcPlExtra','xcPlTarget'].forEach(function(id){var el=xq$(id);if(el)el.addEventListener('input',calcPl);});})();  /* — শতকরা — */ (function(){var mode=xq$('xcPctMode');if(mode){mode.onchange=function(){var m=mode.value;var labels={of:['সংখ্যা','শতকরা হার (%)'],what:['প্রথম সংখ্যা','দ্বিতীয় সংখ্যা (মোট)'],inc:['আগের সংখ্যা','বৃদ্ধির হার (%)'],dec:['আগের সংখ্যা','হ্রাসের হার (%)'],change:['আগের সংখ্যা','পরের সংখ্যা']};xq$('xcPctALabel').textContent=labels[m][0];xq$('xcPctBLabel').textContent=labels[m][1];};mode.onchange();} xq$('xcPctGo').onclick=function(){var out=xq$('xcPctOut');out.style.display='block';var m=xq$('xcPctMode').value,a=parseFloat(xq$('xcPctA').value),b=parseFloat(xq$('xcPctB').value);if(isNaN(a)||isNaN(b)){out.innerHTML='দুটো সংখ্যাই দিন।';return;}var f=function(n){return n.toLocaleString('en-US',{maximumFractionDigits:2})};if(m==='of'){out.innerHTML='<b>'+f(a)+' এর '+f(b)+'% = '+f(a*b/100)+'</b>';}else if(m==='what'){if(!b){out.innerHTML='দ্বিতীয় সংখ্যা ০ হতে পারবে না।';return;}out.innerHTML='<b>'+f(a)+' হলো '+f(b)+' এর '+f(a/b*100)+'%</b>';}else if(m==='inc'){out.innerHTML='<b>'+f(a)+' + '+f(b)+'% = '+f(a*(1+b/100))+'</b><br>বৃদ্ধি: '+f(a*b/100);}else if(m==='dec'){out.innerHTML='<b>'+f(a)+' − '+f(b)+'% = '+f(a*(1-b/100))+'</b><br>হ্রাস: '+f(a*b/100);}else{if(!a){out.innerHTML='আগের সংখ্যা ০ হতে পারবে না।';return;}var ch=(b-a)/a*100;out.innerHTML='<b>'+f(Math.abs(ch))+'% '+(ch>=0?'বৃদ্ধি':'হ্রাস')+'</b><br>'+f(a)+' → '+f(b)+' (পার্থক্য: '+f(b-a)+')';}};})();
 /* — সময় অঞ্চল — */ (function(){var TZMAP={'BD':'Asia/Dhaka','IN':'Asia/Kolkata','PK':'Asia/Karachi','CN':'Asia/Shanghai','JP':'Asia/Tokyo','KR':'Asia/Seoul','KP':'Asia/Pyongyang','TH':'Asia/Bangkok','VN':'Asia/Ho_Chi_Minh','ID':'Asia/Jakarta','MY':'Asia/Kuala_Lumpur','SG':'Asia/Singapore','NP':'Asia/Kathmandu','BT':'Asia/Thimphu','LK':'Asia/Colombo','MM':'Asia/Yangon','AF':'Asia/Kabul','IR':'Asia/Tehran','IQ':'Asia/Baghdad','SA':'Asia/Riyadh','AE':'Asia/Dubai','QA':'Asia/Qatar','KW':'Asia/Kuwait','BH':'Asia/Bahrain','OM':'Asia/Muscat','YE':'Asia/Aden','JO':'Asia/Amman','LB':'Asia/Beirut','SY':'Asia/Damascus','IL':'Asia/Jerusalem','PS':'Asia/Hebron','TR':'Europe/Istanbul','KZ':'Asia/Almaty','UZ':'Asia/Tashkent','KG':'Asia/Bishkek','TJ':'Asia/Dushanbe','TM':'Asia/Ashgabat','MN':'Asia/Ulaanbaatar','KH':'Asia/Phnom_Penh','LA':'Asia/Vientiane','BN':'Asia/Brunei','TL':'Asia/Dili','PH':'Asia/Manila','CY':'Asia/Nicosia','AM':'Asia/Yerevan','AZ':'Asia/Baku','GE':'Asia/Tbilisi','GB':'Europe/London','FR':'Europe/Paris','DE':'Europe/Berlin','IT':'Europe/Rome','ES':'Europe/Madrid','PT':'Europe/Lisbon','NL':'Europe/Amsterdam','BE':'Europe/Brussels','CH':'Europe/Zurich','AT':'Europe/Vienna','SE':'Europe/Stockholm','NO':'Europe/Oslo','DK':'Europe/Copenhagen','FI':'Europe/Helsinki','IE':'Europe/Dublin','IS':'Atlantic/Reykjavik','GR':'Europe/Athens','PL':'Europe/Warsaw','CZ':'Europe/Prague','SK':'Europe/Bratislava','HU':'Europe/Budapest','RO':'Europe/Bucharest','BG':'Europe/Sofia','HR':'Europe/Zagreb','SI':'Europe/Ljubljana','RS':'Europe/Belgrade','BA':'Europe/Sarajevo','ME':'Europe/Podgorica','AL':'Europe/Tirane','MK':'Europe/Skopje','MD':'Europe/Chisinau','UA':'Europe/Kyiv','BY':'Europe/Minsk','RU':'Europe/Moscow','LT':'Europe/Vilnius','LV':'Europe/Riga','EE':'Europe/Tallinn','MT':'Europe/Malta','LU':'Europe/Luxembourg','MC':'Europe/Monaco','AD':'Europe/Andorra','LI':'Europe/Vaduz','SM':'Europe/San_Marino','VA':'Europe/Vatican','EG':'Africa/Cairo','NG':'Africa/Lagos','ZA':'Africa/Johannesburg','KE':'Africa/Nairobi','ET':'Africa/Addis_Ababa','GH':'Africa/Accra','MA':'Africa/Casablanca','DZ':'Africa/Algiers','TN':'Africa/Tunis','LY':'Africa/Tripoli','SD':'Africa/Khartoum','SS':'Africa/Juba','UG':'Africa/Kampala','TZ':'Africa/Dar_es_Salaam','ZM':'Africa/Lusaka','ZW':'Africa/Harare','MZ':'Africa/Maputo','AO':'Africa/Luanda','NA':'Africa/Windhoek','BW':'Africa/Gaborone','MG':'Indian/Antananarivo','MU':'Indian/Mauritius','SC':'Indian/Mahe','KM':'Indian/Comoro','DJ':'Africa/Djibouti','ER':'Africa/Asmara','SO':'Africa/Mogadishu','RW':'Africa/Kigali','BI':'Africa/Bujumbura','CD':'Africa/Kinshasa','CG':'Africa/Brazzaville','GA':'Africa/Libreville','GQ':'Africa/Malabo','CM':'Africa/Douala','TD':'Africa/Ndjamena','CF':'Africa/Bangui','NE':'Africa/Niamey','ML':'Africa/Bamako','BF':'Africa/Ouagadougou','SN':'Africa/Dakar','GN':'Africa/Conakry','GW':'Africa/Bissau','SL':'Africa/Freetown','LR':'Africa/Monrovia','CI':'Africa/Abidjan','TG':'Africa/Lome','BJ':'Africa/Porto-Novo','MR':'Africa/Nouakchott','GM':'Africa/Banjul','CV':'Atlantic/Cape_Verde','ST':'Africa/Sao_Tome','SZ':'Africa/Mbabane','LS':'Africa/Maseru','US':'America/New_York','CA':'America/Toronto','MX':'America/Mexico_City','GT':'America/Guatemala','BZ':'America/Belize','HN':'America/Tegucigalpa','SV':'America/El_Salvador','NI':'America/Managua','CR':'America/Costa_Rica','PA':'America/Panama','CU':'America/Havana','JM':'America/Jamaica','HT':'America/Port-au-Prince','DO':'America/Santo_Domingo','BS':'America/Nassau','BB':'America/Barbados','TT':'America/Port_of_Spain','GD':'America/Grenada','VC':'America/St_Vincent','LC':'America/St_Lucia','DM':'America/Dominica','AG':'America/Antigua','KN':'America/St_Kitts','BR':'America/Sao_Paulo','AR':'America/Argentina/Buenos_Aires','CL':'America/Santiago','CO':'America/Bogota','PE':'America/Lima','VE':'America/Caracas','EC':'America/Guayaquil','BO':'America/La_Paz','PY':'America/Asuncion','UY':'America/Montevideo','GY':'America/Guyana','SR':'America/Paramaribo','AU':'Australia/Sydney','NZ':'Pacific/Auckland','FJ':'Pacific/Fiji','PG':'Pacific/Port_Moresby','SB':'Pacific/Guadalcanal','VU':'Pacific/Efate','WS':'Pacific/Apia','TO':'Pacific/Tongatapu','KI':'Pacific/Tarawa','MH':'Pacific/Majuro','FM':'Pacific/Pohnpei','PW':'Pacific/Palau','NR':'Pacific/Nauru','TV':'Pacific/Funafuti','MV':'Indian/Maldives','MW':'Africa/Blantyre'};var TZALIAS={'GB':'uk britain england','US':'usa america united states','AE':'uae','KR':'south korea','KP':'north korea','GB2':'','CZ':'czech','RU':'russia','TR':'turkey turkiye','MM':'myanmar burma','CI':'ivory coast','VE':'venezuela','BO':'bolivia','TZ':'tanzania','VA':'vatican','PS':'palestine','LA':'laos','BN':'brunei','CV':'cape verde','ST':'sao tome','CD':'congo drc','CG':'congo'};var TZ=(typeof CAP_DATA!=='undefined'?CAP_DATA.map(function(d){var eng=((d[6]||'').toLowerCase()+' '+(TZALIAS[d[0]]||'')+' '+d[0].toLowerCase()).trim();return [d[2],eng,TZMAP[d[0]]||'Asia/Dhaka'];}):[]);var saved=[];try{saved=JSON.parse(localStorage.getItem('x_tzSaved')||'[]')||[];}catch(e){saved=[];}function find(q){q=(q||'').trim().toLowerCase();if(!q)return null;var f=TZ.find(function(c){return c[0]===q||c[1]===q});if(f)return f;return TZ.find(function(c){return c[0].indexOf(q)>=0||c[1].indexOf(q)>=0||c[2].toLowerCase().indexOf(q)>=0;})||null;}function byTz(tz){return TZ.find(function(c){return c[2]===tz;});}function cityOf(tz){var p=tz.split('/');var c=p[p.length-1].replace(/_/g,' ');if(c==='Kolkata')return 'Kolkata';return c;}function diffMin(tz){try{var a=new Date().toLocaleString('en-US',{timeZone:'Asia/Dhaka'}),b=new Date().toLocaleString('en-US',{timeZone:tz});return Math.round((new Date(b)-new Date(a))/60000);}catch(e){return 0;}}function diffTxt(min){var s=min<0?'-':'+';var a=Math.abs(min);var h=Math.floor(a/60),m=a%60;return s+h+':'+(m<10?'0':'')+m;}function timeParts(tz){try{var s=new Date().toLocaleString('en-US',{timeZone:tz,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true});var parts=s.split(' ');var hm=(parts[0]||'').split(':');return {t:hm[0]+':'+(hm[1]||'00'),sec:hm[2]||'00',ap:parts[1]||''};}catch(e){return {t:'',sec:'00',ap:''};}}function dateStr(tz){try{return new Date().toLocaleString('en-US',{timeZone:tz,month:'short',day:'numeric'});}catch(e){return '';}}function row(city,tz,canDel){var tp=timeParts(tz);var d=diffTxt(diffMin(tz));return "<div class='xcTzRow' data-tz='"+tz+"'><div class='xcTzLeft'><div class='xcTzCity'>"+city+"</div><div class='xcTzSub'>"+dateStr(tz)+", "+d+"</div></div><div class='xcTzRight'><span class='xcTzBig' style='font-variant-numeric:tabular-nums'>"+tp.t+"</span>"+(tz==='Asia/Dhaka'?"<span class='xcTzSec' style='font-size:15px;font-weight:700;opacity:.75;margin-left:2px;display:inline-block;min-width:30px;text-align:left;font-variant-numeric:tabular-nums'>:"+tp.sec+"</span>":"")+"<span class='xcTzAp'>"+tp.ap+"</span></div>"+(canDel?"<button type='button' class='xcTzDel' data-tz='"+tz+"'>✕</button>":"")+"</div>";}function renderSaved(){var w=xq$('xcTzSaved');if(!w)return;var html=row('Dhaka','Asia/Dhaka',false);saved.forEach(function(tz){var c=byTz(tz);if(c)html+=row(cityOf(tz),tz,true);});w.innerHTML=html;w.querySelectorAll('.xcTzDel').forEach(function(b){b.onclick=function(ev){ev.stopPropagation();var tz=b.getAttribute('data-tz');saved=saved.filter(function(s){return s!==tz;});try{localStorage.setItem('x_tzSaved',JSON.stringify(saved));}catch(e){}renderSaved();};});}function suggest(){var w=xq$('xcTzSuggest');var q=(xq$('xcTzInput').value||'').trim().toLowerCase();if(!q){w.innerHTML='';return;}var list=TZ.filter(function(c){return c[0].indexOf(q)>=0||c[1].indexOf(q)>=0;}).slice(0,6);w.innerHTML=list.map(function(c){return "<button type='button' data-tzname='"+c[0]+"' style='border:1.5px solid #D8C98F;background:var(--cbg);color:var(--cfg);border-radius:999px;padding:7px 12px;font-weight:700;font-size:13px;cursor:pointer'>"+c[0]+"</button>"}).join('');w.querySelectorAll('[data-tzname]').forEach(function(b){b.onclick=function(){xq$('xcTzInput').value=b.getAttribute('data-tzname');w.innerHTML='';show();};});}function show(){var c=find(xq$('xcTzInput').value);var out=xq$('xcTzOut');if(!c){out.style.display='block';out.innerHTML='দেশটি পাওয়া যায়নি। তালিকা থেকে বেছে নিন।';return;}out.style.display='none';if(c[2]!=='Asia/Dhaka'&&saved.indexOf(c[2])<0){saved.push(c[2]);try{localStorage.setItem('x_tzSaved',JSON.stringify(saved));}catch(e){}}renderSaved();xq$('xcTzInput').value='';xq$('xcTzSuggest').innerHTML='';}xq$('xcTzInput').addEventListener('input',suggest);xq$('xcTzGo').onclick=show;renderSaved();setInterval(function(){var p=xq$('xcToolTz');if(!p||!p.classList.contains('open'))return;if(document.activeElement===xq$('xcTzInput'))return;document.querySelectorAll('#xcTzSaved .xcTzRow').forEach(function(r){var tz=r.getAttribute('data-tz');if(!tz)return;var tp=timeParts(tz);var big=r.querySelector('.xcTzBig');if(big)big.textContent=tp.t;var ap=r.querySelector('.xcTzAp');if(ap)ap.textContent=tp.ap;var sub=r.querySelector('.xcTzSub');if(sub)sub.textContent=dateStr(tz)+', '+diffTxt(diffMin(tz));if(tz==='Asia/Dhaka'){var sec=r.querySelector('.xcTzSec');if(sec)sec.textContent=':'+tp.sec;}});},1000);})();
- /* — কাজের দিন — */ xq$('xcWorkGo').onclick=function(){var out=xq$('xcWorkOut');out.style.display='block';var f=new Date(xq$('xcWorkFrom').value),to=new Date(xq$('xcWorkTo').value);if(isNaN(f)||isNaN(to)){out.innerHTML='সঠিক তারিখ বেছে নিন।';return;}if(to<f){var tmp=f;f=to;to=tmp;}var weekend=(xq$('xcWorkWeekend').value||'56').split('').map(Number);var total=0,work=0,off=0;for(var d=new Date(f);d<=to;d.setDate(d.getDate()+1)){total++;if(weekend.indexOf(d.getDay())>=0)off++;else work++;}out.innerHTML='<b>কাজের দিন: '+work.toLocaleString('en-US')+' দিন</b><br>মোট দিন: '+total+' · ছুটি: '+off+' দিন';};
+ /* — কাজের দিন — উন্নত v2: তারিখ বসালেই বাংলাদেশের সরকারি ছুটি অটো + মাসভিত্তিক হিসাব — */
+(function(){
+ var parseD=function(v){if(!v)return null;var p=String(v).split('-');if(p.length!==3)return null;var d=new Date(+p[0],+p[1]-1,+p[2]);return isNaN(d)?null:d;};
+ var ymd=function(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
+ var fmtD=function(d){try{return d.toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'});}catch(e){return ymd(d);}};
+ var fmtShort=function(d){try{return d.toLocaleDateString('bn-BD',{day:'numeric',month:'short'});}catch(e){return ymd(d);}};
+ var wdName=function(d){return ['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'][d.getDay()];};
+ var bn2=function(n){try{return Number(n).toLocaleString('bn-BD');}catch(e){return String(n);}};
+ var monthName=function(y,m){try{return new Date(y,m,1).toLocaleDateString('bn-BD',{month:'long',year:'numeric'});}catch(e){return y+'/'+(m+1);}};
+ /* বাংলাদেশের সরকারি ছুটি — স্থির তারিখগুলো নিশ্চিত, চাঁদ দেখার ওপর নির্ভরশীল ইসলামিক তারিখগুলো আনুমানিক (সরকারি প্রজ্ঞাপন অনুযায়ী ১ দিন এদিক-ওদিক হতে পারে, তাই তালিকায় দেখিয়ে দেওয়া হয় — চাইলে নিজে বদলে নিতে পারবেন) */
+ var FIXED=[['01-01','ইংরেজি নববর্ষ'],['02-21','শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস'],['03-26','মহান স্বাধীনতা দিবস'],['04-14','পহেলা বৈশাখ (বাংলা নববর্ষ)'],['05-01','মে দিবস'],['08-15','জাতীয় শোক দিবস'],['12-16','মহান বিজয় দিবস'],['12-25','বড়দিন (যিশু খ্রিষ্টের জন্মদিন)']];
+ /* বছরভিত্তিক: চাঁদ/ধর্মীয় ছুটি (আনুমানিক) + পূজা/বৌদ্ধ/খ্রিষ্টান প্রধান ছুটি — তারিখ বদলালে তালিকায় নামসহ দেখা যাবে */
+ var YEARLY={
+  2025:{'02-15':'শব-ই-বরাত (আনুমানিক)','03-28':'শব-ই-কদর (আনুমানিক)','03-31':'ঈদুল ফিতর (আনুমানিক)','04-01':'ঈদুল ফিতর — ২য় দিন','04-02':'ঈদুল ফিতর — ৩য় দিন','06-07':'ঈদুল আজহা (আনুমানিক)','06-08':'ঈদুল আজহা — ২য় দিন','06-09':'ঈদুল আজহা — ৩য় দিন','07-06':'পবিত্র আশুরা (আনুমানিক)','09-06':'ঈদ-ই-মিলাদুন্নবী (সা.) (আনুমানিক)','10-01':'দুর্গাপূজা — মহানবমী','10-02':'দুর্গাপূজা — বিজয়া দশমী','11-05':'প্রবারণা পূর্ণিমা (বৌদ্ধ)','12-25':'বড়দিন'},
+  2026:{'02-04':'শব-ই-বরাত (আনুমানিক)','03-17':'শব-ই-কদর (আনুমানিক)','03-21':'ঈদুল ফিতর (আনুমানিক)','03-22':'ঈদুল ফিতর — ২য় দিন','03-23':'ঈদুল ফিতর — ৩য় দিন','05-27':'ঈদুল আজহা (আনুমানিক)','05-28':'ঈদুল আজহা — ২য় দিন','05-29':'ঈদুল আজহা — ৩য় দিন','06-26':'পবিত্র আশুরা (আনুমানিক)','08-26':'ঈদ-ই-মিলাদুন্নবী (সা.) (আনুমানিক)','10-20':'দুর্গাপূজা — মহানবমী','10-21':'দুর্গাপূজা — বিজয়া দশমী','10-26':'লক্ষ্মীপূজা','10-31':'প্রবারণা পূর্ণিমা (বৌদ্ধ)','11-08':'কালীপূজা / দীপাবলি'},
+  2027:{'01-24':'শব-ই-বরাত (আনুমানিক)','03-07':'শব-ই-কদর (আনুমানিক)','03-11':'ঈদুল ফিতর (আনুমানিক)','03-12':'ঈদুল ফিতর — ২য় দিন','03-13':'ঈদুল ফিতর — ৩য় দিন','05-17':'ঈদুল আজহা (আনুমানিক)','05-18':'ঈদুল আজহা — ২য় দিন','05-19':'ঈদুল আজহা — ৩য় দিন','06-16':'পবিত্র আশুরা (আনুমানিক)','08-15':'ঈদ-ই-মিলাদুন্নবী (সা.) (আনুমানিক)','10-09':'দুর্গাপূজা — মহানবমী','10-10':'দুর্গাপূজা — বিজয়া দশমী'}
+ };
+ function autoHolidays(a,b){var out=[];for(var y=a.getFullYear();y<=b.getFullYear();y++){FIXED.forEach(function(f){var d=parseD(y+'-'+f[0]);if(d&&d>=a&&d<=b)out.push({date:ymd(d),name:f[1],auto:true});});var yr=YEARLY[y]||{};Object.keys(yr).forEach(function(md){var d=parseD(y+'-'+md);if(d&&d>=a&&d<=b)out.push({date:ymd(d),name:yr[md],auto:true});});}out.sort(function(x,y){return x.date<y.date?-1:1;});return out;}
+ var hols=[];
+ function renderHols(){var el=xq$('xcWorkHolList');if(!el)return;el.innerHTML=hols.length?hols.map(function(h,i){var d=parseD(h);return '<span class="xcW2Tag">'+(d?fmtD(d):h)+' <i data-hol="'+i+'">✕</i></span>';}).join(''):'<div style="opacity:.75;font-size:13px">এখনো নিজের কোনো ছুটি যোগ করা হয়নি — সরকারি ছুটি নিচে অটো ধরা আছে।</div>';}
+ function calc(){
+  var out=xq$('xcWorkOut');if(!out)return;out.style.display='block';
+  var a=parseD(xq$('xcWorkFrom')?xq$('xcWorkFrom').value:''),b=parseD(xq$('xcWorkTo')?xq$('xcWorkTo').value:'');
+  if(!a||!b){out.innerHTML='👆 শুরু ও শেষ তারিখ দুটোই বেছে নিন।';return;}
+  if(b<a){out.innerHTML='⚠️ শেষ তারিখ শুরুর তারিখের আগে হয়ে গেছে। শেষ তারিখ বদলে নিন।';return;}
+  var weekendVal=xq$('xcWorkWeekend')?xq$('xcWorkWeekend').value:'';var weekend=weekendVal===''?[]:weekendVal.split('').map(Number);
+  var incl=!xq$('xcWorkIncl')||xq$('xcWorkIncl').checked;var end=new Date(b);if(!incl)end.setDate(end.getDate()-1);
+  if(end<a){out.innerHTML='শেষ তারিখ বাদ দিলে কোনো দিন থাকে না। “শেষ তারিখটাও ধরবো” টিক দিন।';return;}
+  var autoOn=!xq$('xcWorkAutoGov')||xq$('xcWorkAutoGov').checked;
+  var autoList=autoOn?autoHolidays(a,end):[];
+  var autoSet={};autoList.forEach(function(h){autoSet[h.date]=h.name;});
+  /* অটো তালিকায় দেখানো */
+  var al=xq$('xcWorkAutoList');if(al){al.innerHTML=autoList.length?('✅ এই সময়ে সরকারি ছুটি অটো ধরা হয়েছে ('+bn2(autoList.length)+' দিন):<br>'+autoList.map(function(h){var d=parseD(h.date);return '• '+fmtD(d)+' ('+wdName(d)+') — '+h.name;}).join('<br>')):'ℹ️ এই সময়ে বাংলাদেশের সরকারি ছুটির তালিকায় কোনো দিন পড়েনি।';}
+  var total=Math.round((end-a)/86400000)+1,weekendCount=0,work=0,holCount=0,per=[0,0,0,0,0,0,0],holNames=[],monthMap={};
+  var holSet={};hols.forEach(function(h){holSet[h]=1;});
+  for(var d=new Date(a);d<=end;d.setDate(d.getDate()+1)){
+    var key=d.getFullYear()+'-'+d.getMonth();if(!monthMap[key])monthMap[key]={total:0,work:0,weekend:0,hol:0,y:d.getFullYear(),m:d.getMonth()};
+    monthMap[key].total++;per[d.getDay()]++;
+    if(weekend.indexOf(d.getDay())>=0){weekendCount++;monthMap[key].weekend++;continue;}
+    if(autoSet[ymd(d)]){holCount++;monthMap[key].hol++;holNames.push(fmtD(d)+' ('+wdName(d)+') — '+autoSet[ymd(d)]+' [সরকারি]');continue;}
+    if(holSet[ymd(d)]){holCount++;monthMap[key].hol++;holNames.push(fmtD(d)+' ('+wdName(d)+') — নিজের ছুটি');continue;}
+    work++;monthMap[key].work++;
+  }
+  var pct=total?Math.round(work/total*100):0;var names=['রবি','সোম','মঙ্গল','বুধ','বৃহ','শুক্র','শনি'];
+  var monthRows=Object.keys(monthMap).sort().map(function(k){var mm=monthMap[k];return '<div class="xcW2Row"><span>'+monthName(mm.y,mm.m)+'</span><b>কাজ '+bn2(mm.work)+' · ছুটি '+bn2(mm.weekend+mm.hol)+' · মোট '+bn2(mm.total)+'</b></div>';}).join('');
+  /* পরের ছুটি: শেষ তারিখের পর ৩০ দিনের মধ্যে */
+  var nextHol='';if(autoOn){var probe=new Date(end);probe.setDate(probe.getDate()+1);var probeEnd=new Date(probe);probeEnd.setDate(probeEnd.getDate()+30);var nh=autoHolidays(probe,probeEnd);if(nh.length){var nd=parseD(nh[0].date);nextHol='<div class="xcW2Row"><span>🎉 এরপরের সরকারি ছুটি</span><b>'+fmtD(nd)+' ('+wdName(nd)+') — '+nh[0].name+'</b></div>';}}
+  out.innerHTML='<div class="xcW2Hero"><div class="xcW2Big">'+bn2(work)+' দিন</div><div style="opacity:.85;font-size:14px;margin-top:4px">কাজের দিন · মোট '+bn2(total)+' দিনের মধ্যে</div></div><div class="xcW2Bar"><i style="width:'+pct+'%"></i></div><div style="text-align:center;opacity:.75;font-size:13px">'+bn2(pct)+'% দিন কাজ, '+bn2(100-pct)+'% দিন ছুটি</div><div class="xcW2Grid"><div class="xcW2Stat"><b>'+bn2(total)+'</b><span>মোট দিন</span></div><div class="xcW2Stat"><b>'+bn2(weekendCount)+'</b><span>সাপ্তাহিক ছুটি</span></div><div class="xcW2Stat"><b>'+bn2(holCount)+'</b><span>সরকারি + নিজের ছুটি</span></div><div class="xcW2Stat"><b>'+bn2(work)+'</b><span>কাজের দিন</span></div></div><div style="margin-top:12px"><div class="xcW2Row"><span>📅 '+fmtD(a)+' ('+wdName(a)+')</span><span>→</span><b>'+fmtD(end)+' ('+wdName(end)+')</b></div><div class="xcW2Row"><span>বার অনুযায়ী</span><b>'+names.map(function(n,i){return n+': '+bn2(per[i]);}).join(' · ')+'</b></div>'+nextHol+'</div><div style="margin-top:12px"><div style="font-weight:800;margin:0 4px 6px">🗓️ মাসভিত্তিক হিসাব</div>'+monthRows+'</div>'+(holNames.length?'<div style="margin-top:12px"><div style="font-weight:800;margin:0 4px 6px">🎉 বাদ যাওয়া ছুটির তালিকা ('+bn2(holNames.length)+' দিন)</div>'+holNames.map(function(h){return '<div class="xcW2Row"><span>• '+h+'</span></div>';}).join('')+'</div>':'<div style="margin:12px 4px 0;opacity:.8;font-size:13px">✅ এই সময়ে কোনো সরকারি/নিজের ছুটি পড়েনি — শুধু সাপ্তাহিক ছুটিই বাদ গেছে।</div>');
+ }
+ window.__xcWorkCalc=calc;
+ if(xq$('xcWorkGo'))xq$('xcWorkGo').onclick=calc;
+ ['xcWorkFrom','xcWorkTo'].forEach(function(id){var el=xq$(id);if(el){el.onchange=calc;el.oninput=calc;}});
+ if(xq$('xcWorkWeekend'))xq$('xcWorkWeekend').onchange=calc;
+ if(xq$('xcWorkIncl'))xq$('xcWorkIncl').onchange=calc;
+ if(xq$('xcWorkAutoGov'))xq$('xcWorkAutoGov').onchange=calc;
+ if(xq$('xcWorkHolAdd'))xq$('xcWorkHolAdd').onclick=function(){var v=xq$('xcWorkHol')?xq$('xcWorkHol').value:'';if(!v)return;if(hols.indexOf(v)<0)hols.push(v);renderHols();calc();};
+ document.addEventListener('click',function(e){
+   var h=e.target&&e.target.closest?e.target.closest('[data-hol]'):null;if(h){hols.splice(+h.getAttribute('data-hol'),1);renderHols();calc();return;}
+   var b=e.target&&e.target.closest?e.target.closest('[data-wchip]'):null;if(!b)return;var v=b.getAttribute('data-wchip');var a=new Date();a.setHours(0,0,0,0);
+   if(v==='month'){if(xq$('xcWorkFrom'))xq$('xcWorkFrom').value=ymd(new Date(a.getFullYear(),a.getMonth(),1));if(xq$('xcWorkTo'))xq$('xcWorkTo').value=ymd(new Date(a.getFullYear(),a.getMonth()+1,0));}
+   else{var e2=new Date(a);e2.setDate(e2.getDate()+(+v));if(xq$('xcWorkFrom'))xq$('xcWorkFrom').value=ymd(a);if(xq$('xcWorkTo'))xq$('xcWorkTo').value=ymd(e2);}
+   calc();
+ });
+ renderHols();
+ try{var t=new Date();if(xq$('xcWorkFrom')&&!xq$('xcWorkFrom').value)xq$('xcWorkFrom').value=ymd(t);if(xq$('xcWorkTo')&&!xq$('xcWorkTo').value){var e3=new Date(t);e3.setDate(e3.getDate()+30);xq$('xcWorkTo').value=ymd(e3);}calc();}catch(e){}
+})();
 /* — আমার হিসাব — */ (function(){var KEY='x_hisab_v1';var S=null;function def(){return {wallets:[{id:'w1',name:'ক্যাশ',bal:0},{id:'w2',name:'বিকাশ',bal:0},{id:'w3',name:'নগদ',bal:0},{id:'রকেট',name:'রকেট',bal:0},{id:'w5',name:'ব্যাংক',bal:0}],txns:[],debts:[]};}function load(){try{S=JSON.parse(localStorage.getItem(KEY))||def();}catch(e){S=def();}if(!S.wallets)S.wallets=def().wallets;if(!S.txns)S.txns=[];if(!S.debts)S.debts=[];}function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}function uid(){return 'x'+Date.now()+Math.floor(Math.random()*999);}function fmt(n){var s=Math.abs(Math.round(n)).toLocaleString('en-US');return (n<0?'- ':'')+'৳'+s;}function fmtDate(d){try{return new Date(d+'T00:00:00').toLocaleDateString('bn-BD',{day:'numeric',month:'short',year:'numeric'});}catch(e){return d;}}function todayStr(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}function wname(id){var w=S.wallets.find(function(x){return x.id===id;});return w?w.name:'—';}function sumTx(list,type){return list.filter(function(t){return t.type===type;}).reduce(function(a,t){return a+Number(t.amt||0);},0);}function periodTx(period){var t=todayStr();if(period==='today')return S.txns.filter(function(x){return x.date===t;});if(period==='month')return S.txns.filter(function(x){return x.date.slice(0,7)===t.slice(0,7);});return S.txns.slice();}var view='home',period='month',txFilter='all',txMonth=todayStr().slice(0,7),txPeriod='month',txDay=todayStr(),txYear=todayStr().slice(0,4),walletDetail=null,wHist='all';function el(id){return document.getElementById(id);}function esc(s){return String(s||'').replace(/</g,'&lt;');}
 function nowTime(){var d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');}
 function fmtTime12(tm){if(!tm)return '';var p=String(tm).split(':');var hh=parseInt(p[0]||'0',10);var ap=hh>=12?'PM':'AM';var h12=hh%12||12;return h12+':'+(p[1]||'00')+' '+ap;}
@@ -9791,5 +9943,669 @@ setInterval(function(){
 #app #xhTx{padding-left:5px!important;padding-right:5px!important;box-sizing:border-box!important}
 #app #xhHome .xhCard{border-radius:20px!important;margin-left:7px!important;margin-right:7px!important}
 </style>
+
+<!-- ===== STAY-IN-SAME-SECTION PATCH (refresh + swipe) : onno kichu change kora hoyni ===== -->
+<script id="stay-in-same-section">
+(function(){
+  var KEY='quran-stay-section-v1';
+  var restored=false;
+  function currentKey(){
+    try{
+      var on=document.querySelector('#nv button.on');
+      if(on) return 'nav:'+(on.dataset.n||on.dataset.m||on.textContent.trim());
+      if(window.__swipeMode) return 'nav:'+window.__swipeMode;
+      var h=document.querySelector('#app h1');
+      if(h) return 'h1:'+h.textContent.trim();
+    }catch(e){}
+    return 'nav:home';
+  }
+  function save(){
+    try{
+      var v={k:currentKey(), y:window.scrollY||0, t:Date.now()};
+      localStorage.setItem(KEY, JSON.stringify(v));
+      try{ sessionStorage.setItem(KEY, JSON.stringify(v)); }catch(e){}
+    }catch(e){}
+  }
+  function load(){
+    try{
+      var v=localStorage.getItem(KEY) || sessionStorage.getItem(KEY);
+      return v ? JSON.parse(v) : null;
+    }catch(e){ return null; }
+  }
+  document.addEventListener('click', save, true);
+  window.addEventListener('scroll', function(){ clearTimeout(window.__stayT); window.__stayT=setTimeout(save, 300); }, {passive:true});
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) save(); });
+  window.addEventListener('beforeunload', save);
+  setInterval(save, 1000);
+  function restore(){
+    if(restored) return;
+    var s=load();
+    if(!s || !s.k) return;
+    if(Date.now()-s.t > 1000*60*60*24) return;
+    if(s.k.indexOf('nav:')!==0) return;
+    var want=s.k.slice(4);
+    var btns=document.querySelectorAll('#nv button');
+    var target=null, current=null;
+    btns.forEach(function(b){
+      var k=b.dataset.n||b.dataset.m||b.textContent.trim();
+      if(k===want) target=b;
+      if(b.classList.contains('on')) current=b;
+    });
+    if(!target || target===current) { restored=true; return; }
+    restored=true;
+    setTimeout(function(){
+      try{ target.click(); }catch(e){}
+      setTimeout(function(){ window.scrollTo(0, s.y||0); }, 600);
+    }, 900);
+  }
+  [800, 1500, 2500].forEach(function(ms){ setTimeout(restore, ms); });
+  var sx=0, sy=0, sxTarget=null;
+  var INNER_SWIPES=['#calSwipe', '.kp-page', '#kpPage', '.cal-swipe', '[data-inner-swipe]'];
+  function isInner(el){
+    if(!el) return false;
+    try{
+      for(var i=0;i<INNER_SWIPES.length;i++){
+        if(el.closest && el.closest(INNER_SWIPES[i])) return true;
+      }
+    }catch(e){}
+    return false;
+  }
+  document.addEventListener('touchstart', function(e){
+    if(!e.touches || e.touches.length!==1) return;
+    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
+    sxTarget=e.target;
+  }, {passive:true, capture:true});
+  document.addEventListener('touchmove', function(e){
+    if(!e.touches || e.touches.length!==1) return;
+    if(isInner(sxTarget)) return;
+    var dx=e.touches[0].clientX-sx;
+    var dy=e.touches[0].clientY-sy;
+    if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.6){
+      e.stopPropagation();
+    }
+  }, {passive:false, capture:true});
+  document.addEventListener('touchend', function(e){
+    if(isInner(sxTarget)) return;
+    if(!e.changedTouches || !e.changedTouches.length) return;
+    var dx=(e.changedTouches[0].clientX-sx);
+    var dy=(e.changedTouches[0].clientY-sy);
+    if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.6){
+      e.stopPropagation();
+      save();
+    }
+  }, {passive:true, capture:true});
+})();
+</script>
+<!-- ===== /STAY-IN-SAME-SECTION PATCH ===== -->
+
+<!-- ===== BMI CALC UPGRADE ONLY : shudhu xcToolBmi, onno kichu change na ===== -->
+<style id="bmi-upgrade-css">
+#xcToolBmi select,#xcToolBmi input{width:100%;box-sizing:border-box}
+.bmi-hero{border-radius:18px;padding:16px 14px;color:#fff;text-align:center;margin:0 2px 12px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.bmi-hero small{display:block;opacity:.92;font-size:12px;font-weight:700}
+.bmi-hero .bmi-big{font-size:46px;font-weight:900;line-height:1.05;margin:4px 0 2px}
+.bmi-hero .bmi-sub{font-size:14px;font-weight:800}
+.bmi-gauge{margin:4px 2px 2px;position:relative;height:14px;border-radius:999px;background:linear-gradient(90deg,#3B82F6 0%,#3B82F6 18%,#22C55E 18%,#22C55E 46%,#F59E0B 46%,#F59E0B 64%,#EF4444 64%,#EF4444 100%)}
+.bmi-gauge i{position:absolute;top:-5px;width:4px;height:24px;background:#fff;border:2px solid #111;border-radius:4px;transform:translateX(-2px)}
+.bmi-scale{display:flex;justify-content:space-between;font-size:10px;font-weight:700;opacity:.75;margin:2px 2px 10px}
+.bmi-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 2px 10px}
+.bmi-card{background:var(--cbg,#fff);border:1px solid rgba(0,0,0,.06);border-radius:14px;padding:11px 10px;text-align:center}
+.bmi-card b{display:block;font-size:18px;line-height:1.2}
+.bmi-card span{font-size:11px;opacity:.75;font-weight:700}
+.bmi-rows{margin:0 2px}
+.bmi-rows div{display:flex;justify-content:space-between;gap:8px;padding:8px 2px;border-bottom:1px dashed rgba(128,128,128,.35);font-size:13px}
+.bmi-rows div b{text-align:right}
+.bmi-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 2px 10px}
+.bmi-chips button{border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:var(--cfg,#fff);border-radius:999px;padding:7px 11px;font-size:12px;font-weight:800;cursor:pointer}
+.bmi-hist{margin:10px 2px 0}
+.bmi-hist-item{display:flex;justify-content:space-between;gap:8px;padding:8px 6px;border-radius:10px;background:rgba(0,0,0,.04);margin-bottom:6px;font-size:13px}
+</style>
+<script id="bmi-upgrade-js">
+(function(){
+  function bn(n,d){ var v=(d==null)?n:Number(n).toFixed(d); try{ return Number(v).toLocaleString('bn-BD',{minimumFractionDigits:(d||0),maximumFractionDigits:(d||0)}); }catch(e){ return String(v); } }
+  function loadHist(){ try{ return JSON.parse(localStorage.getItem('bmi-hist-v1')||'[]'); }catch(e){ return []; } }
+  function saveHist(a){ try{ localStorage.setItem('bmi-hist-v1', JSON.stringify(a.slice(0,5))); }catch(e){} }
+  function render(){
+    var panel=document.getElementById('xcToolBmi'); if(!panel||panel.dataset.bmiDone==='1') return; panel.dataset.bmiDone='1';
+    panel.innerHTML =
+    "<button class='xcalc-back' data-back>← ফিরে যান</button>"+
+    "<h3>⚖️ BMI ক্যালকুলেটর</h3>"+
+    "<div class='bmi-hero' id='bmiHero' style='background:linear-gradient(135deg,#334155,#475569)'><small id='bmiHeroSmall'>উচ্চতা আর ওজন দিলেই হিসাব চলে আসবে</small><div class='bmi-big' id='bmiHeroBig'>—</div><div class='bmi-sub' id='bmiHeroSub'>BMI = ওজন (কেজি) ÷ উচ্চতা (মিটার)²</div></div>"+
+    "<div style='display:flex;gap:8px'><div class='xcalc-field' style='flex:1'><label>উচ্চতা</label><input id='xcBmiH' type='number' inputmode='decimal' placeholder='যেমন: 170'></div>"+
+    "<div class='xcalc-field' style='flex:1'><label>একক</label><select id='bmiHUnit'><option value='cm'>সে.মি. (cm)</option><option value='m'>মিটার (m)</option><option value='ft'>ফুট + ইঞ্চি</option></select></div>"+
+    "<div class='xcalc-field' id='bmiInWrap' style='flex:0.8;display:none'><label>ইঞ্চি</label><input id='bmiIn' type='number' inputmode='decimal' placeholder='যেমন: 8' value='0'></div></div>"+
+    "<div style='display:flex;gap:8px'><div class='xcalc-field' style='flex:1'><label>ওজন</label><input id='xcBmiW' type='number' inputmode='decimal' placeholder='যেমন: 65'></div>"+
+    "<div class='xcalc-field' style='flex:1'><label>ওজনের একক</label><select id='bmiWUnit'><option value='kg'>কেজি (kg)</option><option value='lb'>পাউন্ড (lb)</option></select></div></div>"+
+    "<div style='display:flex;gap:8px'><div class='xcalc-field' style='flex:1'><label>বয়স (ঐচ্ছিক)</label><input id='bmiAge' type='number' inputmode='numeric' placeholder='যেমন: 28'></div>"+
+    "<div class='xcalc-field' style='flex:1'><label>লিঙ্গ (ঐচ্ছিক)</label><select id='bmiSex'><option value=''>বাছুন</option><option value='male'>পুরুষ</option><option value='female'>নারী</option></select></div></div>"+
+    "<div class='xcalc-field'><label>কোমরের মাপ, সে.মি. (ঐচ্ছিক — কোমর-উচ্চতা অনুপাতের জন্য)</label><input id='bmiWaist' type='number' inputmode='decimal' placeholder='যেমন: 85'></div>"+
+    "<div class='xcalc-field'><label>কোন মানদণ্ডে দেখবেন?</label><select id='bmiStd'><option value='asian'>এশিয়ান মানদণ্ড (বাংলাদেশের জন্য উপযোগী)</option><option value='who'>WHO আন্তর্জাতিক মানদণ্ড</option></select></div>"+
+    "<div class='bmi-chips' id='bmiChips'></div>"+
+    "<button class='xcalc-go' id='xcBmiGo'>✨ হিসাব করুন</button>"+
+    "<div class='xcalc-out' id='xcBmiOut' style='display:none'></div>"+
+    "<div class='bmi-hist' id='bmiHist'></div>"+
+    "<div class='xcalc-note'>BMI একটা স্ক্রিনিং ধারণা, রোগ নির্ণয় নয়। পেশি বেশি থাকলে, গর্ভাবস্থায় বা ১৮ বছরের নিচে BMI দিয়ে সরাসরি সিদ্ধান্ত নেওয়া যায় না। ওজন নিয়ে চিন্তা থাকলে চিকিৎসকের সাথে কথা বলুন।</div>";
+
+    var hEl=document.getElementById('xcBmiH'), wEl=document.getElementById('xcBmiW'), out=document.getElementById('xcBmiOut'),
+        hUnit=document.getElementById('bmiHUnit'), wUnit=document.getElementById('bmiWUnit'), inEl=document.getElementById('bmiIn'),
+        ageEl=document.getElementById('bmiAge'), sexEl=document.getElementById('bmiSex'), waistEl=document.getElementById('bmiWaist'), stdEl=document.getElementById('bmiStd');
+
+    [['১৭০ সে.মি. / ৬৫ কেজি',170,65],['১৬০ সে.মি. / ৫৫ কেজি',160,55],['১৭৫ সে.মি. / ৭০ কেজি',175,70]].forEach(function(c){
+      var b=document.createElement('button'); b.type='button'; b.textContent=c[0];
+      b.onclick=function(){ hUnit.value='cm'; wUnit.value='kg'; document.getElementById('bmiInWrap').style.display='none'; hEl.value=c[1]; wEl.value=c[2]; calc(); };
+      document.getElementById('bmiChips').appendChild(b);
+    });
+    hUnit.onchange=function(){ document.getElementById('bmiInWrap').style.display = hUnit.value==='ft'?'':'none'; hEl.placeholder = hUnit.value==='cm'?'যেমন: 170':(hUnit.value==='m'?'যেমন: 1.70':'যেমন: 5 (ফুট)'); calc(); };
+
+    function category(bmi, std){
+      // returns [label, color, advice]
+      if(std==='asian'){
+        if(bmi<18.5) return ['কম ওজন','#3B82F6','স্বাস্থ্যকর ওজনের চেয়ে কম। পুষ্টিকর খাবার আর নিয়মিত খাওয়া নিয়ে চিকিৎসক/পুষ্টিবিদের সাথে কথা বলুন।'];
+        if(bmi<23) return ['স্বাভাবিক','#22C55E','এই রেঞ্জে থাকাটাই লক্ষ্য। নিয়মিত হাঁটা আর সুষম খাবার চালিয়ে যান।'];
+        if(bmi<25) return ['বেশি ওজন (ঝুঁকি শুরু)','#F59E0B','এশিয়ান মানদণ্ডে ২৩ থেকেই ঝুঁকি বাড়ে। এখনই হাঁটা + খাবারে নিয়ন্ত্রণ কাজে দেবে।'];
+        if(bmi<30) return ['স্থূলতা (১ম স্তর)','#F97316','ডায়াবেটিস, প্রেশারের ঝুঁকি বাড়ে। ধীরে ধীরে ওজন কমানোর পরিকল্পনার জন্য চিকিৎসকের পরামর্শ নিন।'];
+        return ['স্থূলতা (২য় স্তর)','#EF4444','ঝুঁকি বেশি। নিজে থেকে কঠিন ডায়েট না করে চিকিৎসকের সাথে পরিকল্পনা করুন।'];
+      }
+      if(bmi<18.5) return ['কম ওজন','#3B82F6','স্বাস্থ্যকর ওজনের চেয়ে কম। পুষ্টিকর খাবার নিয়ে চিকিৎসক/পুষ্টিবিদের সাথে কথা বলুন।'];
+      if(bmi<25) return ['স্বাভাবিক','#22C55E','এই রেঞ্জে থাকাটাই লক্ষ্য। নিয়মিত হাঁটা আর সুষম খাবার চালিয়ে যান।'];
+      if(bmi<30) return ['বেশি ওজন','#F59E0B','এখনই হাঁটা + খাবারে নিয়ন্ত্রণ কাজে দেবে।'];
+      return ['স্থূলতা','#EF4444','ঝুঁকি বেশি। চিকিৎসকের সাথে পরিকল্পনা করে ধীরে ধীরে ওজন কমান।'];
+    }
+    function renderHist(){
+      var box=document.getElementById('bmiHist'); var a=loadHist();
+      if(!a.length){ box.innerHTML=''; return; }
+      box.innerHTML='<h4 style="margin:0 0 6px;font-size:14px">🕘 শেষ হিসাবগুলো</h4>'+a.map(function(r,i){ return "<div class='bmi-hist-item'><span>"+r.date+" • "+bn(r.h,0)+" সে.মি. • "+bn(r.w,1)+" কেজি</span><b style='color:"+r.col+"'>BMI "+bn(r.bmi,1)+" • "+r.cat+"</b></div>"; }).join('');
+    }
+    function calc(saveHistFlag){
+      var hv=parseFloat(hEl.value), wv=parseFloat(wEl.value);
+      out.style.display='block';
+      if(!hv||!wv){ out.innerHTML='সঠিক উচ্চতা ও ওজন দিন।'; return; }
+      var hM, wKg, err='';
+      if(hUnit.value==='cm'){ hM=hv/100; if(hv<50||hv>250) err='উচ্চতা ৫০–২৫০ সে.মি.-এর মধ্যে দিন।'; }
+      else if(hUnit.value==='m'){ hM=hv; if(hv<0.5||hv>2.5) err='উচ্চতা ০.৫–২.৫ মিটারের মধ্যে দিন।'; }
+      else { var inch=parseFloat(inEl.value||'0'); hM=((hv*12)+inch)*0.0254; if(hv<2||hv>8) err='উচ্চতা ২–৮ ফুটের মধ্যে দিন।'; }
+      wKg = wUnit.value==='kg'? wv : wv*0.453592;
+      if(wKg<10||wKg>300) err='ওজন ১০–৩০০ কেজির মধ্যে দিন।';
+      if(err){ out.innerHTML=err; return; }
+      var bmi=wKg/(hM*hM);
+      var std=stdEl.value, cat=category(bmi,std);
+      var age=parseFloat(ageEl.value||'');
+      var lo = std==='asian'? 18.5*hM*hM : 18.5*hM*hM;
+      var hi = std==='asian'? 22.9*hM*hM : 24.9*hM*hM;
+      var delta = bmi<18.5? (lo-wKg) : (bmi>(std==='asian'?22.9:24.9)? (wKg-hi):0);
+      var deltaTxt = delta>0 ? (bmi<18.5? 'স্বাস্থ্যকর রেঞ্জে যেতে প্রায় <b>'+bn(delta,1)+' কেজি বাড়াতে</b> হবে' : 'স্বাস্থ্যকর রেঞ্জে যেতে প্রায় <b>'+bn(delta,1)+' কেজি কমাতে</b> হবে') : 'আপনি স্বাস্থ্যকর রেঞ্জের ভেতরেই আছেন 🎉';
+      // BMR Mifflin-St Jeor (needs age + sex; otherwise skip)
+      var bmrTxt='', tdeeTxt='';
+      if(age && age>=10 && age<=100 && sexEl.value){
+        var hCm=hM*100;
+        var bmr = sexEl.value==='male' ? (10*wKg+6.25*hCm-5*age+5) : (10*wKg+6.25*hCm-5*age-161);
+        bmrTxt='<div><span>BMR (শরীরের বেসিক খরচ, আনুমানিক)</span><b>'+bn(bmr,0)+' ক্যালরি/দিন</b></div>';
+        tdeeTxt='<div><span>হালকা চলাফেরায় দৈনিক খরচ (আনুমানিক)</span><b>'+bn(bmr*1.375,0)+' ক্যালরি/দিন</b></div>';
+      }
+      // WHtR
+      var whtrTxt='';
+      var waist=parseFloat(waistEl.value||'');
+      if(waist && waist>30 && waist<200){
+        var r=waist/(hM*100);
+        whtrTxt='<div><span>কোমর-উচ্চতা অনুপাত</span><b>'+r.toFixed(2)+' • '+(r<0.5?'ঠিক আছে':(r<0.6?'সতর্ক থাকুন':'বেশি'))+'</b></div>';
+      }
+      // Devine ideal weight (estimate)
+      var inchTotal=hM/0.0254, overInch=Math.max(0, inchTotal-60);
+      var devine = sexEl.value==='female'? 45.5+2.3*overInch : 50+2.3*overInch;
+      var pct=Math.max(0,Math.min(100, (bmi-14)/(40-14)*100));
+      document.getElementById('bmiHero').style.background='linear-gradient(135deg,'+cat[1]+','+cat[1]+'CC)';
+      document.getElementById('bmiHeroSmall').textContent=bn(hM*100,0)+' সে.মি. • '+bn(wKg,1)+' কেজি'+(age?' • '+bn(age,0)+' বছর':'');
+      document.getElementById('bmiHeroBig').textContent=bn(bmi,1);
+      document.getElementById('bmiHeroSub').textContent=cat[0]+' • '+(std==='asian'?'এশিয়ান মানদণ্ড':'WHO মানদণ্ড');
+      var childNote = (age && age<18) ? "<div style='background:#FEF3C7;border-radius:10px;padding:10px 12px;font-size:13px;margin:0 2px 10px'>⚠️ ১৮ বছরের নিচে প্রাপ্তবয়স্কদের BMI ক্যাটাগরি প্রযোজ্য নয় — শিশু-কিশোরদের জন্য বয়স অনুযায়ী BMI পার্সেন্টাইল লাগে। এই ফলটা শুধু ধারণা হিসেবে নিন, শিশু চিকিৎসকের সাথে কথা বলুন।</div>" : '';
+      out.innerHTML = childNote +
+        "<div class='bmi-gauge'><i style='left:"+pct+"%'></i></div><div class='bmi-scale'><span>১৪</span><span>১৮.৫</span><span>"+(std==='asian'?'২৩':'২৫')+"</span><span>"+(std==='asian'?'২৫':'৩০')+"</span><span>৪০</span></div>"+
+        "<div class='bmi-grid'><div class='bmi-card'><b style='color:"+cat[1]+"'>"+cat[0]+"</b><span>ক্যাটাগরি</span></div><div class='bmi-card'><b>"+bn(lo,1)+" – "+bn(hi,1)+" কেজি</b><span>স্বাস্থ্যকর ওজনের রেঞ্জ</span></div></div>"+
+        "<div style='font-size:13px;line-height:1.7;margin:0 2px 10px'>💡 "+cat[2]+"<br>🎯 "+deltaTxt+".</div>"+
+        "<div class='bmi-rows'><div><span>BMI সূত্র</span><b>"+bn(wKg,1)+" ÷ ("+bn(hM,2)+" × "+bn(hM,2)+") = "+bn(bmi,1)+"</b></div>"+
+        "<div><span>আদর্শ ওজন (Devine, আনুমানিক)</span><b>"+(sexEl.value? bn(devine,1)+' কেজি':'লিঙ্গ দিলে দেখাবে')+"</b></div>"+
+        whtrTxt + bmrTxt + tdeeTxt + "</div>";
+      // save history (only when both valid)
+      if(saveHistFlag){ var a=loadHist(); a.unshift({date:new Date().toLocaleDateString('bn-BD',{day:'numeric',month:'short'}), h:hM*100, w:wKg, bmi:bmi, cat:cat[0], col:cat[1]}); saveHist(a); } renderHist();
+    }
+    [hEl,wEl,inEl,ageEl,waistEl].forEach(function(el){ el.addEventListener('input',calc); el.addEventListener('change',calc); });
+    [hUnit,wUnit,sexEl,stdEl].forEach(function(el){ el.addEventListener('change',calc); });
+    document.getElementById('xcBmiGo').onclick=function(e){ if(e) e.preventDefault(); calc(true); };
+    renderHist();
+  }
+  render();
+  new MutationObserver(render).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<!-- ===== /BMI CALC UPGRADE ===== -->
+
+<!-- ===== SCI CALC UPGRADE ONLY : shudhu scientific calculator, onno kichu change na ===== -->
+<style id="sci-upgrade-css">
+#xcSci{display:none;flex-direction:column;gap:6px;margin:6px 2px 2px}
+#xcSci.open{display:flex}
+.sci-modebar{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.sci-modebar button{border:0;border-radius:999px;padding:8px 12px;font-size:12px;font-weight:900;cursor:pointer;background:#2a4a8a;color:#fff}
+.sci-modebar button.on{background:#FF9F0A;color:#111}
+.sci-modebar button.mem{background:#1e3a6e}
+.sci-modebar .sci-stat{margin-left:auto;font-size:11px;font-weight:800;opacity:.85}
+#xcSci .sci-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+#xcSci .sci-grid button{border:0;border-radius:14px;padding:11px 2px;font-size:14px;font-weight:800;cursor:pointer;background:#1e3a6e;color:#fff;min-width:0}
+#xcSci .sci-grid button:active{transform:scale(.96)}
+#xcSci .sci-grid button.fn{background:#25477f}
+#xcSci .sci-grid button.cnst{background:#6D4BAE}
+#xcSci .sci-grid button.mem2{background:#0B6E4F}
+#xcSci .sci-grid button:active{background:#FF9F0A;color:#111}
+#xcalcRoot .xcalc-disp{position:relative}
+#sciStatus{font-size:11px;font-weight:900;letter-spacing:.5px;opacity:.85;text-align:right;padding:0 2px 2px}
+#xcSciBtn{font-size:13px!important;line-height:1.2}
+</style>
+<script id="sci-upgrade-js">
+(function(){
+  var sci=document.getElementById('xcSci'); if(!sci||sci.dataset.upg==='1') return; sci.dataset.upg='1';
+  var exprEl=document.getElementById('xcExpr'), resEl=document.getElementById('xcRes');
+  var disp=document.querySelector('#xcalcRoot .xcalc-disp');
+  if(disp && !document.getElementById('sciStatus')){ var st=document.createElement('div'); st.id='sciStatus'; disp.insertBefore(st, disp.firstChild); }
+  var S={expr:'', justEq:false, deg:true, inv:false, mem:0, ans:0, hasAns:false};
+  function fmt(n){ if(!isFinite(n)) return 'ভুল হিসাব'; if(Math.abs(n)>=1e12||(Math.abs(n)<1e-9&&n!==0)) return n.toExponential(6); var r=Math.round(n*1e10)/1e10; return r.toLocaleString('en-US',{maximumFractionDigits:10}); }
+  function status(){ var el=document.getElementById('sciStatus'); if(el) el.textContent=(S.deg?'DEG':'RAD')+(S.inv?' • INV':'')+' • M: '+fmt(S.mem)+(S.hasAns?' • Ans: '+fmt(S.ans):''); }
+  // ---------- parser (eval chara, implicit gunon shoho) ----------
+  function safeEval(s){
+    s=s.replace(/−/g,'-').replace(/×/g,'*').replace(/÷/g,'/').replace(/π/g,'pi');
+    var toks=[],i=0;
+    while(i<s.length){ var c=s[i];
+      if(c===' '){i++;continue}
+      if(/[0-9.]/.test(c)){ var num=''; while(i<s.length&&/[0-9.]/.test(s[i])){num+=s[i];i++} if((num.match(/\./g)||[]).length>1) throw 0; toks.push({t:'n',v:parseFloat(num)}); continue; }
+      if('+-*/^%!()'.indexOf(c)>=0){ toks.push({t:'o',v:c}); i++; continue; }
+      if(s.slice(i,i+3)==='mod'){ toks.push({t:'o',v:'mod'}); i+=3; continue; }
+      var m=s.slice(i).match(/^(asin|acos|atan|asinh|acosh|atanh|sinh|cosh|tanh|sin|cos|tan|log2|log|ln|sqrt|cbrt|abs|exp|Ans|tau|phi|pi|e)/);
+      if(m){ var name=m[1]; toks.push({t:(name==='pi'||name==='tau'||name==='phi'||name==='e'||name==='Ans')?'c':'f',v:name}); i+=name.length; continue; }
+      throw 0;
+    }
+    var pos=0; function peek(){return toks[pos]} function next(){return toks[pos++]}
+    function parseExpr(){ var v=parseTerm(); while(peek()&&peek().t==='o'&&(peek().v==='+'||peek().v==='-')){ var op=next().v, r=parseTerm(); v=op==='+'?v+r:v-r; } return v; }
+    function parseTerm(){ var v=parseFactor(); while(true){ var tk=peek(); if(tk&&tk.t==='o'&&(tk.v==='*'||tk.v==='/'||tk.v==='mod')){ next(); var r=parseFactor(); v= tk.v==='*'?v*r:(tk.v==='/'?v/r:v%r); continue; }
+      if(tk&& (tk.t==='n'||tk.t==='c'||(tk.t==='f')||(tk.t==='o'&&tk.v==='('))){ var r2=parseFactor(); v=v*r2; continue; } break; } return v; }
+    function parseFactor(){ var v=parseUnary(); if(peek()&&peek().t==='o'&&peek().v==='^'){ next(); var e=parseFactor(); v=Math.pow(v,e); } return v; }
+    function parseUnary(){ if(peek()&&peek().t==='o'&&peek().v==='-'){ next(); return -parseUnary(); } if(peek()&&peek().t==='o'&&peek().v==='+'){ next(); return parseUnary(); } return parsePost(); }
+    function parsePost(){ var v=parsePrim(); while(peek()&&peek().t==='o'&&(peek().v==='%'||peek().v==='!')){ var op=next().v; if(op==='%') v=v/100; else { if(v<0||Math.floor(v)!==v||v>170) throw 0; var f=1; for(var k=2;k<=v;k++) f*=k; v=f; } } return v; }
+    function trig(fn,a){ var rad=S.deg? a*Math.PI/180 : a; if(fn==='sin') return Math.sin(rad); if(fn==='cos') return Math.cos(rad); if(fn==='tan'){ var c=Math.cos(rad); if(Math.abs(c)<1e-12) throw 0; return Math.tan(rad); } return 0; }
+    function invTrig(fn,a){ var r; if(fn==='asin'){ if(a<-1||a>1) throw 0; r=Math.asin(a); } else if(fn==='acos'){ if(a<-1||a>1) throw 0; r=Math.acos(a); } else r=Math.atan(a); return S.deg? r*180/Math.PI : r; }
+    function parsePrim(){ var tk=peek(); if(!tk) throw 0;
+      if(tk.t==='n'){ next(); return tk.v; }
+      if(tk.t==='c'){ next(); if(tk.v==='pi') return Math.PI; if(tk.v==='tau') return Math.PI*2; if(tk.v==='phi') return 1.618033988749895; if(tk.v==='e') return Math.E; if(tk.v==='Ans'){ if(!S.hasAns) throw 0; return S.ans; } throw 0; }
+      if(tk.t==='f'){ var fn=next().v; if(!peek()||peek().v!=='(') throw 0; next(); var a=parseExpr(); if(!peek()||peek().v!==')') throw 0; next();
+        if(fn==='sin'||fn==='cos'||fn==='tan') return trig(fn,a);
+        if(fn==='asin'||fn==='acos'||fn==='atan') return invTrig(fn,a);
+        if(fn==='sinh') return Math.sinh(a); if(fn==='cosh') return Math.cosh(a); if(fn==='tanh') return Math.tanh(a);
+        if(fn==='asinh') return Math.asinh(a); if(fn==='acosh'){ if(a<1) throw 0; return Math.acosh(a); } if(fn==='atanh'){ if(a<=-1||a>=1) throw 0; return Math.atanh(a); }
+        if(fn==='log'){ if(a<=0) throw 0; return Math.log10(a); } if(fn==='ln'){ if(a<=0) throw 0; return Math.log(a); } if(fn==='log2'){ if(a<=0) throw 0; return Math.log2(a); }
+        if(fn==='sqrt'){ if(a<0) throw 0; return Math.sqrt(a); } if(fn==='cbrt') return Math.cbrt(a);
+        if(fn==='abs') return Math.abs(a); if(fn==='exp') return Math.exp(a); throw 0; }
+      if(tk.t==='o'&&tk.v==='('){ next(); var v=parseExpr(); if(!peek()||peek().v!==')') throw 0; next(); return v; }
+      throw 0;
+    }
+    var out=parseExpr(); if(pos!==toks.length) throw 0; return out;
+  }
+  function show(){
+    exprEl.textContent=S.expr||'';
+    try{ resEl.textContent=S.expr?fmt(safeEval(S.expr)):'0'; }catch(e){ resEl.textContent=S.expr?'…':'0'; }
+    status();
+  }
+  function curVal(){ try{ return safeEval(S.expr); }catch(e){ return NaN; } }
+  // ---------- sci panel rebuild ----------
+  function fnBtn(label,key,cls){ return "<button type='button' data-sk='"+key+"' class='"+(cls||'fn')+"'>"+label+"</button>"; }
+  function buildSci(){
+    var trig1 = S.inv? ['asin','acos','atan'] : ['sin','cos','tan'];
+    var hyp1 = S.inv? ['asinh','acosh','atanh'] : ['sinh','cosh','tanh'];
+    sci.innerHTML =
+    "<div class='sci-modebar'>"+
+      "<button type='button' id='sciDeg' class='"+(S.deg?'on':'')+"'>DEG</button>"+
+      "<button type='button' id='sciRad' class='"+(!S.deg?'on':'')+"'>RAD</button>"+
+      "<button type='button' id='sciInv' class='"+(S.inv?'on':'')+"'>INV</button>"+
+      "<button type='button' class='mem' id='sciMc'>MC</button>"+
+      "<button type='button' class='mem' id='sciMr'>MR</button>"+
+      "<button type='button' class='mem' id='sciMplus'>M+</button>"+
+      "<span class='sci-stat'>সায়েন্টিফিক</span></div>"+
+    "<div class='sci-grid'>"+
+      fnBtn(trig1[0], trig1[0]+'(') + fnBtn(trig1[1], trig1[1]+'(') + fnBtn(trig1[2], trig1[2]+'(') + fnBtn(hyp1[0], hyp1[0]+'(') + fnBtn(hyp1[1], hyp1[1]+'(') +
+      fnBtn(hyp1[2], hyp1[2]+'(') + fnBtn('√','sqrt(') + fnBtn('∛','cbrt(') + fnBtn('x²','^2') + fnBtn('x³','^3') +
+      fnBtn('xʸ','^') + fnBtn('10ˣ','10^(') + fnBtn('eˣ','exp(') + fnBtn('log','log(') + fnBtn('ln','ln(') +
+      fnBtn('log₂','log2(') + fnBtn('1/x','1/(') + fnBtn('|x|','abs(') + fnBtn('π','pi','cnst') + fnBtn('τ','tau','cnst') +
+      fnBtn('φ','phi','cnst') + fnBtn('e','e','cnst') + fnBtn('!','!') + fnBtn('mod','mod') + fnBtn('Ans','Ans','mem2') +
+      fnBtn('(','(') + fnBtn(')',')') + fnBtn('+/-','neg') + fnBtn('00','00') + fnBtn('⌫','DEL') +
+    "</div>";
+    sci.querySelector('#sciDeg').onclick=function(){ S.deg=true; buildSci(); show(); };
+    sci.querySelector('#sciRad').onclick=function(){ S.deg=false; buildSci(); show(); };
+    sci.querySelector('#sciInv').onclick=function(){ S.inv=!S.inv; buildSci(); show(); };
+    sci.querySelector('#sciMc').onclick=function(){ S.mem=0; show(); };
+    sci.querySelector('#sciMr').onclick=function(){ if(S.justEq) S.expr=''; S.expr+=fmt(S.mem).replace(/,/g,''); S.justEq=false; show(); };
+    sci.querySelector('#sciMplus').onclick=function(){ var v=curVal(); if(!isNaN(v)) S.mem+=v; show(); };
+    sci.querySelectorAll('[data-sk]').forEach(function(b){ b.addEventListener('pointerdown',function(ev){ ev.preventDefault(); ev.stopPropagation(); pressKey(b.dataset.sk); }); b.addEventListener('click',function(ev){ ev.preventDefault(); ev.stopPropagation(); }); });
+  }
+  function pressKey(k){
+    if(k==='AC'){ S.expr=''; S.justEq=false; show(); return; }
+    if(k==='DEL'){ S.expr=S.expr.slice(0,-1); S.justEq=false; show(); return; }
+    if(k==='neg'){ // toggle sign of whole expr: wrap / unwrap
+      if(S.expr.slice(0,2)==='-('&&S.expr.slice(-1)===')') S.expr=S.expr.slice(2,-1);
+      else if(S.expr) S.expr='-('+S.expr+')';
+      show(); return;
+    }
+    if(k==='='){
+      if(!S.expr) return;
+      try{ var v=safeEval(S.expr); var disp=S.expr; S.ans=v; S.hasAns=true; S.expr=String(Math.round(v*1e10)/1e10); S.justEq=true;
+        exprEl.textContent=disp+' ='; resEl.textContent=fmt(v); status();
+        try{ var h=JSON.parse(localStorage.getItem('x_calcHist')||'[]'); h.unshift({e:disp,r:fmt(v)}); localStorage.setItem('x_calcHist',JSON.stringify(h.slice(0,30))); }catch(e){}
+      }catch(e){ resEl.textContent='ভুল হিসাব'; }
+      return;
+    }
+    if(S.justEq){ if(/[0-9.(]/.test(k)||k==='pi'||k==='e'||k==='tau'||k==='phi'||k==='Ans'||/^[a-z]/.test(k)||k==='('){ S.expr=''; } S.justEq=false; }
+    // operator replace: porpor 2 operator na
+    if('+-*/^'.indexOf(k)>=0 && S.expr!==''){
+      var last=S.expr.slice(-1);
+      if('+-*/^'.indexOf(last)>=0){ if(!(k==='-'&&last!=='-')){ S.expr=S.expr.slice(0,-1)+k; show(); return; } }
+    }
+    if(k==='^2'||k==='^3'){ S.expr+='^'+k.slice(1); show(); return; }
+    S.expr+=k; show();
+  }
+  // hijack ALL calculator keys (sci + main grid) at target level, before old handler
+  var grid=document.getElementById('xcGrid');
+  [grid, sci].forEach(function(box){ if(!box) return; box.querySelectorAll('[data-k]').forEach(function(b){ b.addEventListener('pointerdown',function(ev){ ev.preventDefault(); ev.stopPropagation(); var k=b.dataset.k; if(k==='−')k='-'; if(k==='÷')k='/'; if(k==='×')k='*'; pressKey(k); }); b.addEventListener('click',function(ev){ ev.preventDefault(); ev.stopPropagation(); }); }); });
+  // sci toggle button: fix label + hijack
+  var tgl=document.getElementById('xcSciBtn');
+  if(tgl){ tgl.innerHTML='ƒx<br>SCI'; tgl.addEventListener('pointerdown',function(ev){ ev.preventDefault(); ev.stopPropagation(); sci.classList.toggle('open'); }); tgl.addEventListener('click',function(ev){ ev.preventDefault(); ev.stopPropagation(); }); }
+  // keyboard support
+  document.addEventListener('keydown',function(ev){
+    var tag=(document.activeElement&&document.activeElement.tagName)||'';
+    if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT') return;
+    var panelOpen=document.querySelector('.xcalc-panel.open'); if(panelOpen) return;
+    var k=ev.key;
+    if(/^[0-9.]$/.test(k)){ pressKey(k); }
+    else if(k==='+'||k==='-'||k==='*'||k==='/'||k==='%'||k==='('||k===')'||k==='^'){ ev.preventDefault(); pressKey(k==='*'?'*':k); }
+    else if(k==='Enter'||k==='='){ ev.preventDefault(); pressKey('='); }
+    else if(k==='Backspace'){ pressKey('DEL'); }
+    else if(k==='Escape'){ pressKey('AC'); }
+    else if(k==='!'){ pressKey('!'); }
+    else if(k==='p'||k==='P'){ pressKey('pi'); }
+  });
+  buildSci(); S.expr=''; show();
+})();
+</script>
+<!-- ===== /SCI CALC UPGRADE ===== -->
+
+<!-- ===== INHERITANCE UPGRADE ONLY : shudhu xcToolInh, engine e haat deoa hoy nai ===== -->
+<style id="inh-upgrade-css">
+#xcToolInh .inh-hero{background:linear-gradient(135deg,#0B6E4F,#10B981);border-radius:18px;padding:14px 14px 12px;color:#fff;margin:0 2px 12px;box-shadow:0 8px 20px rgba(11,110,79,.35)}
+#xcToolInh .inh-hero b{font-size:17px;display:block}
+#xcToolInh .inh-hero span{font-size:12.5px;opacity:.92;line-height:1.5;display:block;margin-top:4px}
+#xcToolInh .inh-sec{font-size:13px;font-weight:900;letter-spacing:.3px;margin:14px 4px 6px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.07);border-left:4px solid #10B981}
+#xcToolInh .inh-step{display:flex;gap:6px;align-items:center}
+#xcToolInh .inh-step input{flex:1;text-align:center;font-size:16px;font-weight:800}
+#xcToolInh .inh-step button{width:44px;height:44px;border-radius:12px;border:0;background:#1e3a6e;color:#fff;font-size:20px;font-weight:900;cursor:pointer;flex:none}
+#xcToolInh .inh-step button:active{transform:scale(.94);background:#FF9F0A;color:#111}
+#xcToolInh .inh-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 2px 4px}
+#xcToolInh .inh-chips button{border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:var(--cfg,#fff);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:800;cursor:pointer}
+#xcToolInh .inh-chips button:active{background:#FF9F0A;color:#111}
+#xcToolInh .inh-sum{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);border-radius:14px;padding:11px 12px;font-size:13px;line-height:1.7;margin:10px 2px}
+#xcToolInh .inh-warn{background:#FEF3C7;color:#92400E;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.6;margin:8px 2px}
+#xcToolInh .inh-warn.err{background:#FEE2E2;color:#991B1B}
+#xcToolInh .inh-bars{margin:0 0 12px}
+#xcToolInh .inh-bar-row{margin-bottom:8px}
+#xcToolInh .inh-bar-top{display:flex;justify-content:space-between;font-size:13px;font-weight:800;margin-bottom:4px}
+#xcToolInh .inh-bar{height:12px;border-radius:999px;background:rgba(128,128,128,.25);overflow:hidden}
+#xcToolInh .inh-bar i{display:block;height:100%;border-radius:999px}
+#xcToolInh .inh-copy{width:100%;border:0;border-radius:12px;padding:11px;font-size:14px;font-weight:800;cursor:pointer;background:#1e3a6e;color:#fff;margin:0 0 10px}
+#xcToolInh .inh-copy:active{background:#FF9F0A;color:#111}
+#xcToolInh .inh-miss{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.4);border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.6;margin:8px 2px;color:var(--cfg,#fff)}
+#xcToolInh .inh-mode{display:flex;gap:6px;margin:0 2px 10px}
+#xcToolInh .inh-mode button{flex:1;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:var(--cfg,#fff);border-radius:999px;padding:10px 6px;font-size:13px;font-weight:800;cursor:pointer}
+#xcToolInh .inh-mode button.on{background:#FF9F0A;color:#111;border-color:#FF9F0A}
+</style>
+<script id="inh-upgrade-js">
+(function(){
+  function init(){
+    var panel=document.getElementById('xcToolInh'); if(!panel||panel.dataset.inhUpg==='1') return; panel.dataset.inhUpg='1';
+    var $=function(id){return document.getElementById(id)};
+    var goBtn=$('xcInhGo'), out=$('xcInhOut');
+    // ---- hero + mode + chips (existing DOM nosto na kore, upore boshano) ----
+    var hero=document.createElement('div'); hero.className='inh-hero';
+    hero.innerHTML='<b>⚖️ উত্তরাধিকার (ফারায়েজ)</b><span>আগে ঋণ, কাফন-দাফন ও ওসিয়ত বাদ যাবে, তারপর বাকি সম্পত্তি সূরা নিসা (৪:১১-১২, ১৭৬) অনুযায়ী হানাফি নিয়মে ভাগ হবে। নিচে ওয়ারিশ বাছুন, ফল সাথে সাথে দেখুন।</span>';
+    panel.insertBefore(hero, panel.children[2]||null);
+    var mode=document.createElement('div'); mode.className='inh-mode';
+    mode.innerHTML='<button type="button" id="inhModeMoney" class="on">💰 টাকার হিসাব</button><button type="button" id="inhModeLand">🌾 জমির হিসাব (শতাংশ)</button>';
+    panel.insertBefore(mode, hero.nextSibling);
+    var chips=document.createElement('div'); chips.className='inh-chips';
+    chips.innerHTML='<button type="button" data-ex="1">👨‍👩‍👧‍👦 উদাহরণ ১: স্ত্রী+বাবা-মা+ছেলেমেয়ে</button><button type="button" data-ex="2">👩 উদাহরণ ২: স্বামী+মা+মেয়ে</button><button type="button" data-ex="3">👩‍👩 উদাহরণ ৩: স্ত্রী+মা+দুই বোন</button>';
+    panel.insertBefore(chips, mode.nextSibling);
+    // ---- section headings (existing fields er age) ----
+    function sec(txt, beforeEl){ var d=document.createElement('div'); d.className='inh-sec'; d.textContent=txt; panel.insertBefore(d, beforeEl); return d; }
+    sec('১ • মৃত ব্যক্তি', $('xcInhSex').closest('.xcalc-field'));
+    sec('২ • সম্পত্তি ও দায়', $('xcInhTotal').closest('.xcalc-field'));
+    sec('৩ • জীবিত ওয়ারিশ', $('xcInhWivesWrap'));
+    // ---- summary + warnings box ----
+    var sumBox=document.createElement('div'); sumBox.className='inh-sum'; sumBox.id='inhSumBox';
+    var warnBox=document.createElement('div'); warnBox.id='inhWarnBox';
+    var missBox=document.createElement('div'); missBox.className='inh-miss';
+    missBox.innerHTML='⚠️ <b>এই ক্যালকুলেটরে নেই:</b> নাতি-নাতনি (ছেলের সন্তান), চাচা/ফুফু, ভাতিজা/ভাগিনা, গর্ভের সন্তান। এদের কেউ থাকলে বা একমাত্র ওয়ারিশ হলে ফল বদলে যেতে পারে, তাই চূড়ান্ত বণ্টনের আগে যোগ্য আলেম/মুফতির কাছে যাচাই করুন।';
+    panel.insertBefore(sumBox, goBtn);
+    panel.insertBefore(warnBox, goBtn);
+    panel.insertBefore(missBox, goBtn);
+    // ---- steppers for count inputs ----
+    ['xcInhWives','xcInhSons','xcInhDaughters','xcInhFBro','xcInhFSis','xcInhPBro','xcInhPSis','xcInhMBro','xcInhMSis'].forEach(function(id){
+      var inp=$(id); if(!inp) return;
+      var wrap=document.createElement('div'); wrap.className='inh-step';
+      var minus=document.createElement('button'); minus.type='button'; minus.textContent='−';
+      var plus=document.createElement('button'); plus.type='button'; plus.textContent='+';
+      inp.parentNode.insertBefore(wrap, inp); wrap.appendChild(minus); wrap.appendChild(inp); wrap.appendChild(plus);
+      minus.onclick=function(){ var v=Math.max(0,(parseInt(inp.value||'0',10)||0)-1); inp.value=v; inp.dispatchEvent(new Event('input',{bubbles:true})); inp.dispatchEvent(new Event('change',{bubbles:true})); refresh(); };
+      plus.onclick=function(){ var v=(parseInt(inp.value||'0',10)||0)+1; if(id==='xcInhWives') v=Math.min(4,v); inp.value=v; inp.dispatchEvent(new Event('input',{bubbles:true})); inp.dispatchEvent(new Event('change',{bubbles:true})); refresh(); };
+    });
+    // ---- labels for land mode ----
+    var land=false;
+    function applyMode(){
+      $('inhModeMoney').className=land?'':'on'; $('inhModeLand').className=land?'on':'';
+      var labTotal=$('xcInhTotal').closest('.xcalc-field').querySelector('label');
+      if(labTotal) labTotal.textContent=land?'মোট জমি (শতাংশ)':'মোট সম্পত্তি (৳)';
+      var labDebt=$('xcInhDebt').closest('.xcalc-field').querySelector('label');
+      if(labDebt) labDebt.textContent=land?'কাফন-দাফন + ঋণ (শতাংশ)':'কাফন-দাফন + ঋণ (৳)';
+      var labWill=$('xcInhWill').closest('.xcalc-field').querySelector('label');
+      if(labWill) labWill.textContent=land?'ওসিয়ত (শতাংশ) — সর্বোচ্চ বণ্টনযোগ্য জমির ১/৩ পর্যন্ত':'ওসিয়ত (৳) — সর্বোচ্চ বণ্টনযোগ্য সম্পত্তির ১/৩ পর্যন্ত, ওয়ারিশের পক্ষে নয়';
+      $('xcInhTotal').placeholder=land?'যেমন: 50':'যেমন: 1000000';
+      refresh();
+    }
+    $('inhModeMoney').onclick=function(){ land=false; applyMode(); };
+    $('inhModeLand').onclick=function(){ land=true; applyMode(); };
+    // ---- examples ----
+    function set(id,v){ var el=$(id); if(el){ el.value=v; el.dispatchEvent(new Event('change',{bubbles:true})); } }
+    function setSel(id,v){ var el=$(id); if(el){ el.value=v; el.dispatchEvent(new Event('change',{bubbles:true})); } }
+    chips.querySelectorAll('[data-ex]').forEach(function(b){ b.onclick=function(){
+      var ex=b.dataset.ex;
+      // reset
+      ['xcInhWives','xcInhSons','xcInhDaughters','xcInhFBro','xcInhFSis','xcInhPBro','xcInhPSis','xcInhMBro','xcInhMSis'].forEach(function(id){ set(id,0); });
+      ['xcInhFather','xcInhMother','xcInhGFather'].forEach(function(id){ setSel(id,'0'); });
+      setSel('xcInhGMother','0'); setSel('xcInhHusb','0');
+      if(ex==='1'){ setSel('xcInhSex','male'); set('xcInhTotal',1000000); set('xcInhDebt',50000); set('xcInhWill',0); set('xcInhWives',1); setSel('xcInhFather','1'); setSel('xcInhMother','1'); set('xcInhSons',2); set('xcInhDaughters',1); }
+      if(ex==='2'){ setSel('xcInhSex','female'); set('xcInhTotal',600000); set('xcInhDebt',0); set('xcInhWill',0); setSel('xcInhHusb','1'); setSel('xcInhMother','1'); set('xcInhDaughters',1); set('xcInhFBro',1); }
+      if(ex==='3'){ setSel('xcInhSex','male'); set('xcInhTotal',900000); set('xcInhDebt',0); set('xcInhWill',0); set('xcInhWives',1); setSel('xcInhMother','1'); set('xcInhFSis',2); }
+      refresh(); goBtn.click();
+    };});
+    // ---- live summary + validation ----
+    var n=function(id){ var v=parseFloat($(id).value); return isNaN(v)||v<0?0:Math.floor(v); };
+    var sel=function(id){ return $(id).value; };
+    function refresh(){
+      var parts=[];
+      var sex=sel('xcInhSex');
+      if(sex==='male'){ if(n('xcInhWives')) parts.push('স্ত্রী '+n('xcInhWives')+' জন'); } else { if(sel('xcInhHusb')==='1') parts.push('স্বামী'); }
+      if(sel('xcInhFather')==='1') parts.push('বাবা');
+      if(sel('xcInhMother')==='1') parts.push('মা');
+      if(sel('xcInhGFather')==='1') parts.push('দাদা');
+      var gm=n('xcInhGMother'); if(gm===1) parts.push('দাদি'); else if(gm===2) parts.push('নানি'); else if(gm===3) parts.push('দাদি + নানি');
+      if(n('xcInhSons')) parts.push('ছেলে '+n('xcInhSons')+' জন');
+      if(n('xcInhDaughters')) parts.push('মেয়ে '+n('xcInhDaughters')+' জন');
+      if(n('xcInhFBro')) parts.push('আপন ভাই '+n('xcInhFBro')+' জন');
+      if(n('xcInhFSis')) parts.push('আপন বোন '+n('xcInhFSis')+' জন');
+      if(n('xcInhPBro')) parts.push('বৈমাত্রেয় ভাই '+n('xcInhPBro')+' জন');
+      if(n('xcInhPSis')) parts.push('বৈমাত্রেয় বোন '+n('xcInhPSis')+' জন');
+      if(n('xcInhMBro')) parts.push('বৈপিত্রেয় ভাই '+n('xcInhMBro')+' জন');
+      if(n('xcInhMSis')) parts.push('বৈপিত্রেয় বোন '+n('xcInhMSis')+' জন');
+      var total=parseFloat($('xcInhTotal').value)||0, debt=parseFloat($('xcInhDebt').value)||0, will=parseFloat($('xcInhWill').value)||0;
+      var unit=land?'শতাংশ':'৳';
+      sumBox.innerHTML='<b>👥 বাছাই করা ওয়ারিশ:</b> '+(parts.length?parts.join(' • '):'এখনো কেউ বাছা হয়নি')+'<br><b>💰 বণ্টনযোগ্য:</b> '+(total? (total-debt-will).toLocaleString('en-US')+' '+unit+' (মোট '+total.toLocaleString('en-US')+' − ঋণ '+debt.toLocaleString('en-US')+' − ওসিয়ত '+will.toLocaleString('en-US')+')' : 'মোট সম্পত্তি লিখুন');
+      var warns=[];
+      if(sex==='male'&&n('xcInhWives')>4) warns.push('স্ত্রী ৪ জনের বেশি হতে পারবে না।');
+      if(sel('xcInhFather')==='1'&&sel('xcInhGFather')==='1') warns.push('বাবা জীবিত থাকায় দাদা পাবেন না, তিনি বঞ্চিত হবেন।');
+      if(sel('xcInhMother')==='1'&&n('xcInhGMother')>0) warns.push('মা জীবিত থাকায় দাদি/নানি পাবেন না।');
+      if(total&&debt>=total) warns.push('ঋণ মোট সম্পত্তির সমান/বেশি হলে ভাগ করার মতো কিছু থাকে না।');
+      if(total&&debt<total&&will>(total-debt)/3) warns.push('ওসিয়ত বণ্টনযোগ্য সম্পত্তির ১/৩-এর বেশি হলে ওয়ারিশদের সম্মতি ছাড়া কার্যকর হয় না।');
+      if(!parts.length) warns.push('অন্তত একজন ওয়ারিশ বাছুন।');
+      warnBox.innerHTML=warns.length?'<div class="inh-warn '+(warns.some(function(w){return w.indexOf('৪ জন')>=0||w.indexOf('কিছু থাকে না')>=0})?'err':'')+'">⚠️ '+warns.join('<br>')+'</div>':'';
+    }
+    // ---- auto calc (debounced) ----
+    var tmr=null;
+    panel.addEventListener('input',function(){ clearTimeout(tmr); tmr=setTimeout(function(){ refresh(); var total=parseFloat($('xcInhTotal').value)||0; if(total>0) goBtn.click(); },700); });
+    panel.addEventListener('change',function(){ refresh(); });
+    // ---- output enhancement: bars + copy + land units ----
+    var busy=false;
+    new MutationObserver(function(){
+      if(busy||!out.innerHTML||out.style.display==='none'||out.querySelector('.inh-enh')) return;
+      busy=true;
+      try{
+        out.querySelectorAll('.inh-enh').forEach(function(el){ el.remove(); });
+        var html=out.innerHTML;
+        if(land&&html.indexOf('৳')>=0){ out.innerHTML=html.replace(/৳/g,'শতাংশ'); html=out.innerHTML; }
+        // parse net + rows
+        var netM=out.innerHTML.match(/বণ্টনযোগ্য সম্পত্তি:.*?([\d,]+(?:\.\d+)?)/);
+        var net=netM?parseFloat(netM[1].replace(/,/g,'')):0;
+        var rows=[];
+        var re=/<span>([^<]+?)(?:\s*—\s*ভাগ\s*([^<]+))?<\/span><span[^>]*><b>(?:৳|শতাংশ)?\s*([\d,]+(?:\.\d+)?)<\/b>/g, m;
+        while((m=re.exec(out.innerHTML))!==null){ rows.push({label:m[1].trim(), share:m[2]||'', amt:parseFloat(m[3].replace(/,/g,''))}); }
+        if(net>0&&rows.length){
+          var colors=['#10B981','#3B82F6','#F59E0B','#EF4444','#8B5CF6','#EC4899','#14B8A6','#F97316'];
+          var bars=document.createElement('div'); bars.className='inh-bars inh-enh';
+          bars.innerHTML='<div style="font-weight:900;font-size:14px;margin-bottom:8px">📊 কে কত পেল</div>'+rows.map(function(r,i){
+            var pct=Math.round(r.amt/net*1000)/10;
+            var extra=land?' • '+(r.amt/1.65).toFixed(2)+' কাঠা • '+(r.amt/33).toFixed(2)+' বিঘা':'';
+            return '<div class="inh-bar-row"><div class="inh-bar-top"><span>'+r.label+(r.share?' • ভাগ '+r.share:'')+'</span><b>'+pct+'%'+extra+'</b></div><div class="inh-bar"><i style="width:'+pct+'%;background:'+colors[i%colors.length]+'"></i></div></div>';
+          }).join('');
+          out.insertBefore(bars, out.firstChild);
+          var cp=document.createElement('button'); cp.type='button'; cp.className='inh-copy inh-enh'; cp.textContent='📋 ফলাফল কপি করুন';
+          cp.onclick=function(){ var txt=out.innerText||out.textContent; try{ navigator.clipboard.writeText(txt); cp.textContent='✅ কপি হয়ে গেছে!'; setTimeout(function(){ cp.textContent='📋 ফলাফল কপি করুন'; },2000); }catch(e){} };
+          out.insertBefore(cp, bars.nextSibling);
+        }
+      }catch(e){}
+      busy=false;
+    }).observe(out,{childList:true,subtree:true,characterData:true});
+    refresh();
+  }
+  init();
+  new MutationObserver(init).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<!-- ===== /INHERITANCE UPGRADE ===== -->
+
+<!-- ===== BACK NAV FIX : hub e fire jaoa + calc panel er [data-back] ===== -->
+<script id="backnav-fix-js">
+(function(){
+  if(window.__backNavFix) return; window.__backNavFix=1;
+  var stack=[]; var currentHub=null;
+  function isHubBody(b){ return typeof b==='string' && b.indexOf('data-hubgo')>=0; }
+  function sameHub(a,b){ return a && b && a.title===b.title && a.body===b.body; }
+  function bindHubCards(){
+    document.querySelectorAll('[data-hubgo]').forEach(function(btn){
+      if(btn.dataset.hubBound) return; btn.dataset.hubBound='1';
+      btn.addEventListener('click',function(ev){
+        ev.preventDefault(); ev.stopPropagation();
+        openHubChild(btn.getAttribute('data-hubgo'));
+      });
+    });
+  }
+  function openHubChild(k){
+    try{
+      if(k==='calc' && typeof calcPg==='function') return calcPg();
+      if(k==='hisab' && typeof XP2!=='undefined' && typeof XP2.hisab==='function') return XP2.hisab();
+      if(k==='info' && typeof infoPg==='function') return infoPg();
+      if(k==='nm' && typeof namesPg==='function') return namesPg();
+      if(k==='names' && typeof XP2!=='undefined' && typeof XP2.names==='function') return XP2.names();
+      if(k==='eid' && typeof XP2!=='undefined' && typeof XP2.eid==='function') return XP2.eid();
+      if(k==='settings' && typeof settingsPg==='function') return settingsPg();
+      if(typeof XP2!=='undefined' && typeof XP2[k]==='function') return XP2[k]();
+      if(typeof window[k+'Pg']==='function') return window[k+'Pg']();
+      if(typeof window.__openSection==='function') return window.__openSection(k);
+    }catch(e){}
+  }
+  function backToHub(){
+    var hub=stack.pop(); if(!hub) return;
+    currentHub=hub;
+    try{ window.xpg(hub.title, hub.body, hub.nk); }catch(e){}
+    setTimeout(bindHubCards, 60);
+    try{ window.scrollTo(0,0); }catch(e){}
+  }
+  function applyXbk(){
+    var b=document.getElementById('xbk'); if(!b || !stack.length) return;
+    var token=stack.length+':'+(stack[stack.length-1]||{}).title;
+    if(b.dataset.hubBack===token) return;
+    b.dataset.hubBack=token;
+    b.onclick=function(ev){ if(ev) ev.preventDefault(); backToHub(); };
+  }
+  if(typeof window.xpg==='function' && !window.xpg.__backNavWrapped){
+    var _xpg=window.xpg;
+    var wrapped=function(tt,bb,nk){
+      var hub=isHubBody(bb);
+      if(hub){ currentHub={title:tt,body:bb,nk:nk}; }
+      else if(currentHub && !sameHub(stack[stack.length-1], currentHub)){ stack.push(currentHub); }
+      var r=_xpg.apply(this, arguments);
+      if(hub) setTimeout(bindHubCards, 60);
+      setTimeout(applyXbk, 150);
+      return r;
+    };
+    wrapped.__backNavWrapped=true;
+    try{ window.xpg=wrapped; }catch(e){}
+    try{ xpg=wrapped; }catch(e){}
+  }
+  document.addEventListener('click',function(ev){
+    var btn=ev.target && ev.target.closest ? ev.target.closest('[data-back]') : null;
+    if(!btn) return;
+    var root=btn.closest ? btn.closest('#xcalcRoot') : null;
+    if(!root) return;
+    ev.preventDefault(); ev.stopPropagation();
+    ['xcHistPanel','xcToolBmi','xcToolAge','xcToolCur','xcToolDisc','xcToolVat','xcToolInh','xcToolDays','xcToolElec','xcToolGpa','xcToolPl','xcToolPct','xcToolTz','xcToolWork','xcToolHisab'].forEach(function(id){
+      var el=document.getElementById(id); if(el) el.classList.remove('open');
+    });
+    var top=root.querySelector('.xcalc-top'), disp=root.querySelector('.xcalc-disp'), grid=document.getElementById('xcGrid');
+    if(top) top.style.display=''; if(disp) disp.style.display=''; if(grid) grid.style.display='grid';
+    try{ window.scrollTo(0,0); }catch(e){}
+  }, true);
+  setInterval(applyXbk, 300);
+  setTimeout(bindHubCards, 800);
+})();
+</script>
+<!-- ===== /BACK NAV FIX ===== -->
+<style id="days-upgrade-css">
+/* শুধু দিন গণনা ক্যালকুলেটর — আর কিছু বদলানো হয়নি */
+#xcToolDays .xcD2Prev{margin-top:6px;font-size:13px;font-weight:700;color:#FFE9A8;background:rgba(255,233,168,.12);border:1px solid rgba(255,233,168,.35);border-radius:10px;padding:7px 10px}
+#xcToolDays .xcD2Hero{background:linear-gradient(135deg,#0B1533,#1B2A5E 55%,#2A4396);border:1px solid #FFD977;box-shadow:0 10px 24px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+#xcToolDays .xcD2Hero .xcD2Big{font-size:42px}
+#xcToolDays .xcD2Grid{grid-template-columns:1fr 1fr}
+#xcToolDays .xcD2Stat{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.14);box-shadow:0 4px 12px rgba(0,0,0,.14)}
+#xcToolDays .xcD2Stat b{font-size:19px}
+#xcToolDays .xcD2ProgWrap{margin:12px 4px 0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:11px 12px}
+#xcToolDays .xcD2ProgTop{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}
+#xcToolDays .xcD2Prog{height:10px;background:rgba(255,255,255,.15);border-radius:999px;overflow:hidden}
+#xcToolDays .xcD2ProgFill{height:100%;background:linear-gradient(90deg,#F5A623,#3ECF8E);border-radius:999px;transition:width .4s ease}
+#xcToolDays .xcD2ProgLbl{font-size:12px;opacity:.8;margin-top:6px}
+#xcToolDays .xcD2Copy{width:100%;margin-top:12px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.10);color:#fff;border-radius:999px;padding:11px;font:inherit;font-weight:800;cursor:pointer}
+#xcToolDays .xcD2Copy:active{transform:scale(.98)}
+#xcToolDays .xcD2Note{font-size:12px;opacity:.75;line-height:1.6;margin-top:8px;text-align:center}
+#xcToolDays .xcalc-go{background:linear-gradient(135deg,#F5A623,#FF7A18);box-shadow:0 8px 18px rgba(245,166,35,.35)}
+</style>
+<style id="dua-cut-fix-v2">
+/* আগের ফিক্সটা বহাল — দোয়া কার্ডের কেটে যাওয়া আরবি */
+.dk{box-sizing:border-box !important;max-width:100% !important}
+.dk .ar{clear:both !important;box-sizing:border-box !important;max-width:100% !important;overflow-wrap:break-word !important;word-break:break-word !important}
+</style>
 </body>
+
+
+
+
+
 </html>
