@@ -37,7 +37,7 @@ html[data-theme="dark"] .tj-madd{color:#DDD6FE!important;background:rgba(167,139
 html[data-theme="dark"] .tj-izhar{color:#5EEAD4!important;background:rgba(13,148,136,.32)!important;box-shadow:inset 0 -3px 0 rgba(94,234,212,.8)!important}
 @media (prefers-color-scheme:dark){html:not([data-theme="light"]) .tj-bar{background:linear-gradient(135deg,#0B1533,#1B2A5E 60%,#24367F)!important;border-color:#FFD977!important}html:not([data-theme="light"]) .tj-bar b{color:#FFE9A8!important}html:not([data-theme="light"]) #app.tj-on .ay{background:linear-gradient(135deg,#141E4A,#1B2A5E 55%,#24367F)!important;border-color:#FFD977!important;box-shadow:0 8px 22px rgba(11,21,51,.55),inset 0 1px 0 rgba(255,255,255,.18)!important}html:not([data-theme="light"]) #app.tj-on .ay,html:not([data-theme="light"]) #app.tj-on .ay div{color:#FFFFFF!important}html:not([data-theme="light"]) #app.tj-on .ar{color:#ffffff!important}html:not([data-theme="light"]) .tj-ghunnah{color:#FB923C!important;background:rgba(234,88,12,.28)!important}html:not([data-theme="light"]) .tj-qalqalah{color:#FCA5A5!important;background:rgba(220,38,38,.30)!important}html:not([data-theme="light"]) .tj-ikhfa{color:#93C5FD!important;background:rgba(37,99,235,.32)!important}html:not([data-theme="light"]) .tj-idgham{color:#6EE7B7!important;background:rgba(5,150,105,.32)!important}html:not([data-theme="light"]) .tj-iqlab{color:#F9A8D4!important;background:rgba(219,39,119,.32)!important}html:not([data-theme="light"]) .tj-madd{color:#C4B5FD!important;background:rgba(124,58,237,.35)!important}html:not([data-theme="light"]) .tj-izhar{color:#5EEAD4!important;background:rgba(13,148,136,.32)!important}}</style>
 <script id="tj-def">window.__tj=function(s){try{if(!s||typeof s!=='string')return s;var COMB=/[\u064B-\u0652\u0670\u0640]/;var QAL='قطبجد',IKHFA='تثجدذزسشصضطظفقك',IDGHAM='يرملون',IZHAR='ءهعحغخ';var esc=function(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')};function cl(t,p){var b=t[p],j=p+1;while(j<t.length&&COMB.test(t[j]))j++;return{txt:t.slice(p,j),base:b,marks:t.slice(p+1,j),next:j};}var out='',i=0;while(i<s.length){var cur=cl(s,i),np=cur.next,nxt=cl(s,np);var _tan=cur.marks.indexOf('\u064B')>=0||cur.marks.indexOf('\u064C')>=0||cur.marks.indexOf('\u064D')>=0;if(_tan&&(nxt.base==='ى'||nxt.base==='ا')){np=nxt.next;nxt=cl(s,np);}while(nxt.base===' '||nxt.base==='\u00a0'||nxt.base==='ـ'){np=nxt.next;nxt=cl(s,np);}var cls='',sh=cur.marks.indexOf('\u0651')>=0,sk=cur.marks.indexOf('\u0652')>=0;var tan=cur.marks.indexOf('\u064B')>=0||cur.marks.indexOf('\u064C')>=0||cur.marks.indexOf('\u064D')>=0;if((cur.base==='ن'||cur.base==='م')&&sh)cls='tj-ghunnah';else if(QAL.indexOf(cur.base)>=0&&sk)cls='tj-qalqalah';else if((cur.base==='ن'&&sk)||tan){if(nxt.base==='ب')cls='tj-iqlab';else if(IDGHAM.indexOf(nxt.base)>=0)cls='tj-idgham';else if(IKHFA.indexOf(nxt.base)>=0)cls='tj-ikhfa';else if(IZHAR.indexOf(nxt.base)>=0)cls='tj-izhar';}else if(cur.base==='م'&&sk&&nxt.base==='ب')cls='tj-iqlab';else if(cur.marks.indexOf('\u0653')>=0||cur.marks.indexOf('\u0670')>=0)cls='tj-madd';else if(cur.base==='ا'&&s.slice(Math.max(0,i-3),i).indexOf('\u064E')>=0)cls='tj-madd';else if((cur.base==='و'||cur.base==='ي')&&sk&&(s.slice(Math.max(0,i-3),i).indexOf('\u064F')>=0||s.slice(Math.max(0,i-3),i).indexOf('\u0650')>=0))cls='tj-madd';if(cls)out+='<span class="tj '+cls+'">'+esc(cur.txt)+'</span>';else out+=esc(cur.txt);i=cur.next;}return out;}catch(e){return s;}};</script>
-<style id="bootFix">html.booting #app{visibility:hidden}html.booting nav#nv{visibility:hidden}html.booting #auBar{display:none!important;visibility:hidden}html.booting *,html.booting *::before,html.booting *::after{animation:none!important;transition:none!important}html.booting #app.pg-in>*,html.booting #app.pg-in>.w>*{animation:none!important}</style><script>document.documentElement.classList.add('booting');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('booting')},600)});setTimeout(function(){document.documentElement.classList.remove('booting')},4000);</script>
+<style id="bootFix">html.booting #app{visibility:visible}html.booting nav#nv{visibility:visible}html.booting #auBar{display:none!important;visibility:hidden}html.booting *,html.booting *::before,html.booting *::after{animation:none!important;transition:none!important}html.booting #app.pg-in>*,html.booting #app.pg-in>.w>*{animation:none!important}</style><script>document.documentElement.classList.add('booting');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('booting')},600)});setTimeout(function(){document.documentElement.classList.remove('booting')},4000);</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
 <title>কুরআন Explorer 808</title>
@@ -5953,10 +5953,225 @@ XP2.sl=function(){
 
  draw();
 };
-/* ভালো কাজ */
-XP2.gd=function(){xpg('🌱 ভালো কাজের হিসাব',`<div class='xr'><input id='gt' placeholder='আজ কী ভালো কাজ করলেন?' style='flex:1'><button class='xb' id='gs'>যোগ</button></div><div class='sub' id='gc' style='margin:8px 0'></div><div id='gl'></div>`);
- const rl=()=>{const G=LS.g('x_gd',[]);xq$('gc').textContent='আজ '+bn(G.filter(g=>g.k===X.t()).length)+'টি · মোট '+bn(G.length)+'টি';xq$('gl').innerHTML=G.map(g=>`<div class='xk xr' style='justify-content:space-between'><span>🌱 ${X.e(g.t)}<br><small class='sub'>${X.e(g.k)}</small></span><button class='xb o' data-d='${g.id}'>🗑</button></div>`).join('');xq$('gl').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{LS.s('x_gd',LS.g('x_gd',[]).filter(g=>String(g.id)!==b.dataset.d));rl()})};
- xq$('gs').onclick=()=>{const t=xq$('gt').value.trim();if(!t)return;LS.s('x_gd',[{id:Date.now(),t,k:X.t()},...LS.g('x_gd',[])]);xq$('gt').value='';rl()};rl()};
+/* ভালো কাজ — ড্রপডাউন + কোণায় ক্যালেন্ডার আইকন (শুধু এই সেকশন) */
+XP2.gd=function(){
+  var CATS=[['ইবাদত','🕌'],['পরিবার','👨‍👩‍👧'],['মানুষের উপকার','🤝'],['দান-সদকা','💝'],['পরিবেশ','🌳'],['নিজেকে শুধরানো','🌱'],['অন্যান্য','✨']];
+  var QUICK=[['ইবাদত','ফজর জামাতে পড়লাম'],['ইবাদত','কুরআন তিলাওয়াত করলাম'],['ইবাদত','দোয়া করলাম'],['পরিবার','মা-বাবাকে ফোন করলাম'],['মানুষের উপকার','একজনকে সাহায্য করলাম'],['দান-সদকা','সদকা দিলাম'],['দান-সদকা','এতিম/অসহায়কে খাওয়ালাম'],['পরিবেশ','গাছে পানি দিলাম'],['পরিবেশ','রাস্তা থেকে কষ্টদায়ক জিনিস সরালাম'],['নিজেকে শুধরানো','কাউকে ক্ষমা করে দিলাম'],['নিজেকে শুধরানো','গীবত থেকে বিরত থাকলাম'],['মানুষের উপকার','কারো মন ভালো করলাম']];
+  var st=document.getElementById('gdProStyle3');
+  if(!st){st=document.createElement('style');st.id='gdProStyle3';st.textContent='.gd2-card{background:var(--sf,#fff);border:1px solid var(--bd,#e5e7eb);border-radius:16px;padding:12px;margin-bottom:10px}.gd2-chip{border:1px solid var(--bd,#ddd);background:var(--sf,#fff);color:var(--tx,#222);border-radius:999px;padding:7px 11px;font-size:.85rem;cursor:pointer;font-weight:700}.gd2-chip.on{background:#1B2A5E;color:#fff;border-color:#1B2A5E}.gd2-q{border:1px solid var(--bd,#ddd);background:var(--sf,#fff);border-radius:999px;padding:7px 10px;font-size:.85rem;cursor:pointer}.gd2-bar{height:8px;background:#e5e7eb;border-radius:999px;overflow:hidden}.gd2-bar>i{display:block;height:100%;background:linear-gradient(90deg,#0E7A5A,#C9A227);border-radius:999px}details.gd2-det{background:var(--sf,#fff);border:1px solid var(--bd,#e5e7eb);border-radius:16px;margin-bottom:10px;overflow:hidden}details.gd2-det>summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:800;display:flex;justify-content:space-between;align-items:center}details.gd2-det>summary::-webkit-details-marker{display:none}details.gd2-det>summary:after{content:"▾";opacity:.6}details.gd2-det[open]>summary:after{content:"▴"}details.gd2-det>.gd2-body{padding:0 12px 12px}.gd2-row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--bd,#eee)}.gd2-row:last-child{border-bottom:0}.gd2-mini{border:1px solid var(--bd,#ddd);background:var(--sf,#fff);border-radius:9px;padding:6px 9px;cursor:pointer;font-size:.82rem}.gd2-calday{padding:6px 2px 5px;min-height:44px;border-radius:12px;border:1px solid var(--bd,#e5e7eb);background:linear-gradient(180deg,#FFFFFF,#F6F8FF);color:var(--tx,#222);cursor:pointer;font:inherit;box-shadow:0 1px 2px rgba(27,42,94,.06);line-height:1.25}.gd2-calday.has{background:linear-gradient(180deg,#E7F8F2,#D9F2EA);border-color:#9AD9C8;font-weight:800}.gd2-calday.sel{background:linear-gradient(160deg,#12A37E,#0B7A6B)!important;border-color:#0B7A6B!important;color:#fff!important;box-shadow:0 6px 14px rgba(11,122,107,.35)}.gd2-calday.sel .sub{color:#E0F5EF!important}.gd2-calday:active{transform:scale(.96)}';document.head.appendChild(st);}
+  xpg('🌱 ভালো কাজের হিসাব',
+   '<div style="position:relative" id="gdWrap">'
+  +'<div style="display:flex;gap:8px;margin-bottom:10px"><button class="gd2-chip on" id="gdTabMain">🌱 ভালো কাজ</button><button class="gd2-chip" id="gdTabCal">🗓️ ক্যালেন্ডার</button></div>'
+  +'<div class="gd2-card" id="gdStats"></div>'
+  +'<div class="gd2-card"><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="gt" placeholder="আজ কী ভালো কাজ করলেন?" style="flex:1;min-width:160px"><select id="gdCat" style="padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)">'+CATS.map(function(c){return '<option value="'+c[0]+'">'+c[1]+' '+c[0]+'</option>'}).join('')+'</select><select id="gdPts" title="পয়েন্ট" style="padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)"><option value="1">⭐ ১</option><option value="2">⭐ ২</option><option value="3" selected>⭐ ৩</option><option value="5">⭐ ৫</option></select><button class="xb" id="gs">যোগ</button></div>'
+  +'<div style="display:flex;gap:8px;margin-top:10px;align-items:center"><span class="sub">🎯 লক্ষ্য</span><input id="gdGoal" type="number" min="1" max="30" style="width:70px"><button class="gd2-mini" id="gdGoalBtn">ঠিক করুন</button><span class="sub" id="gdGoalTxt"></span></div><div class="gd2-bar" style="margin-top:8px"><i id="gdGoalBar" style="width:0%"></i></div></div>'
+  +'<div class="gd2-card" id="gdCalPanel" style="display:none"><b>🗓️ ক্যালেন্ডার — সব রেকর্ড</b><div class="sub">কোন দিন কী ভালো কাজ করেছেন, সব এখানে জমা থাকে। দিনে চাপ দিলে ওই দিনের ভালো কাজ দেখতে পারবেন।</div><div style="display:flex;gap:6px;margin-top:10px;flex-wrap:nowrap" id="gdCalModes"></div><div id="gdCalBody" style="margin-top:10px"></div></div>'
+
+  +'<details class="gd2-det"><summary>🔍 খুঁজুন ও ফিল্টার</summary><div class="gd2-body"><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="gdSearch" placeholder="খুঁজুন…" style="flex:1;min-width:140px"><select id="gdDay" style="padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)"><option value="all">সব দিন</option><option value="today">শুধু আজ</option><option value="week">এই সপ্তাহ</option></select></div><div id="gdCats" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"></div></div></details>'
+  +'<details class="gd2-det"><summary>⚙️ ব্যাকআপ ও মুছুন</summary><div class="gd2-body" style="display:flex;gap:6px;flex-wrap:wrap"><button class="gd2-mini" id="gdExport">📤 কপি</button><button class="gd2-mini" id="gdBackup">💾 ব্যাকআপ</button><button class="gd2-mini" id="gdClearToday">🧹 আজকেরগুলো মুছুন</button><button class="gd2-mini" id="gdClearAll">🗑 সব মুছুন</button></div></details></div>');
+  var catFilter='সব', dayFilter='all', searchTxt='';
+  var calMode=window.__gdCalMode||'daily', calOff=window.__gdCalOff||0, selDate=window.__gdSelDate||X.t();
+  var calOpen=!!window.__gdCalOpen, justAdded=false;
+  var getAll=function(){return LS.g('x_gd',[]).map(function(g){if(!g.cat)g.cat='অন্যান্য';if(!g.pts)g.pts=3;if(!g.k)g.k=X.t();return g;});};
+  var setAll=function(a){LS.s('x_gd',a);};
+  var dKey=function(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);};
+  var bn2=function(n){try{return bn(n)}catch(e){return String(n)}};
+  var dLabel=function(d){try{return new Date(d+'T00:00:00').toLocaleDateString('bn-BD',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
+  var renderCats=function(){xq$('gdCats').innerHTML='<button class="gd2-chip'+(catFilter==='সব'?' on':'')+'" data-c="সব">সব</button>'+CATS.map(function(c){return '<button class="gd2-chip'+(catFilter===c[0]?' on':'')+'" data-c="'+c[0]+'">'+c[1]+' '+c[0]+'</button>'}).join('');xq$('gdCats').querySelectorAll('[data-c]').forEach(function(b){b.onclick=function(){catFilter=b.dataset.c;render();};});};
+  var rowHtml=function(g){var ic=(CATS.find(function(c){return c[0]===g.cat})||['','✨'])[1];return '<div class="gd2-row"><div style="font-size:1.25rem">'+ic+'</div><div style="flex:1"><div style="font-weight:700">'+X.e(g.t)+'</div><div class="sub">'+X.e(g.cat)+'</div></div><span class="gd2-mini" style="font-weight:800">⭐ '+bn2(g.pts)+'</span><button class="gd2-mini" data-e="'+g.id+'">✏️</button><button class="gd2-mini" data-d="'+g.id+'">🗑</button></div>';};
+  var bindRows=function(root){root.querySelectorAll('[data-d]').forEach(function(b){b.onclick=function(){if(!confirm('মুছে ফেলবেন?'))return; setAll(getAll().filter(function(g){return String(g.id)!==b.dataset.d})); render();};});root.querySelectorAll('[data-e]').forEach(function(b){b.onclick=function(){var g=getAll().find(function(x){return String(x.id)===b.dataset.e}); if(!g)return; var v=prompt('ঠিক করুন:',g.t); if(v===null)return; v=v.trim(); if(!v)return; g.t=v; setAll(getAll().map(function(x){return String(x.id)===b.dataset.e?g:x})); render();};});};
+  var renderCal=function(G){
+    var modes=[['daily','দৈনিক'],['weekly','সাপ্তাহিক'],['monthly','মাসিক'],['yearly','বার্ষিক']];
+    xq$('gdCalModes').innerHTML=modes.map(function(m){return '<button class="gd2-chip'+(calMode===m[0]?' on':'')+'" data-m="'+m[0]+'" style="flex:1;text-align:center">'+m[1]+'</button>'}).join('');
+    xq$('gdCalModes').querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){calMode=b.dataset.m; calOff=0; window.__gdCalMode=calMode; window.__gdCalOff=calOff; render();};});
+    var body=''; var today=X.t();
+    var filt=function(list){return list.filter(function(g){if(dayFilter==='today'&&g.k!==today)return false; if(dayFilter==='week'&&g.k<dKey((function(){var d=new Date();d.setDate(d.getDate()-6);return d})()))return false; if(catFilter!=='সব'&&g.cat!==catFilter)return false; if(searchTxt&&g.t.indexOf(searchTxt)<0&&String(g.cat).indexOf(searchTxt)<0)return false; return true;});};
+    if(calMode==='daily'){
+      var base=new Date(); base.setDate(1); base.setMonth(base.getMonth()+calOff);
+      var y=base.getFullYear(), mo=base.getMonth(); var monthName=base.toLocaleDateString('bn-BD',{month:'long',year:'numeric'});
+      var firstDow=new Date(y,mo,1).getDay(); var dim=new Date(y,mo+1,0).getDate(); var cells='';
+      for(var i=0;i<firstDow;i++)cells+='<div></div>';
+      for(var d=1;d<=dim;d++){var ds=y+'-'+('0'+(mo+1)).slice(-2)+'-'+('0'+d).slice(-2); var c=G.filter(function(g){return g.k===ds}).length; cells+='<button class="gd2-calday'+(c?' has':'')+(ds===selDate?' sel':'')+'" data-calday="'+ds+'"><div style="font-size:.85rem">'+bn2(d)+'</div><div style="font-size:.7rem" class="sub">'+(c?bn2(c)+'টি':'')+'</div></button>';}
+      var selList=filt(G.filter(function(g){return g.k===selDate}));
+      body='<div style="display:flex;justify-content:space-between;align-items:center"><button class="gd2-mini" data-cal="-1">◀</button><b>'+monthName+'</b><button class="gd2-mini" data-cal="1">▶</button></div><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px;text-align:center"><div class="sub">রবি</div><div class="sub">সোম</div><div class="sub">মঙ্গল</div><div class="sub">বুধ</div><div class="sub">বৃহ</div><div class="sub">শুক্র</div><div class="sub">শনি</div>'+cells+'</div>';
+      
+    }
+    if(calMode==='weekly'){
+      var rows=[]; for(var i=6;i>=0;i--){var dd=new Date(); dd.setDate(dd.getDate()-i); var k=dKey(dd); rows.push({k:k,list:filt(G.filter(function(g){return g.k===k}))});}
+      var tot=rows.reduce(function(a,r){return a+r.list.length},0);
+      body='<b>📊 গত ৭ দিন — মোট '+bn2(tot)+'টি ভালো কাজ</b><div style="margin-top:8px">'+rows.map(function(r){return '<div style="padding:8px 2px;border-bottom:1px solid var(--bd,#eee)"><b>'+dLabel(r.k)+'</b> · '+bn2(r.list.length)+'টি'+(r.list.length?'<div style="margin-top:4px">'+r.list.map(rowHtml).join('')+'</div>':'')+'</div>'}).join('')+'</div>';
+    }
+    if(calMode==='monthly'){
+      var b2=new Date(); b2.setDate(1); b2.setMonth(b2.getMonth()+calOff); var y2=b2.getFullYear(), mo2=b2.getMonth(); var mn2=b2.toLocaleDateString('bn-BD',{month:'long',year:'numeric'}); var dim2=new Date(y2,mo2+1,0).getDate(); var tot2=0, active2=0, per={}; var daysHtml='';
+      for(var d2=1;d2<=dim2;d2++){var ds2=y2+'-'+('0'+(mo2+1)).slice(-2)+'-'+('0'+d2).slice(-2); var list2=G.filter(function(g){return g.k===ds2}); tot2+=list2.length; if(list2.length)active2++; list2.forEach(function(g){per[g.t]=(per[g.t]||0)+1;}); daysHtml+='<div style="display:flex;align-items:center;gap:8px;padding:4px 0"><span style="min-width:38px">'+bn2(d2)+'</span><div style="flex:1;background:var(--bd,#eee);border-radius:6px;height:12px;overflow:hidden"><i style="display:block;height:100%;width:'+Math.min(100,list2.length*20)+'%;background:#0F9D8A"></i></div><span style="min-width:36px;text-align:right">'+bn2(list2.length)+'টি</span></div>';}
+      body='<div style="display:flex;justify-content:space-between;align-items:center"><button class="gd2-mini" data-cal="-1">◀</button><b>'+mn2+'</b><button class="gd2-mini" data-cal="1">▶</button></div><div class="sub" style="margin-top:8px">মোট '+bn2(tot2)+'টি ভালো কাজ · '+bn2(active2)+' দিন করেছেন</div><div style="margin-top:10px">'+daysHtml+'</div>';
+      body+='<div style="margin-top:10px"><b>📌 এই মাসে কোন কাজ কতবার</b>'+(Object.keys(per).length?'<div style="margin-top:8px">'+Object.keys(per).sort(function(a,b){return per[b]-per[a]}).map(function(n){return '<div style="display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid var(--bd,#eee)"><span>'+X.e(n)+'</span><b>'+bn2(per[n])+' বার</b></div>'}).join('')+'</div>':'<div class="sub">এই মাসে এখনো রেকর্ড নেই।</div>')+'</div>';
+    }
+    if(calMode==='yearly'){
+      var b3=new Date(); b3.setFullYear(b3.getFullYear()+calOff); var y3=b3.getFullYear(); var months=[]; var ytot=0, yactive=0, perY={};
+      for(var mo3=0;mo3<12;mo3++){var mt=0, ma=0; for(var d3=1;d3<=new Date(y3,mo3+1,0).getDate();d3++){var ds3=y3+'-'+('0'+(mo3+1)).slice(-2)+'-'+('0'+d3).slice(-2); var l3=G.filter(function(g){return g.k===ds3}); mt+=l3.length; if(l3.length)ma++; l3.forEach(function(g){perY[g.t]=(perY[g.t]||0)+1;});} ytot+=mt; yactive+=ma; months.push({mo:mo3,tot:mt,active:ma,name:new Date(y3,mo3,1).toLocaleDateString('bn-BD',{month:'long'})});}
+      body='<div style="display:flex;justify-content:center;gap:8px"><button class="gd2-mini" data-cal="-1">◀ আগের বছর</button><b>📆 '+bn2(y3)+' সাল</b><button class="gd2-mini" data-cal="1">পরের বছর ▶</button></div><div class="sub" style="margin-top:8px">মোট '+bn2(ytot)+'টি ভালো কাজ · '+bn2(yactive)+' দিন করেছেন</div><div style="margin-top:10px">'+months.map(function(m){return '<div style="display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid var(--bd,#eee)"><b>'+m.name+'</b><span>'+bn2(m.tot)+'টি · '+bn2(m.active)+' দিন</span></div>'}).join('')+'</div>';
+      body+='<div style="margin-top:10px"><b>📌 এই বছরে কোন কাজ কতবার</b>'+(Object.keys(perY).length?'<div style="margin-top:8px">'+Object.keys(perY).sort(function(a,b){return perY[b]-perY[a]}).map(function(n){return '<div style="display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid var(--bd,#eee)"><span>'+X.e(n)+'</span><b>'+bn2(perY[n])+' বার</b></div>'}).join('')+'</div>':'<div class="sub">এই বছরে এখনো রেকর্ড নেই।</div>')+'</div>';
+    }
+    xq$('gdCalBody').innerHTML=body;
+    xq$('gdCalBody').querySelectorAll('[data-cal]').forEach(function(b){b.onclick=function(){calOff+=parseInt(b.dataset.cal,10); window.__gdCalOff=calOff; render();};});
+    xq$('gdCalBody').querySelectorAll('[data-calday]').forEach(function(b){b.onclick=function(){openDayPopup(b.dataset.calday);};});
+    bindRows(xq$('gdCalBody'));
+  };
+  /* তারিখে ক্লিক -> স্ক্রল করা যায় এমন পপআপে ওই দিনের সবকিছু (নিচে লিস্ট আসে না) */
+  var openDayPopup=function(ds){
+    window.__gdSelDate=ds; selDate=ds;
+    var old=document.getElementById('gdDayPop'); if(old) old.remove();
+    var show=function(){
+      var list=getAll().filter(function(g){return g.k===ds;});
+      var box=document.getElementById('gdDayPop'); if(!box) return;
+      var inner=box.querySelector('[data-popbody]'); if(!inner) return;
+      inner.innerHTML='<b style="font-size:1.05rem">📅 '+dLabel(ds)+'</b><div class="sub" style="margin-top:4px">'+(list.length?bn2(list.length)+'টি ভালো কাজ করেছেন':'এই দিনে কোনো ভালো কাজের রেকর্ড নেই।')+'</div>'+(list.length?'<div style="margin-top:8px">'+list.map(rowHtml).join('')+'</div>':'');
+      inner.querySelectorAll('[data-d]').forEach(function(b){b.onclick=function(){if(!confirm('মুছে ফেলবেন?'))return; setAll(getAll().filter(function(g){return String(g.id)!==b.dataset.d})); render(); show();};});
+      inner.querySelectorAll('[data-e]').forEach(function(b){b.onclick=function(){var g=getAll().find(function(x){return String(x.id)===b.dataset.e}); if(!g)return; var v=prompt('ঠিক করুন:',g.t); if(v===null)return; v=v.trim(); if(!v)return; g.t=v; setAll(getAll().map(function(x){return String(x.id)===b.dataset.e?g:x})); render(); show();};});
+    };
+    var ov=document.createElement('div');
+    ov.id='gdDayPop';
+    ov.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;padding:12px;box-sizing:border-box';
+    ov.innerHTML='<div style="background:var(--sf,#fff);color:var(--tx,#222);border-radius:18px 18px 12px 12px;width:100%;max-width:520px;max-height:82vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.35)"><div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--bd,#e5e7eb)"><b>🗓️ ওই দিনের ভালো কাজ</b><button data-popclose style="border:0;background:transparent;font-size:20px;cursor:pointer;padding:2px 8px;color:var(--tx,#222)">✕</button></div><div data-popbody style="padding:12px 14px 16px;overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1;min-height:80px"></div></div>';
+    ov.addEventListener('click', function(e){ if(e.target===ov || (e.target.closest && e.target.closest('[data-popclose]'))) ov.remove(); });
+    document.body.appendChild(ov);
+    show();
+  };
+
+  var render=function(){
+    var G=getAll(); var today=X.t();
+    var todayList=G.filter(function(g){return g.k===today});
+    var weekStart=new Date(); weekStart.setDate(weekStart.getDate()-6);
+    var weekList=G.filter(function(g){return g.k>=dKey(weekStart)});
+    var pts=G.reduce(function(a,g){return a+(+g.pts||0)},0);
+    var dates={}; G.forEach(function(g){dates[g.k]=1}); var st=0; var cur=new Date();
+    if(!dates[dKey(cur)])cur.setDate(cur.getDate()-1);
+    while(dates[dKey(cur)]){st++; cur.setDate(cur.getDate()-1);}
+    var goal=parseInt(LS.g('x_gd_goal',3)||3,10);
+    xq$('gdStats').innerHTML='<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center"><div><div style="font-size:1.3rem;font-weight:800">'+bn2(todayList.length)+'</div><div class="sub">আজ</div></div><div><div style="font-size:1.3rem;font-weight:800">'+bn2(weekList.length)+'</div><div class="sub">সপ্তাহ</div></div><div><div style="font-size:1.3rem;font-weight:800">🔥 '+bn2(st)+'</div><div class="sub">টানা দিন</div></div><div><div style="font-size:1.3rem;font-weight:800">⭐ '+bn2(pts)+'</div><div class="sub">পয়েন্ট</div></div></div>';
+    xq$('gdGoal').value=goal; xq$('gdGoalTxt').textContent=bn2(todayList.length)+' / '+bn2(goal); xq$('gdGoalBar').style.width=Math.min(100,Math.round(todayList.length/goal*100))+'%';
+    xq$('gdCalPanel').style.display=calOpen?'block':'none';
+    if(calOpen)renderCal(G);
+    renderCats();
+    if(justAdded){justAdded=false; var el=document.getElementById('gdCalPanel'); if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+  };
+  var add=function(txt,cat){var t=(txt||xq$('gt').value||'').trim(); if(!t){alert('একটা ভালো কাজ লিখুন');return;} setAll([{id:Date.now()+Math.floor(Math.random()*999),t:t,k:X.t(),cat:cat||xq$('gdCat').value,pts:parseInt(xq$('gdPts').value,10)||3},...getAll()]); xq$('gt').value=''; selDate=X.t(); calMode='daily'; calOff=0; calOpen=false; window.__gdSelDate=selDate; window.__gdCalMode=calMode; window.__gdCalOff=calOff; window.__gdCalOpen=false; justAdded=false; render();};
+  xq$('gs').onclick=function(){add();};
+  xq$('gt').addEventListener('keydown',function(e){if(e.key==='Enter')add();});
+  xq$('gdTabCal').onclick=function(){XP2.gdCal();};
+  document.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){xq$('gdCat').value=b.dataset.c; add(b.dataset.q,b.dataset.c);};});
+  xq$('gdGoalBtn').onclick=function(){var v=parseInt(xq$('gdGoal').value,10); if(!v||v<1)v=3; LS.s('x_gd_goal',v); render();};
+  xq$('gdSearch').oninput=function(){searchTxt=this.value.trim(); render();};
+  xq$('gdDay').onchange=function(){dayFilter=this.value; render();};
+  xq$('gdClearToday').onclick=function(){if(!confirm('আজকের সব মুছে ফেলবেন?'))return; setAll(getAll().filter(function(g){return g.k!==X.t()})); render();};
+  xq$('gdClearAll').onclick=function(){if(!confirm('সব মুছে ফেলবেন? ফেরানো যাবে না।'))return; setAll([]); render();};
+  xq$('gdExport').onclick=function(){var G=getAll(); if(!G.length){alert('কিছু নেই');return;} var txt='🌱 ভালো কাজের হিসাব\n'+G.slice(0,30).map(function(g){return '• '+g.t+' ('+g.cat+', '+g.k+')'}).join('\n'); if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){alert('কপি হয়ে গেছে।')});}else{prompt('কপি করুন:',txt);} };
+  xq$('gdBackup').onclick=function(){var blob=new Blob([JSON.stringify({app:'bhalo-kaj',exported:new Date().toISOString(),goal:LS.g('x_gd_goal',3),items:getAll()},null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='bhalo-kaj-backup.json'; a.click(); setTimeout(function(){URL.revokeObjectURL(a.href)},1000);};
+  render();
+};
+
+
+/* ভালো কাজ — ক্যালেন্ডার আলাদা ট্যাব/পেজ (শুধু এই ফাংশন নতুন; ডেটা ও ক্যালেন্ডার ইঞ্জিন আগেরটাই) */
+XP2.gdCal=function(){
+  var CATS=[['ইবাদত','🕌'],['পরিবার','👨‍👩‍👧'],['মানুষের উপকার','🤝'],['দান-সদকা','💝'],['পরিবেশ','🌳'],['নিজেকে শুধরানো','🌱'],['অন্যান্য','✨']];
+  xpg('🗓️ ক্যালেন্ডার — ভালো কাজের হিসাব',
+   '<div style="position:relative" id="gdCalWrap">'
+  +'<div style="display:flex;gap:8px;margin-bottom:10px"><button class="gd2-chip" id="gdCalTabMain">🌱 ভালো কাজ</button><button class="gd2-chip on" id="gdCalTabCal">🗓️ ক্যালেন্ডার</button></div>'
+  +'<div class="gd2-card"><b>🗓️ ক্যালেন্ডার — সব রেকর্ড</b><div class="sub">কোন দিন কী ভালো কাজ করেছেন, সব এখানে জমা থাকে। দিনে চাপ দিলে ওই দিনের ভালো কাজ দেখতে পারবেন।</div><div style="display:flex;gap:6px;margin-top:10px;flex-wrap:nowrap" id="gdCalModes"></div><div id="gdCalBody" style="margin-top:10px"></div></div>'
+  +'<details class="gd2-det"><summary>🔍 খুঁজুন ও ফিল্টার</summary><div class="gd2-body"><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="gdSearch" placeholder="খুঁজুন…" style="flex:1;min-width:140px"><select id="gdDay" style="padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)"><option value="all">সব দিন</option><option value="today">শুধু আজ</option><option value="week">এই সপ্তাহ</option></select></div><div id="gdCats" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"></div></div></details>'
+  +'<details class="gd2-det"><summary>⚙️ ব্যাকআপ ও মুছুন</summary><div class="gd2-body" style="display:flex;gap:6px;flex-wrap:wrap"><button class="gd2-mini" id="gdExport">📤 কপি</button><button class="gd2-mini" id="gdBackup">💾 ব্যাকআপ</button><button class="gd2-mini" id="gdClearToday">🧹 আজকেরগুলো মুছুন</button><button class="gd2-mini" id="gdClearAll">🗑 সব মুছুন</button></div></details></div>');
+  var catFilter='সব', dayFilter='all', searchTxt='';
+  var calMode=window.__gdCalMode||'daily', calOff=window.__gdCalOff||0, selDate=window.__gdSelDate||X.t();
+  var getAll=function(){return LS.g('x_gd',[]).map(function(g){if(!g.cat)g.cat='অন্যান্য';if(!g.pts)g.pts=3;if(!g.k)g.k=X.t();return g;});};
+  var setAll=function(a){LS.s('x_gd',a);};
+  var dKey=function(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);};
+  var bn2=function(n){try{return bn(n)}catch(e){return String(n)}};
+  var dLabel=function(d){try{return new Date(d+'T00:00:00').toLocaleDateString('bn-BD',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
+var rowHtml=function(g){var ic=(CATS.find(function(c){return c[0]===g.cat})||['','✨'])[1];return '<div class="gd2-row"><div style="font-size:1.25rem">'+ic+'</div><div style="flex:1"><div style="font-weight:700">'+X.e(g.t)+'</div><div class="sub">'+X.e(g.cat)+'</div></div><span class="gd2-mini" style="font-weight:800">⭐ '+bn2(g.pts)+'</span><button class="gd2-mini" data-e="'+g.id+'">✏️</button><button class="gd2-mini" data-d="'+g.id+'">🗑</button></div>';};
+  var bindRows=function(root){root.querySelectorAll('[data-d]').forEach(function(b){b.onclick=function(){if(!confirm('মুছে ফেলবেন?'))return; setAll(getAll().filter(function(g){return String(g.id)!==b.dataset.d})); render();};});root.querySelectorAll('[data-e]').forEach(function(b){b.onclick=function(){var g=getAll().find(function(x){return String(x.id)===b.dataset.e}); if(!g)return; var v=prompt('ঠিক করুন:',g.t); if(v===null)return; v=v.trim(); if(!v)return; g.t=v; setAll(getAll().map(function(x){return String(x.id)===b.dataset.e?g:x})); render();};});};
+  var renderCal=function(G){
+    var modes=[['daily','দৈনিক'],['weekly','সাপ্তাহিক'],['monthly','মাসিক'],['yearly','বার্ষিক']];
+    xq$('gdCalModes').innerHTML=modes.map(function(m){return '<button class="gd2-chip'+(calMode===m[0]?' on':'')+'" data-m="'+m[0]+'" style="flex:1;text-align:center">'+m[1]+'</button>'}).join('');
+    xq$('gdCalModes').querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){calMode=b.dataset.m; calOff=0; window.__gdCalMode=calMode; window.__gdCalOff=calOff; render();};});
+    var body=''; var today=X.t();
+    var filt=function(list){return list.filter(function(g){if(dayFilter==='today'&&g.k!==today)return false; if(dayFilter==='week'&&g.k<dKey((function(){var d=new Date();d.setDate(d.getDate()-6);return d})()))return false; if(catFilter!=='সব'&&g.cat!==catFilter)return false; if(searchTxt&&g.t.indexOf(searchTxt)<0&&String(g.cat).indexOf(searchTxt)<0)return false; return true;});};
+    if(calMode==='daily'){
+      var base=new Date(); base.setDate(1); base.setMonth(base.getMonth()+calOff);
+      var y=base.getFullYear(), mo=base.getMonth(); var monthName=base.toLocaleDateString('bn-BD',{month:'long',year:'numeric'});
+      var firstDow=new Date(y,mo,1).getDay(); var dim=new Date(y,mo+1,0).getDate(); var cells='';
+      for(var i=0;i<firstDow;i++)cells+='<div></div>';
+      for(var d=1;d<=dim;d++){var ds=y+'-'+('0'+(mo+1)).slice(-2)+'-'+('0'+d).slice(-2); var c=G.filter(function(g){return g.k===ds}).length; cells+='<button class="gd2-calday'+(c?' has':'')+(ds===selDate?' sel':'')+'" data-calday="'+ds+'"><div style="font-size:.85rem">'+bn2(d)+'</div><div style="font-size:.7rem" class="sub">'+(c?bn2(c)+'টি':'')+'</div></button>';}
+      var selList=filt(G.filter(function(g){return g.k===selDate}));
+      body='<div style="display:flex;justify-content:space-between;align-items:center"><button class="gd2-mini" data-cal="-1">◀</button><b>'+monthName+'</b><button class="gd2-mini" data-cal="1">▶</button></div><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px;text-align:center"><div class="sub">রবি</div><div class="sub">সোম</div><div class="sub">মঙ্গল</div><div class="sub">বুধ</div><div class="sub">বৃহ</div><div class="sub">শুক্র</div><div class="sub">শনি</div>'+cells+'</div>';
+      
+    }
+    if(calMode==='weekly'){
+      var rows=[]; for(var i=6;i>=0;i--){var dd=new Date(); dd.setDate(dd.getDate()-i); var k=dKey(dd); rows.push({k:k,list:filt(G.filter(function(g){return g.k===k}))});}
+      var tot=rows.reduce(function(a,r){return a+r.list.length},0);
+      body='<b>📊 গত ৭ দিন — মোট '+bn2(tot)+'টি ভালো কাজ</b><div style="margin-top:8px">'+rows.map(function(r){return '<div style="padding:8px 2px;border-bottom:1px solid var(--bd,#eee)"><b>'+dLabel(r.k)+'</b> · '+bn2(r.list.length)+'টি'+(r.list.length?'<div style="margin-top:4px">'+r.list.map(rowHtml).join('')+'</div>':'')+'</div>'}).join('')+'</div>';
+    }
+    if(calMode==='monthly'){
+      var b2=new Date(); b2.setDate(1); b2.setMonth(b2.getMonth()+calOff); var y2=b2.getFullYear(), mo2=b2.getMonth(); var mn2=b2.toLocaleDateString('bn-BD',{month:'long',year:'numeric'}); var dim2=new Date(y2,mo2+1,0).getDate(); var tot2=0, active2=0, per={}; var daysHtml='';
+      for(var d2=1;d2<=dim2;d2++){var ds2=y2+'-'+('0'+(mo2+1)).slice(-2)+'-'+('0'+d2).slice(-2); var list2=G.filter(function(g){return g.k===ds2}); tot2+=list2.length; if(list2.length)active2++; list2.forEach(function(g){per[g.t]=(per[g.t]||0)+1;}); daysHtml+='<div style="display:flex;align-items:center;gap:8px;padding:4px 0"><span style="min-width:38px">'+bn2(d2)+'</span><div style="flex:1;background:var(--bd,#eee);border-radius:6px;height:12px;overflow:hidden"><i style="display:block;height:100%;width:'+Math.min(100,list2.length*20)+'%;background:#0F9D8A"></i></div><span style="min-width:36px;text-align:right">'+bn2(list2.length)+'টি</span></div>';}
+      body='<div style="display:flex;justify-content:space-between;align-items:center"><button class="gd2-mini" data-cal="-1">◀</button><b>'+mn2+'</b><button class="gd2-mini" data-cal="1">▶</button></div><div class="sub" style="margin-top:8px">মোট '+bn2(tot2)+'টি ভালো কাজ · '+bn2(active2)+' দিন করেছেন</div><div style="margin-top:10px">'+daysHtml+'</div>';
+      body+='<div style="margin-top:10px"><b>📌 এই মাসে কোন কাজ কতবার</b>'+(Object.keys(per).length?'<div style="margin-top:8px">'+Object.keys(per).sort(function(a,b){return per[b]-per[a]}).map(function(n){return '<div style="display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid var(--bd,#eee)"><span>'+X.e(n)+'</span><b>'+bn2(per[n])+' বার</b></div>'}).join('')+'</div>':'<div class="sub">এই মাসে এখনো রেকর্ড নেই।</div>')+'</div>';
+    }
+    if(calMode==='yearly'){
+      var b3=new Date(); b3.setFullYear(b3.getFullYear()+calOff); var y3=b3.getFullYear(); var months=[]; var ytot=0, yactive=0, perY={};
+      for(var mo3=0;mo3<12;mo3++){var mt=0, ma=0; for(var d3=1;d3<=new Date(y3,mo3+1,0).getDate();d3++){var ds3=y3+'-'+('0'+(mo3+1)).slice(-2)+'-'+('0'+d3).slice(-2); var l3=G.filter(function(g){return g.k===ds3}); mt+=l3.length; if(l3.length)ma++; l3.forEach(function(g){perY[g.t]=(perY[g.t]||0)+1;});} ytot+=mt; yactive+=ma; months.push({mo:mo3,tot:mt,active:ma,name:new Date(y3,mo3,1).toLocaleDateString('bn-BD',{month:'long'})});}
+      body='<div style="display:flex;justify-content:center;gap:8px"><button class="gd2-mini" data-cal="-1">◀ আগের বছর</button><b>📆 '+bn2(y3)+' সাল</b><button class="gd2-mini" data-cal="1">পরের বছর ▶</button></div><div class="sub" style="margin-top:8px">মোট '+bn2(ytot)+'টি ভালো কাজ · '+bn2(yactive)+' দিন করেছেন</div><div style="margin-top:10px">'+months.map(function(m){return '<div style="display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid var(--bd,#eee)"><b>'+m.name+'</b><span>'+bn2(m.tot)+'টি · '+bn2(m.active)+' দিন</span></div>'}).join('')+'</div>';
+      body+='<div style="margin-top:10px"><b>📌 এই বছরে কোন কাজ কতবার</b>'+(Object.keys(perY).length?'<div style="margin-top:8px">'+Object.keys(perY).sort(function(a,b){return perY[b]-perY[a]}).map(function(n){return '<div style="display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid var(--bd,#eee)"><span>'+X.e(n)+'</span><b>'+bn2(perY[n])+' বার</b></div>'}).join('')+'</div>':'<div class="sub">এই বছরে এখনো রেকর্ড নেই।</div>')+'</div>';
+    }
+    xq$('gdCalBody').innerHTML=body;
+    xq$('gdCalBody').querySelectorAll('[data-cal]').forEach(function(b){b.onclick=function(){calOff+=parseInt(b.dataset.cal,10); window.__gdCalOff=calOff; render();};});
+    xq$('gdCalBody').querySelectorAll('[data-calday]').forEach(function(b){b.onclick=function(){openDayPopup(b.dataset.calday);};});
+    bindRows(xq$('gdCalBody'));
+  };
+  /* তারিখে ক্লিক -> স্ক্রল করা যায় এমন পপআপে ওই দিনের সবকিছু (নিচে লিস্ট আসে না) */
+  var openDayPopup=function(ds){
+    window.__gdSelDate=ds; selDate=ds;
+    var old=document.getElementById('gdDayPop'); if(old) old.remove();
+    var show=function(){
+      var list=getAll().filter(function(g){return g.k===ds;});
+      var box=document.getElementById('gdDayPop'); if(!box) return;
+      var inner=box.querySelector('[data-popbody]'); if(!inner) return;
+      inner.innerHTML='<b style="font-size:1.05rem">📅 '+dLabel(ds)+'</b><div class="sub" style="margin-top:4px">'+(list.length?bn2(list.length)+'টি ভালো কাজ করেছেন':'এই দিনে কোনো ভালো কাজের রেকর্ড নেই।')+'</div>'+(list.length?'<div style="margin-top:8px">'+list.map(rowHtml).join('')+'</div>':'');
+      inner.querySelectorAll('[data-d]').forEach(function(b){b.onclick=function(){if(!confirm('মুছে ফেলবেন?'))return; setAll(getAll().filter(function(g){return String(g.id)!==b.dataset.d})); render(); show();};});
+      inner.querySelectorAll('[data-e]').forEach(function(b){b.onclick=function(){var g=getAll().find(function(x){return String(x.id)===b.dataset.e}); if(!g)return; var v=prompt('ঠিক করুন:',g.t); if(v===null)return; v=v.trim(); if(!v)return; g.t=v; setAll(getAll().map(function(x){return String(x.id)===b.dataset.e?g:x})); render(); show();};});
+    };
+    var ov=document.createElement('div');
+    ov.id='gdDayPop';
+    ov.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;padding:12px;box-sizing:border-box';
+    ov.innerHTML='<div style="background:var(--sf,#fff);color:var(--tx,#222);border-radius:18px 18px 12px 12px;width:100%;max-width:520px;max-height:82vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.35)"><div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--bd,#e5e7eb)"><b>🗓️ ওই দিনের ভালো কাজ</b><button data-popclose style="border:0;background:transparent;font-size:20px;cursor:pointer;padding:2px 8px;color:var(--tx,#222)">✕</button></div><div data-popbody style="padding:12px 14px 16px;overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1;min-height:80px"></div></div>';
+    ov.addEventListener('click', function(e){ if(e.target===ov || (e.target.closest && e.target.closest('[data-popclose]'))) ov.remove(); });
+    document.body.appendChild(ov);
+    show();
+  };
+
+  
+  var render=function(){
+    var G=getAll(); var today=X.t();
+    var todayList=G.filter(function(g){return g.k===today});
+    var weekStart=new Date(); weekStart.setDate(weekStart.getDate()-6);
+    var weekList=G.filter(function(g){return g.k>=dKey(weekStart)});
+    var pts=G.reduce(function(a,g){return a+(+g.pts||0)},0);
+    var dates={}; G.forEach(function(g){dates[g.k]=1}); var st=0; var cur=new Date();
+    if(!dates[dKey(cur)])cur.setDate(cur.getDate()-1);
+    while(dates[dKey(cur)]){st++; cur.setDate(cur.getDate()-1);}
+    if(xq$('gdStats'))xq$('gdStats').innerHTML='<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center"><div><div style="font-size:1.3rem;font-weight:800">'+bn2(todayList.length)+'</div><div class="sub">আজ</div></div><div><div style="font-size:1.3rem;font-weight:800">'+bn2(weekList.length)+'</div><div class="sub">সপ্তাহ</div></div><div><div style="font-size:1.3rem;font-weight:800">🔥 '+bn2(st)+'</div><div class="sub">টানা দিন</div></div><div><div style="font-size:1.3rem;font-weight:800">⭐ '+bn2(pts)+'</div><div class="sub">পয়েন্ট</div></div></div>';
+    renderCal(G); renderCats();
+  };
+  xq$('gdCalTabMain').onclick=function(){XP2.gd();};
+  xq$('gdSearch').oninput=function(){searchTxt=this.value.trim(); render();};
+  xq$('gdDay').onchange=function(){dayFilter=this.value; render();};
+  xq$('gdClearToday').onclick=function(){if(!confirm('আজকের সব মুছে ফেলবেন?'))return; setAll(getAll().filter(function(g){return g.k!==X.t()})); render();};
+  xq$('gdClearAll').onclick=function(){if(!confirm('সব মুছে ফেলবেন? ফেরানো যাবে না।'))return; setAll([]); render();};
+  xq$('gdExport').onclick=function(){var G=getAll(); if(!G.length){alert('কিছু নেই');return;} var txt='🌱 ভালো কাজের হিসাব\n'+G.slice(0,30).map(function(g){return '• '+g.t+' ('+g.cat+', '+g.k+')'}).join('\n'); if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){alert('কপি হয়ে গেছে।')});}else{prompt('কপি করুন:',txt);} };
+  xq$('gdBackup').onclick=function(){var blob=new Blob([JSON.stringify({app:'bhalo-kaj',exported:new Date().toISOString(),goal:LS.g('x_gd_goal',3),items:getAll()},null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='bhalo-kaj-backup.json'; a.click(); setTimeout(function(){URL.revokeObjectURL(a.href)},1000);};
+  render();
+};
+
 /* ড্যাশবোর্ড */
 XP2.db=function(){const A=LS.g('x_am',{}),Ts=LS.g('x_tas',{}).tot||{},P=LS.g('x_pl',{}).log||{},sum=(o)=>[0,1,2,3,4,5,6].reduce((a,i)=>a+(o[X.d(i)]||0),0),sa=[0,1,2,3,4,5,6].reduce((a,i)=>a+(A[X.d(i)]||[]).length,0);let st=0;for(let i=0;i<400;i++){if(XAD.slice(0,5).every(k=>(A[X.d(i)]||[]).includes(k)))st++;else if(i>0)break}
  const C=[['🔥','টানা ৫ ওয়াক্ত',st+' দিন'],['✅','৭ দিনে আমল',sa+'টি'],['📿','৭ দিনে যিকির',sum(Ts)],['📖','৭ দিনে তিলাওয়াত',sum(P)+' পৃষ্ঠা'],['🌱','ভালো কাজ',LS.g('x_gd',[]).length+'টি'],['📝','জার্নাল নোট',LS.g('x_jr',[]).length+'টি'],['⭐','আয়াত বুকমার্ক',LS.g('ayb',[]).length+'টি'],['🌙','রোজা (এ বছর)',(()=>{const R=LS.g('x_rm',{}),y=xH(new Date()).y;return(R[y]||R[y+1]||[]).length})()+'টি']];
@@ -8717,7 +8932,7 @@ button,a,[role=button]{touch-action:manipulation!important;-webkit-tap-highlight
     if(isSuppressed()||restoring||!d) return;
     var k=descKey(d); if(k===lastKey) return; lastKey=k;
     navStack.push(d); lastDesc=d; saveAll(); syncTrap();
-    setTimeout(healEmptyXpg, 150);
+    setTimeout(healEmptyXpg, 1500);
     setTimeout(ensureBackButton, 30);
   }
   var navCreator=null;
@@ -8789,7 +9004,7 @@ button,a,[role=button]{touch-action:manipulation!important;-webkit-tap-highlight
       finally{ restoring=false; setSuppress(false); }
       setTimeout(ensureBackButton, 60);
       // সারল কিনা আবার দেখো — না সারলে আরেকবার চেষ্টা করো
-      if(pageLooksEmpty()) setTimeout(healEmptyXpg, 400);
+      if(pageLooksEmpty()) setTimeout(healEmptyXpg, 1500);
     }catch(e){}
   }
 
@@ -8924,9 +9139,7 @@ button,a,[role=button]{touch-action:manipulation!important;-webkit-tap-highlight
     var t=ev.target && ev.target.closest ? ev.target.closest('button') : null;
     if(!t) return;
     var id=t.id||'', cls=' '+(t.className||'')+' ', txt=(t.textContent||'').trim();
-    var isBack = (id==='bk'||id==='bk2'||id==='xbk'||id==='ofBk'||id==='__qback')
-      || (cls.indexOf(' back ')>=0 && (t.hasAttribute('data-go') || txt.indexOf('←')===0 || txt.indexOf('পেছনে')>=0))
-      || (id==='' && cls.indexOf(' back ')>=0 && txt.indexOf('←')===0);
+    var isBack = (id==='bk'||id==='bk2'||id==='xbk'||id==='ofBk'||id==='__qback');
     if(!isBack) return;
     if(id==='cmp') return; // কম্পাস বাটন ব্যাক নয়
     ev.preventDefault(); ev.stopPropagation(); ev.stopImmediatePropagation();
@@ -9480,6 +9693,7 @@ setInterval(function(){
   setInterval(save, 10000);
   function restore(){
     if(restored) return;
+    if(window.__stayClicked||__stayClicked){ restored=true; return; }
     var s=load();
     if(!s || !s.k) return;
     if(Date.now()-s.t > 1000*60*60*24) return;
@@ -9509,7 +9723,9 @@ setInterval(function(){
     });
     if(!target || target===current) { restored=true; return; }
     restored=true;
+    if(window.__stayClicked) return;
     setTimeout(function(){
+      if(window.__stayClicked) return;
       try{ target.click(); }catch(e){}
       setTimeout(function(){ window.scrollTo(0, s.y||0); }, 600);
     }, 900);
@@ -9518,7 +9734,7 @@ setInterval(function(){
   var sx=0, sy=0, sxTarget=null;
   var INNER_SWIPES=['#calSwipe', '.kp-page', '#kpPage', '.cal-swipe', '[data-inner-swipe]'];
   var __stayClicked=false;
-  document.addEventListener('click', function(){ __stayClicked=true; }, true);
+  document.addEventListener('click', function(){ __stayClicked=true; window.__stayClicked=true; }, true);
   function isInner(el){
     /* সূরার পেজ = ভেতরের সোয়াইপ: এখানে এই স্ক্রিপ্টের capture stopPropagation চলবে না,
        নইলে #app-এর সূরা-বদলানো সোয়াইপ হ্যান্ডলার পর্যন্ত ইভেন্ট পৌঁছায় না। */
@@ -10621,6 +10837,25 @@ setTimeout(renumberAll,500);setTimeout(renumberAll,2000);
   setTimeout(sync,500);
 })();
 </script>
+
+<style id="xcalc-glossy-border">
+/* ক্যালকুলেটর সেকশন only: মোটা সাদা/সোনালী বর্ডার -> হালকা গ্লোসি বর্ডার */
+#xcalcRoot input,#xcalcRoot select,#xcalcRoot textarea,
+#xcalcRoot .xcalc-field input,#xcalcRoot .xcalc-field select,#xcalcRoot .xcalc-field textarea,
+#xcalcRoot .xhField input,#xcalcRoot .xhField select,#xcalcRoot .xhField textarea{
+  border:1px solid rgba(255,255,255,.32)!important;
+  border-top:1px solid rgba(255,255,255,.55)!important;
+  border-bottom:1px solid rgba(255,255,255,.22)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08),0 4px 10px rgba(0,0,0,.12)!important;
+}
+#xcalcRoot button,#xcalcRoot .xcalc-chip,#xcalcRoot [class*="chip"],#xcalcRoot [class*="Chip"],
+#xcalcRoot .xgTabs button,#xcalcRoot .xhTab button,#xcalcRoot .xcD2Copy,#xcalcRoot .xcalc-panel{
+  border:1px solid rgba(255,255,255,.30)!important;
+  border-top:1px solid rgba(255,255,255,.50)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.40),0 4px 10px rgba(0,0,0,.10)!important;
+}
+#xcalcRoot .xcalc-go,#xcalcRoot .xcalc-btn{border:1px solid rgba(255,255,255,.28)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 10px rgba(0,0,0,.12)!important;}
+</style>
 </body>
 
 
