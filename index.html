@@ -1403,17 +1403,10 @@ async function dlSurah(s,el){
       try{
         let ex=null;try{ex=await IDB.get(k)}catch(e){ex=null}
         if(ex&&ex.size>1000){bytesDone+=ex.size;ok=true;break}
-        try{if(typeof caches!=='undefined'){const c=await caches.open('quran-audio');if(await c.match(url)){ok=true;break}}}catch(e){}
+        try{if(typeof caches!=='undefined'){const c=await caches.open('quran-audio');const cm=await c.match(url);if(cm){const cb=await cm.clone().blob();if(cb&&cb.size>1000){await IDB.put(k,cb);bytesDone+=cb.size;ok=true;break}}}}catch(e){}
         try{
           const r=await fetch(url);
-          if(r.ok){const b=await r.blob();if(b&&b.size>0){try{await IDB.put(k,b);bytesDone+=b.size;ok=true;break}catch(e){}}}
-        }catch(e){}
-        try{
-          if(typeof caches!=='undefined'){
-            const c=await caches.open('quran-audio');
-            const rc=await fetch(url,{mode:'no-cors'});
-            if(rc){await c.put(url,rc.clone());if(await c.match(url)){ok=true;break}}
-          }
+          if(r.ok){const b=await r.blob();if(b&&b.size>1000){try{await IDB.put(k,b);bytesDone+=b.size;ok=true;break}catch(e){}}}
         }catch(e){}
       }catch(e){}
       if(!ok)await wait(600*(tr+1));
@@ -1796,7 +1789,7 @@ async function IK_fetch_bn(key){
       const arr=j.tafsirs||[];
       for(const it of arr)all.push({v:it.verse_number||parseInt(String(it.verse_key||'').split(':')[1]||'0',10),text:clean(it.text)});
       if(j.pagination&&j.pagination.total_pages)total=j.pagination.total_pages;
-      if(arr.length<50)break;
+      if(!arr.length&&page>=total)break;
       page++;
     }
     all=all.filter(x=>x.v>0).sort((x,y)=>x.v-y);
@@ -2203,7 +2196,46 @@ shamail:[['كَانَ رَسُولُ اللَّهِ ﷺ أَحْسَنَ الن�
 ['كَانَ يَزُورُ الْأَنْصَارَ وَيُسَلِّمُ عَلَى صِبْيَانِهِمْ','তিনি আনসারদের দেখতে যেতেন, তাদের শিশুদের সালাম দিতেন ও মাথায় হাত বুলিয়ে দিতেন।','তাবারানী, শামায়েল','হাসান'],
 ['كَانَ يَقْبَلُ الْهَدِيَّةَ وَلَا يَقْبَلُ الصَّدَقَةَ','তিনি উপহার গ্রহণ করতেন, সদকা গ্রহণ করতেন না।','তিরমিযী, শামায়েল','সহিহ'],
 ['كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ','ঘুমাতে গেলে তিনি দুই হাত একত্র করে ফুঁ দিয়ে সূরা ইখলাস, ফালাক, নাস পড়ে শরীরে মুছতেন।','বুখারী ৫০১৭','সহিহ'],
-['كَانَ نُومُهُ وَهُوَ سَاجِدٌ','কখনো তিনি সিজদার মতো ভঙ্গিতে ঘুমাতেন — ক্লান্তিতেও ইবাদতের ভঙ্গি ছাড়তেন না।','শামায়েল','হাসান']]};
+['كَانَ نُومُهُ وَهُوَ سَاجِدٌ','কখনো তিনি সিজদার মতো ভঙ্গিতে ঘুমাতেন — ক্লান্তিতেও ইবাদতের ভঙ্গি ছাড়তেন না।','শামায়েল','হাসান']],qudsi:[["أَنَا عِنْدَ ظَنِّ عَبْدِي بِي", "আল্লা-হ বলেন: আমি আমার বান্দার ধারণা অনুযায়ী তার সঙ্গে আছি; সে আমাকে স্মরণ করলে আমিও তাকে স্মরণ করি।", "বুখারী ৭৪০৫, মুসলিম ২৬৭৫", "সহিহ"],
+["يَا عِبَادِي إِنِّي حَرَّمْتُ الظُّلْمَ عَلَى نَفْسِي", "হে আমার বান্দারা! আমি নিজের ওপর জুলুম হারাম করেছি এবং তোমাদের মাঝেও তা হারাম করেছি; সুতরাং পরস্পর জুলুম কোরো না।", "মুসলিম ২৫৭৭", "সহিহ"],
+["مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ", "যে আমার কোনো ওলীর সঙ্গে শত্রুতা করে, আমি তার বিরুদ্ধে যুদ্ধ ঘোষণা করি।", "বুখারী ৬৫০২", "সহিহ"],
+["قَسَمْتُ الصَّلَاةَ بَيْنِي وَبَيْنَ عَبْدِي نِصْفَيْنِ", "আমি নামাজকে আমার ও আমার বান্দার মাঝে দুই ভাগে ভাগ করেছি; বান্দা যা চায় তা-ই পাবে।", "মুসলিম ৩৯৫", "সহিহ"],
+["كُلُّ عَمَلِ ابْنِ آدَمَ لَهُ إِلَّا الصَّوْمَ فَإِنَّهُ لِي", "আদমসন্তানের প্রতিটি আমল তার নিজের জন্য, রোজা ছাড়া; রোজা আমারই জন্য এবং আমিই তার প্রতিদান দেব।", "বুখারী ১৯০৪, মুসলিম ১১৫১", "সহিহ"],
+["أَنْفِقْ يَا ابْنَ آدَمَ أُنْفِقْ عَلَيْكَ", "হে আদমসন্তান! তুমি খরচ করো, আমিও তোমার ওপর খরচ করব।", "বুখারী ৫৩৫২, মুসলিম ৯৯৩", "সহিহ"],
+["إِنِّي خَلَقْتُ عِبَادِي حُنَفَاءَ كُلَّهُمْ", "আমি আমার সব বান্দাকে একনিষ্ঠ (হানীফ) করে সৃষ্টি করেছি; তারপর শয়তান এসে তাদের দ্বীন থেকে সরিয়ে নিয়েছে।", "মুসলিম ২৮৬৫", "সহিহ"],
+["يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ", "হে আদমসন্তান! যতক্ষণ তুমি আমাকে ডাকবে ও আমার কাছে আশা রাখবে, তোমার গুনাহ যতই হোক আমি ক্ষমা করব, পরোয়া করব না।", "তিরমিযী ৩৫৪০", "হাসান"],
+["أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لَا عَيْنٌ رَأَتْ", "আমি আমার নেক বান্দাদের জন্য এমন নিয়ামত প্রস্তুত রেখেছি যা কোনো চোখ দেখেনি, কান শোনেনি, মানুষের মনে কল্পনাও আসেনি।", "বুখারী ৩২৪৪, মুসলিম ২৮২৪", "সহিহ"],
+["إِذَا تَقَرَّبَ عَبْدِي إِلَيَّ شِبْرًا تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا", "বান্দা আমার দিকে এক বিঘত এগোলে আমি তার দিকে এক হাত এগোই; সে হেঁটে এলে আমি ছুটে আসি।", "বুখারী ৭৪০৫, মুসলিম ২৬৭৫", "সহিহ"],
+["إِنَّ اللَّهَ كَتَبَ الْحَسَنَاتِ وَالسَّيِّئَاتِ", "আল্লা-হ নেকি ও গুনাহ লিখে রেখেছেন: নেকির ইচ্ছা করে না করলেও পূর্ণ নেকি, করলে দশ থেকে সাতশ গুণ; গুনাহের ইচ্ছা করে না করলে নেকি লেখা হয়।", "বুখারী ৬৪৯১, মুসলিম ১৩১", "সহিহ"],
+["يُؤْذِينِي ابْنُ آدَمَ يَسُبُّ الدَّهْرَ", "আদমসন্তান যুগকে গালি দিয়ে আমাকে কষ্ট দেয়; অথচ আমিই যুগের নিয়ন্তা, রাত-দিন আমার হাতে।", "বুখারী ৪৮২৬, মুসলিম ২২৪৬", "সহিহ"],
+["الْكِبْرِيَاءُ رِدَائِي وَالْعَظَمَةُ إِزَارِي", "অহংকার আমার চাদর, মহত্ত্ব আমার পোশাক; যে এ দুটির কোনোটিতে আমার সঙ্গে টানাটানি করবে তাকে জাহান্নামে নিক্ষেপ করব।", "মুসলিম ২৬২০", "সহিহ"],
+["يَا عِبَادِي كُلُّكُمْ ضَالٌّ إِلَّا مَنْ هَدَيْتُهُ", "হে আমার বান্দারা! তোমরা সবাই পথভ্রষ্ট, যাকে আমি হেদায়াত দিই সে ছাড়া; সুতরাং আমার কাছে হেদায়াত চাও, আমি হেদায়াত দেব।", "মুসলিম ২৫৭৭", "সহিহ"],
+["إِنَّ رَحْمَتِي سَبَقَتْ غَضَبِي", "আমার রহমত আমার ক্রোধকে ছাড়িয়ে গেছে।", "বুখারী ৩১৯৪, মুসলিম ২৭৫১", "সহিহ"],
+["أَنَا الرَّحْمَنُ خَلَقْتُ الرَّحِمَ", "আমি রাহমান; আমি আত্মীয়তার বন্ধন সৃষ্টি করেছি এবং আমার নাম থেকে তার নাম নিয়েছি; যে তা রক্ষা করবে আমি তাকে রক্ষা করব, যে ছিন্ন করবে আমিও তাকে ছিন্ন করব।", "তিরমিযী ১৯০৭", "সহিহ"],
+["مَنْ ذَكَرَنِي فِي مَلَإٍ ذَكَرْتُهُ فِي مَلَإٍ خَيْرٍ مِنْهُمْ", "যে আমাকে কোনো সমাবেশে স্মরণ করে, আমি তাকে তার চেয়ে উত্তম সমাবেশে স্মরণ করি।", "বুখারী ৭৪০৫", "সহিহ"],
+["إِذَا هَمَّ عَبْدِي بِسَيِّئَةٍ فَلَا تَكْتُبُوهَا عَلَيْهِ", "আমার বান্দা গুনাহের ইচ্ছা করলে তা লিখো না; করলে একটিই লেখো। নেকির ইচ্ছা করলে না করলেও একটি নেকি লেখো।", "মুসলিম ১২৯", "সহিহ"],
+["ثَلَاثَةٌ أَنَا خَصْمُهُمْ يَوْمَ الْقِيَامَةِ", "কিয়ামতের দিন তিন ব্যক্তির বিরুদ্ধে আমি নিজে বাদী হব: যে আমার নামে প্রতিশ্রুতি দিয়ে ভঙ্গ করে, যে স্বাধীন মানুষ বিক্রি করে মূল্য খায়, যে শ্রমিকের কাজ নিয়ে মজুরি দেয় না।", "বুখারী ২২২৭", "সহিহ"],
+["كُلُّ عَمَلِ ابْنِ آدَمَ يُضَاعَفُ الْحَسَنَةُ عَشْرُ أَمْثَالِهَا", "আদমসন্তানের প্রতিটি নেকি দশ থেকে সাতশ গুণ পর্যন্ত বাড়ানো হয়; আল্লা-হ বলেন, রোজা ছাড়া, তা আমার জন্য।", "মুসলিম ১১৫১", "সহিহ"],
+["أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ", "আমি শরিকদের মধ্যে শিরক থেকে সবচেয়ে অমুখাপেক্ষী; যে আমলে আমার সঙ্গে অন্যকে শরিক করে, আমি তাকে ও তার শিরককে ছেড়ে দিই।", "মুসলিম ২৯৮৫", "সহিহ"],
+["إِذَا أَحَبَّ اللَّهُ الْعَبْدَ نَادَى جِبْرِيلَ", "আল্লা-হ কোনো বান্দাকে ভালোবাসলে জিবরাইলকে ডেকে বলেন, আমি অমুককে ভালোবাসি, তুমিও তাকে ভালোবাসো; তারপর আসমান ও জমিনে তার কবুলিয়ত দেওয়া হয়।", "বুখারী ৩২০৯, মুসলিম ২৬৩৭", "সহিহ"],
+["إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ", "আল্লা-হ বান্দার তওবা কবুল করেন, যতক্ষণ না মৃত্যুর গড়গড়া শুরু হয়।", "তিরমিযী ৩৫৩৭", "হাসান"],
+["لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ", "বান্দার তওবায় আল্লা-হ তার চেয়েও বেশি খুশি হন, যে ব্যক্তি মরুভূমিতে হারানো উট ফিরে পেয়ে খুশি হয়।", "মুসলিম ২৭৪৭", "সহিহ"],
+["مَنْ تَابَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا", "যে পশ্চিম দিক থেকে সূর্য ওঠার আগে তওবা করবে, আল্লা-হ তার তওবা কবুল করবেন।", "মুসলিম ২৭০৩", "সহিহ"],
+["يَا ابْنَ آدَمَ مَرِضْتُ فَلَمْ تَعُدْنِي", "হে আদমসন্তান! আমি অসুস্থ হয়েছিলাম, তুমি আমাকে দেখতে যাওনি। বান্দা বলবে, আপনি তো বিশ্বজগতের রব! আল্লা-হ বলবেন, আমার অমুক বান্দা অসুস্থ ছিল; তার কাছে গেলে আমাকে সেখানেই পেতে।", "মুসলিম ২৫৬৯", "সহিহ"],
+["أَيْنَ الْمُتَحَابُّونَ بِجَلَالِي", "আমার মহত্ত্বের জন্য পরস্পর ভালোবাসা পোষণকারীরা কোথায়? আজ আমি তাদের আমার ছায়ায় আশ্রয় দেব, যেদিন আমার ছায়া ছাড়া কোনো ছায়া নেই।", "মুসলিম ২৫৬৬", "সহিহ"],
+["وَجَبَتْ مَحَبَّتِي لِلْمُتَحَابِّينَ فِيَّ", "আমার জন্য পরস্পর ভালোবাসা, আমার জন্য একসঙ্গে বসা, দেখা করা ও খরচকারীদের জন্য আমার ভালোবাসা ওয়াজিব হয়ে গেছে।", "তিরমিযী ২৩৯০", "সহিহ"],
+["إِذَا ابْتَلَيْتُ عَبْدِي بِحَبِيبَتَيْهِ فَصَبَرَ عَوَّضْتُهُ مِنْهُمَا الْجَنَّةَ", "আমি আমার বান্দাকে তার দুই প্রিয় জিনিস (দুই চোখ) দিয়ে পরীক্ষা করলে এবং সে ধৈর্য ধরলে, এর বদলে তাকে জান্নাত দেব।", "বুখারী ৫৬৫৩", "সহিহ"],
+["يَا ابْنَ آدَمَ تَفَرَّغْ لِعِبَادَتِي أَمْلَأْ صَدْرَكَ غِنًى", "হে আদমসন্তান! আমার ইবাদতের জন্য নিজেকে ব্যস্ত রাখো, আমি তোমার বুক প্রাচুর্যে ভরে দেব ও অভাব দূর করব; না করলে হাত ব্যস্ততায় ভরে দেব, অভাবও দূর করব না।", "তিরমিযী ২৪৬৬", "সহিহ"],
+["كُلُّ سُلَامَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ", "মানুষের প্রতিটি জোড়ার ওপর প্রতিদিন সদকা আছে; দুজনের মাঝে ন্যায় করা সদকা, ভালো কথা সদকা, রাস্তা থেকে কষ্ট সরানো সদকা।", "বুখারী ২৯৮৯, মুসলিম ১০০৯", "সহিহ"],
+["مَا تَقَرَّبَ إِلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَيَّ مِمَّا افْتَرَضْتُ عَلَيْهِ", "আমার বান্দা ফরজ আমলের চেয়ে প্রিয় আর কিছু দিয়ে আমার নৈকট্য লাভ করে না; নফল দিয়ে সে এগোতে থাকে, শেষে আমি তাকে ভালোবেসে ফেলি।", "বুখারী ৬৫০২", "সহিহ"],
+["كَذَّبَنِي ابْنُ آدَمَ وَلَمْ يَكُنْ لَهُ ذَلِكَ", "আদমসন্তান আমাকে মিথ্যা প্রতিপন্ন করেছে, অথচ তার তা করা উচিত ছিল না; সে বলে, আমাকে যেভাবে সৃষ্টি করা হয়েছে সেভাবে আর ফিরিয়ে আনা হবে না, অথচ প্রথম সৃষ্টি পুনঃসৃষ্টির চেয়ে আমার কাছে সহজ নয়।", "বুখারী ৩১৯৩", "সহিহ"],
+["شَتَمَنِي ابْنُ آدَمَ وَمَا يَنْبَغِي لَهُ أَنْ يَشْتُمَنِي", "আদমসন্তান আমাকে গালি দিয়েছে, অথচ তার তা করা উচিত নয়; সে বলে, আল্লা-হ সন্তান গ্রহণ করেছেন, অথচ আমি এক, অমুখাপেক্ষী, জন্ম দিইনি, জন্ম নিইনি।", "বুখারী ৪৯৭৪", "সহিহ"],
+["انْتَدَبَ اللَّهُ لِمَنْ خَرَجَ فِي سَبِيلِهِ", "যে আমার পথে বের হয়, আল্লা-হ তার দায়িত্ব নিয়েছেন: তাকে সওয়াব বা গনিমতসহ ফিরিয়ে দেবেন, অথবা জান্নাতে প্রবেশ করাবেন।", "বুখারী ৩৬, মুসলিম ১৮৭৬", "সহিহ"],
+["مَا لِعَبْدِي الْمُؤْمِنِ عِنْدِي جَزَاءٌ إِذَا قَبَضْتُ صَفِيَّهُ", "আমি আমার মুমিন বান্দার প্রিয়জনকে দুনিয়া থেকে তুলে নিলে এবং সে সওয়াবের আশায় ধৈর্য ধরলে, আমার কাছে তার প্রতিদান জান্নাত ছাড়া আর কিছু নয়।", "বুখারী ৬৪২৪", "সহিহ"],
+["يَا عِبَادِي إِنَّمَا هِيَ أَعْمَالُكُمْ أُحْصِيهَا لَكُمْ", "হে আমার বান্দারা! এ তো তোমাদেরই আমল, আমি তা গুনে রেখে পূর্ণ প্রতিদান দেব; ভালো পেলে আল্লা-হর প্রশংসা করো, অন্য কিছু পেলে নিজেকেই দোষ দাও।", "মুসলিম ২৫৭৭", "সহিহ"],
+["إِنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي مَا حَدَّثَتْ بِهِ أَنْفُسَهَا", "আল্লা-হ আমার উম্মতের মনের কুমন্ত্রণা ক্ষমা করে দিয়েছেন, যতক্ষণ না তারা তা বলে বা করে।", "বুখারী ২৫২৮, মুসলিম ১২৭", "সহিহ"],
+["أَحَبُّ عِبَادِي إِلَيَّ أَعْجَلُهُمْ فِطْرًا", "আমার বান্দাদের মধ্যে আমার কাছে সবচেয়ে প্রিয় সে, যে সবচেয়ে তাড়াতাড়ি ইফতার করে।", "তিরমিযী ৭০০", "হাসান"],
+["مَنْ شَغَلَهُ ذِكْرِي عَنْ مَسْأَلَتِي أَعْطَيْتُهُ أَفْضَلَ مَا أُعْطِي السَّائِلِينَ", "যাকে আমার যিকির আমার কাছে চাওয়া থেকে ব্যস্ত রাখে, আমি তাকে চাওয়াদের যা দিই তার চেয়ে উত্তম দিই।", "তিরমিযী ২৯২৬", "হাসান"]]};
 
 
 /* ===== হোম ২.০: লোকেশন, নামাযের সময়, কিবলা, হিজরি, সার্চ, বুকমার্ক ===== */
@@ -6398,13 +6430,13 @@ function hdOpenRead(B,i,btn){
 if(!window.__hdR){window.__hdR=1;document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-hread]');if(!b)return;const pr=b.dataset.hread.split(':'),B=HB.find(x=>x.s===pr[0]);if(B)hdOpenRead(B,+pr[1],b);});}
 XP2.hd=function(){let bi=0,fo=false,selCh=-1,hdTotOpen=false;
  const show=()=>{const B=HB[bi];
-  xpg('<span class="hadith-3d">📜 বিশুদ্ধ হাদিস গ্রন্থ</span>',`<button class='xb' id='hdTotBtn' style='width:100%;margin-bottom:8px'>📊 মোট হিসাব — ${bn(HB.reduce((a,b)=>a+b.ch.length,0))} অধ্যায় · ${bn(HB.reduce((a,b)=>a+b.t,0))} হাদিস <small>(দেখতে / লুকাতে চাপুন)</small></button>${hdTotOpen?`<div class='xk'>${HB.map((b,ix)=>`<button class='xb o' data-hbtot='${ix}' style='width:100%;text-align:left;margin-top:6px'>${b.n} — ${bn(b.ch.length)} অধ্যায় · ${bn(b.t)} হাদিস <span style='float:right'>খুলুন ↗</span></button>`).join('')}</div>`:''}<div class='xk'><b>📚 বিখ্যাত ছোট সংকলন — অফলাইন (ইন্টারনেট লাগে না)</b><div class='sub' style='margin:4px 0 8px'>চল্লিশ হাদিস ${bn(HC2.nawawi.length)}টা · রিয়াদুস সালেহীন বাছাই ${bn(HC2.riyad.length)}টা · আদাবুল মুফরাদ বাছাই ${bn(HC2.adab.length)}টা · শামায়েল বাছাই ${bn(HC2.shamail.length)}টা</div><div style='display:grid;grid-template-columns:1fr 1fr;gap:8px'><button class='xb' data-hc2='nawawi'>📗 চল্লিশ হাদিস<br><small>${bn(HC2.nawawi.length)}টা</small></button><button class='xb' data-hc2='riyad'>📘 রিয়াদুস সালেহীন (বাছাই)<br><small>${bn(HC2.riyad.length)}টা</small></button><button class='xb' data-hc2='adab'>📙 আদাবুল মুফরাদ (বাছাই)<br><small>${bn(HC2.adab.length)}টা</small></button><button class='xb' data-hc2='shamail'>📕 শামায়েল (বাছাই)<br><small>${bn(HC2.shamail.length)}টা</small></button></div></div><div id='hc2box'></div><label class='sub' style='display:block;margin:2px 0 6px'>📚 গ্রন্থ বেছে নিন — কার্ডে চাপ দিন</label><div style='display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0'>${HB.map((b,ix)=>`<button data-hbcard='${ix}' style="text-align:left;padding:9px 10px;border-radius:13px;border:${ix===bi?'3.5px solid #F2D67C':'1.5px solid rgba(255,255,255,.14)'};background:${ix===bi?'linear-gradient(160deg,#243B7A,#101B3F)':'linear-gradient(160deg,#2A3E7E,#16224F)'};color:#F5F2EA;cursor:pointer;font:inherit;box-shadow:${ix===bi?'0 0 0 2px rgba(242,214,124,.35),0 2px 10px rgba(27,42,94,.20)':'0 2px 8px rgba(27,42,94,.14)'};display:flex;flex-direction:column;gap:2px"><span style='display:flex;align-items:center;justify-content:space-between'><span style='font-size:1.1rem;line-height:1'>${['📗','📘','📙','📕','📓','📔'][ix]}</span><span style='width:17px;height:17px;border-radius:50%;background:rgba(201,162,39,.22);border:1px solid rgba(201,162,39,.7);color:#F2D67C;font-size:.6rem;font-weight:700;display:flex;align-items:center;justify-content:center'>${bn(ix+1)}</span></span><b style='font-size:.92rem;line-height:1.3'>${b.n}</b><small style='opacity:.82;font-size:.68rem'>${bn(b.ch.length)} অধ্যায় · ${bn(b.t)} হাদিস</small></button>`).join('')}</div><div class='sub'>${B.n} · মোট ${bn(B.ch.length)} অধ্যায় · ${bn(B.t)} হাদিস</div><input id='hq' placeholder='🔍 অধ্যায়ের নাম বা হাদিস নম্বর (১–${bn(B.t)})'><select id='hch' style='width:100%;padding:12px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:inherit;font-weight:700;margin-top:8px'><option value='-1'>▼ অধ্যায় বেছে নিন — সব অধ্যায় দেখুন</option>${B.ch.map((c,i)=>`<option value='${i}'>${bn(i+1)}. ${c} — হাদিস ${bn(B.st[i])}–${bn(hbE(B,i))}</option>`).join('')}</select><div class='xr' style='margin:8px 0'><button class='xb o' id='hf'>⭐ শুধু প্রিয়</button></div><div id='hl'></div>${xbNote}`,'hd');{var _bk=document.getElementById('xbk'),_h1=app.querySelector('.w>h1');if(_bk&&_h1&&_bk.parentNode){var _row=document.createElement('div');_row.style.cssText='display:flex;align-items:center;gap:10px';_bk.parentNode.insertBefore(_row,_bk);_row.appendChild(_bk);_row.appendChild(_h1);_h1.style.margin='0';}}
+  xpg('<span class="hadith-3d">📜 বিশুদ্ধ হাদিস গ্রন্থ</span>',`<button class='xb' id='hdTotBtn' style='width:100%;margin-bottom:8px'>📊 মোট হিসাব — ${bn(HB.reduce((a,b)=>a+b.ch.length,0))} অধ্যায় · ${bn(HB.reduce((a,b)=>a+b.t,0))} হাদিস <small>(দেখতে / লুকাতে চাপুন)</small></button>${hdTotOpen?`<div class='xk'>${HB.map((b,ix)=>`<button class='xb o' data-hbtot='${ix}' style='width:100%;text-align:left;margin-top:6px'>${b.n} — ${bn(b.ch.length)} অধ্যায় · ${bn(b.t)} হাদিস <span style='float:right'>খুলুন ↗</span></button>`).join('')}</div>`:''}<div class='xk'><b>📚 বিখ্যাত ছোট সংকলন — অফলাইন (ইন্টারনেট লাগে না)</b><div class='sub' style='margin:4px 0 8px'>চল্লিশ হাদিস ${bn(HC2.nawawi.length)}টা · রিয়াদুস সালেহীন বাছাই ${bn(HC2.riyad.length)}টা · আদাবুল মুফরাদ বাছাই ${bn(HC2.adab.length)}টা · শামায়েল বাছাই ${bn(HC2.shamail.length)}টা · হাদিসে কুদসী ${bn(HC2.qudsi.length)}টা</div><div style='display:grid;grid-template-columns:1fr 1fr;gap:8px'><button class='xb' data-hc2='nawawi'>📗 চল্লিশ হাদিস<br><small>${bn(HC2.nawawi.length)}টা</small></button><button class='xb' data-hc2='riyad'>📘 রিয়াদুস সালেহীন (বাছাই)<br><small>${bn(HC2.riyad.length)}টা</small></button><button class='xb' data-hc2='adab'>📙 আদাবুল মুফরাদ (বাছাই)<br><small>${bn(HC2.adab.length)}টা</small></button><button class='xb' data-hc2='shamail'>📕 শামায়েল (বাছাই)<br><small>${bn(HC2.shamail.length)}টা</small></button><button class='xb' data-hc2='qudsi'>✨ হাদিসে কুদসী<br><small>${bn(HC2.qudsi.length)}টা</small></button></div></div><div id='hc2box'></div><label class='sub' style='display:block;margin:2px 0 6px'>📚 গ্রন্থ বেছে নিন — কার্ডে চাপ দিন</label><div style='display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0'>${HB.map((b,ix)=>`<button data-hbcard='${ix}' style="text-align:left;padding:9px 10px;border-radius:13px;border:${ix===bi?'3.5px solid #F2D67C':'1.5px solid rgba(255,255,255,.14)'};background:${ix===bi?'linear-gradient(160deg,#243B7A,#101B3F)':'linear-gradient(160deg,#2A3E7E,#16224F)'};color:#F5F2EA;cursor:pointer;font:inherit;box-shadow:${ix===bi?'0 0 0 2px rgba(242,214,124,.35),0 2px 10px rgba(27,42,94,.20)':'0 2px 8px rgba(27,42,94,.14)'};display:flex;flex-direction:column;gap:2px"><span style='display:flex;align-items:center;justify-content:space-between'><span style='font-size:1.1rem;line-height:1'>${['📗','📘','📙','📕','📓','📔'][ix]}</span><span style='width:17px;height:17px;border-radius:50%;background:rgba(201,162,39,.22);border:1px solid rgba(201,162,39,.7);color:#F2D67C;font-size:.6rem;font-weight:700;display:flex;align-items:center;justify-content:center'>${bn(ix+1)}</span></span><b style='font-size:.92rem;line-height:1.3'>${b.n}</b><small style='opacity:.82;font-size:.68rem'>${bn(b.ch.length)} অধ্যায় · ${bn(b.t)} হাদিস</small></button>`).join('')}</div><div class='sub'>${B.n} · মোট ${bn(B.ch.length)} অধ্যায় · ${bn(B.t)} হাদিস</div><input id='hq' placeholder='🔍 অধ্যায়ের নাম বা হাদিস নম্বর (১–${bn(B.t)})'><select id='hch' style='width:100%;padding:12px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:inherit;font-weight:700;margin-top:8px'><option value='-1'>▼ অধ্যায় বেছে নিন — সব অধ্যায় দেখুন</option>${B.ch.map((c,i)=>`<option value='${i}'>${bn(i+1)}. ${c} — হাদিস ${bn(B.st[i])}–${bn(hbE(B,i))}</option>`).join('')}</select><div class='xr' style='margin:8px 0'><button class='xb o' id='hf'>⭐ শুধু প্রিয়</button></div><div id='hl'></div>${xbNote}`,'hd');{var _bk=document.getElementById('xbk'),_h1=app.querySelector('.w>h1');if(_bk&&_h1&&_bk.parentNode){var _row=document.createElement('div');_row.style.cssText='display:flex;align-items:center;gap:10px';_bk.parentNode.insertBefore(_row,_bk);_row.appendChild(_bk);_row.appendChild(_h1);_h1.style.margin='0';}}
   const draw=()=>{let q=uniDig(xq$('hq').value.trim()),F=LS.g('x_hb_'+B.s,[]),l=B.ch.map((_,i)=>i);
    if(selCh>=0)l=[selCh];else if(/^\d+$/.test(q)){const h=+q,i=B.st.findIndex((s,ix)=>h>=s&&h<=hbE(B,ix));l=i>=0?[i]:[]}else if(q)l=l.filter(i=>uniInc(B.ch[i],q));if(fo)l=l.filter(i=>F.includes(i));
    xq$('hl').innerHTML=(/^\d+$/.test(q)&&l.length?`<div class='note'>${B.n}: হাদিস ${bn(q)} আছে অধ্যায় ${bn(l[0]+1)}: ${B.ch[l[0]]}-এ</div>`:'')+(l.length?l.map(i=>hbRow(B,i,F)).join(''):'<div class="sub">কিছু পাওয়া যায়নি</div>');hbFav(B);hbExtra(B)};
   xq$('hq').oninput=()=>{selCh=-1;const s=xq$('hch');if(s)s.value='-1';draw()};xq$('hch').onchange=()=>{selCh=+xq$('hch').value;fo=false;xq$('hf').className='xb o';if(selCh>=0)xq$('hq').value='';draw();const hl=xq$('hl');if(hl)hl.scrollIntoView({behavior:'auto',block:'start'})};xq$('hdTotBtn').onclick=()=>{hdTotOpen=!hdTotOpen;show()};app.querySelectorAll('[data-hbtot]').forEach(b=>b.onclick=()=>{bi=+b.dataset.hbtot;fo=false;selCh=-1;hdTotOpen=false;show()});xq$('hf').onclick=()=>{fo=!fo;xq$('hf').className='xb'+(fo?'':' o');draw()};
   app.querySelectorAll('[data-hbcard]').forEach(b=>b.onclick=()=>{bi=+b.dataset.hbcard;fo=false;selCh=-1;show()});
-  const hc2Titles={nawawi:'📗 ইমাম নববীর চল্লিশ হাদিস',riyad:'📘 রিয়াদুস সালেহীন — বাছাই',adab:'📙 আদাবুল মুফরাদ — বাছাই',shamail:'📕 শামায়েলে তিরমিযী — বাছাই'};
+  const hc2Titles={nawawi:'📗 ইমাম নববীর চল্লিশ হাদিস',riyad:'📘 রিয়াদুস সালেহীন — বাছাই',adab:'📙 আদাবুল মুফরাদ — বাছাই',shamail:'📕 শামায়েলে তিরমিযী — বাছাই',qudsi:'✨ হাদিসে কুদসী'};
   app.querySelectorAll('[data-hc2]').forEach(b=>b.onclick=()=>{const k=b.dataset.hc2,arr=HC2[k]||[],box=xq$('hc2box');if(!box)return;box.innerHTML=`<div class='xk' style='margin-top:8px'><b>${hc2Titles[k]} — ${bn(arr.length)}টা</b><div class='sub'>আরবি + বাংলা + রেফারেন্স + মান সহ, সম্পূর্ণ অফলাইন।</div>${arr.map((h,ix)=>`<div style='border-top:1px solid var(--bd);padding:10px 0'><b>হাদিস ${bn(ix+1)}</b>${h[0]?`<div class='ar sm'>${e(h[0])}</div>`:''}<div>${e(h[1])}</div><div class='sub'>📖 ${e(h[2])} · মান: ${e(h[3])}</div></div>`).join('')}</div>`;box.scrollIntoView({behavior:'auto',block:'start'})});
   draw()};
  show()};
@@ -7027,16 +7059,16 @@ nav#nv button.on i .mi{color:#fff}
 
   async function dlAudioSurah(s,tick){
     var q=AU.qari,t=L[s-1].ay,todo=[],fail=0;
-    for(var i=1;i<=t;i++)if(!OF.K.has(AU.key(s,i,q)))todo.push(i);
+    for(var i=1;i<=t;i++){var kk=AU.key(s,i,q);if(OF.K.has(kk)){try{var eb=await IDB.get(kk);if(!eb||!eb.size||eb.size<=1000){OF.K.delete(kk);try{await IDB.del([kk])}catch(e){}todo.push(i)}}catch(e){OF.K.delete(kk);todo.push(i)}}else todo.push(i)}
     var sb0=surahBytes(s); OF.prog={s:s,total:t,done:t-todo.length,bytes:sb0.bytes,est:estTotalBytes(s)};
     if(tick)tick(OF.prog);
     await pool(todo,4,async function(a){
       var url='https://everyayah.com/data/'+q+'/'+pad(s)+pad(a)+'.mp3',ok=false;
-      try{if(typeof caches!=='undefined'){var cc=await caches.open('quran-audio');if(await cc.match(url))ok=true}}catch(e){}
-      for(var tr=0;tr<3&&!ok&&!OF.stop;tr++){
+      try{if(typeof caches!=='undefined'){var cc=await caches.open('quran-audio');var cm=await cc.match(url);if(cm){var cb=await cm.clone().blob();if(cb&&cb.size>1000){await IDB.put(AU.key(s,a,q),cb);OF.K.add(AU.key(s,a,q));OF.SZ[AU.key(s,a,q)]=cb.size;ok=true}}}}catch(e){}
+      for(var tr=0;tr<5&&!ok&&!OF.stop;tr++){
         try{
           var r=await fetch(url);if(!r.ok)throw 0;
-          var b=await r.blob();if(!b||!b.size)throw 0;
+          var b=await r.blob();if(!b||b.size<=1000)throw 0;
           try{await IDB.put(AU.key(s,a,q),b);OF.K.add(AU.key(s,a,q));OF.SZ[AU.key(s,a,q)]=b.size;szSave();if(OF.prog&&OF.prog.s===s){OF.prog.bytes+=b.size;OF.prog.est=estTotalBytes(s);}ok=true}
           catch(e){
             if(e&&(e.name==='QuotaExceededError'||(e.target&&e.target.error&&e.target.error.name==='QuotaExceededError'))){OF.quota=true;OF.stop=true;return}
@@ -7045,7 +7077,7 @@ nav#nv button.on i .mi{color:#fff}
           }
         }catch(e){
           if(e&&(e.name==='QuotaExceededError'||(e.target&&e.target.error&&e.target.error.name==='QuotaExceededError'))){OF.quota=true;OF.stop=true;return}
-          if(!ok)try{if(typeof caches!=='undefined'){var c3=await caches.open('quran-audio');var rc=await fetch(url,{mode:'no-cors'});if(rc){await c3.put(url,rc.clone());if(await c3.match(url))ok=true}}}catch(e3){}
+          
           if(!ok)await sleep(500*(tr+1));
         }
       }
@@ -7053,6 +7085,7 @@ nav#nv button.on i .mi{color:#fff}
       if(OF.prog&&OF.prog.s===s&&ok)OF.prog.done++;
       if(tick)tick(OF.prog);
     });
+    if(!OF.stop){var miss=[];for(var mi=1;mi<=t;mi++)if(!OF.K.has(AU.key(s,mi,q)))miss.push(mi);if(miss.length&&fail===0)fail=miss.length;else if(miss.length)fail=miss.length;}
     szSave(true); saveManifest();
     return fail;
   }
@@ -7062,7 +7095,7 @@ nav#nv button.on i .mi{color:#fff}
     if(!r.ok)throw 0;
     var j=await r.json();
     var out=((j.data&&j.data.ayahs)||[]).map(function(a){return clean(a.text)});
-    if(!out.length)throw 0;
+    if(out.length!==L[s-1].ay||out.some(function(x){return !x}))throw 0;
     await IDB.put('tr|'+v+'|'+s,out);OF.K.add('tr|'+v+'|'+s);
   }
   async function dlTfSurah(s){
@@ -7076,8 +7109,8 @@ nav#nv button.on i .mi{color:#fff}
       if(arr.length<50)break;
       page++;
     }
-    all=all.filter(function(x){return x.v>0}).sort(function(x,y){return x.v-y.v});
-    if(!all.length)throw 0;
+    var seen={};all=all.filter(function(x){return x.v>0&&x.text&&!seen[x.v]&&(seen[x.v]=1)}).sort(function(x,y){return x.v-y.v});
+    if(!all.length||all[all.length-1].v<L[s-1].ay-10)throw 0;
     await IDB.put('tf|'+s,all);OF.K.add('tf|'+s);
   }
 
@@ -7162,7 +7195,7 @@ nav#nv button.on i .mi{color:#fff}
   async function runTr(v,label){
     if(!guard())return;
     var todo=[],fail=0,done=0;
-    for(var s=1;s<=114;s++)if(!OF.K.has('tr|'+v+'|'+s))todo.push(s);
+    for(var s=1;s<=114;s++){var ex=null;try{ex=await IDB.get('tr|'+v+'|'+s)}catch(e){}if(!ex||ex.length!==L[s-1].ay)todo.push(s)}
     await pool(todo,3,async function(s){
       var ok=false;for(var t=0;t<3&&!ok&&!OF.stop;t++){try{await dlTrSurah(v,s);ok=true}catch(e){await sleep(500*(t+1))}}
       if(!ok&&!OF.stop)fail++;done++;msg('⏳ '+label+' ডাউনলোড হচ্ছে… '+bn(done)+'/'+bn(todo.length));paintExtra();
@@ -7172,7 +7205,7 @@ nav#nv button.on i .mi{color:#fff}
   async function runTf(){
     if(!guard())return;
     var todo=[],fail=0,done=0;
-    for(var s=1;s<=114;s++)if(!OF.K.has('tf|'+s))todo.push(s);
+    for(var s=1;s<=114;s++){var ex=null;try{ex=await IDB.get('tf|'+s)}catch(e){}if(!ex||!ex.length||ex[ex.length-1].v<L[s-1].ay-10)todo.push(s)}
     await pool(todo,2,async function(s){
       var ok=false;for(var t=0;t<3&&!ok&&!OF.stop;t++){try{await dlTfSurah(s);ok=true}catch(e){await sleep(700*(t+1))}}
       if(!ok&&!OF.stop)fail++;done++;msg('⏳ তাফসির ডাউনলোড হচ্ছে… '+bn(done)+'/'+bn(todo.length));paintExtra();
@@ -8936,6 +8969,12 @@ html{-webkit-tap-highlight-color:transparent;}
 button,a,[role=button],summary,.tile,.c,.ct,.dk,.xb,.xc{touch-action:manipulation!important;-webkit-tap-highlight-color:transparent;}
 </style>
 <script id="fast-click-2026">(function(){try{document.documentElement.classList.remove('booting');}catch(e){}})();</script>
+<script>
+/* অফলাইন: স্টোরেজ স্থায়ী করা + এই পেজটাই ক্যাশে রাখা (অন্য কিছু বদলায় না) */
+(function(){try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
+try{if(typeof caches!=='undefined'&&/^https?:$/.test(location.protocol)){caches.open('app-offline-v1').then(function(c){return c.addAll([location.href.split('#')[0],'https://fonts.googleapis.com/icon?family=Material+Icons']).catch(function(){return c.add(location.href.split('#')[0])})}).catch(function(){})}}catch(e){}
+try{var mf={name:document.title||'App',short_name:document.title||'App',start_url:location.href.split('#')[0],display:'standalone',background_color:'#ffffff',theme_color:'#1B2A5E',icons:[]};var l=document.createElement('link');l.rel='manifest';l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(mf));document.head.appendChild(l)}catch(e){}})();
+</script>
 </body>
 
 <script id="nav-back-restore-v6">
